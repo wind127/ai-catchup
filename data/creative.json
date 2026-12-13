@@ -1,0 +1,255 @@
+[
+  {
+    "id": "gemini-object-edit",
+    "date": "2026-12-08",
+    "product": "Gemini",
+    "title": "点选海报里的物件，单独改颜色",
+    "summary": "Gemini 换用 Nano Banana 3，图片编辑器可以识别单个物件。点选后就能要求局部修改，保留其余排版。",
+    "before": "改邀请函上吉他的颜色，要先抠出轮廓，避开旁边的小字。",
+    "after": "让编辑器选中吉他并换色，自己对照原图核对日期、地点和标题。",
+    "roles": ["design", "ops", "creator", "student"],
+    "tags": ["images"],
+    "access": "free",
+    "limit": "在 Gemini 支持地区向年满 18 岁的用户开放，免费账号有次数限制，新编辑器分批上线。",
+    "source": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+    "publisher": "Google",
+    "try": [
+      "在 Gemini 粘贴示例，生成一张邀请函。",
+      "打开图片编辑器，点选吉他，输入「只把琴身改成蓝色」。",
+      "对照两张图，确认时间、地点和文字位置有没有变化。"
+    ],
+    "sample": "设计一张米白底的竖版邀请函，标题为「周末合唱会」，下一行写「周六下午三点 · 蓝厅」。右下角画一把红色木吉他，琴颈靠近文字但不遮挡。"
+  },
+  {
+    "id": "pomelli-photo-promo",
+    "date": "2026-12-07",
+    "product": "Pomelli",
+    "title": "用几张商品照剪一条竖屏宣传片",
+    "summary": "Pomelli 可以把几张照片编成多镜头竖屏短片，加上配乐和沿用品牌配色、字体的文案。",
+    "before": "发一条上新视频，要给照片排顺序、做转场，再配字幕和音乐。",
+    "after": "把商品照交给工具生成初剪，自己检查商品外观、文案和字幕遮挡。",
+    "roles": ["ops", "creator", "design"],
+    "tags": ["video", "images", "audio"],
+    "access": "free",
+    "limit": "需先在 Pomelli 建好商家档案。仅在支持地区向年满 18 岁的用户免费开放，使用英语。",
+    "source": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/",
+    "publisher": "Google",
+    "try": [
+      "准备同一只杯子的正面、细节和使用场景三张自有照片。",
+      "打开 Pomelli 的 Promo Video，选照片转宣传片，添加照片并按示例设定内容。",
+      "静音预览一遍，核对字幕和商品细节，再开声音听配乐。"
+    ],
+    "sample": "Make a vertical promo for a handmade mug. Start with the whole mug, cut to the glaze, then show it on the desk. Use only the words “Morning in a mug”. No prices or discounts."
+  },
+  {
+    "id": "canva-craft-references",
+    "date": "2026-12-04",
+    "product": "Canva Craft",
+    "title": "把产品照和手绘草图一起交给 AI 排版",
+    "summary": "Canva 的 Dream Lab 里，Craft 每次最多能参考 12 张图。可以用一张图指定产品，另一张图指定构图。",
+    "before": "按照纸上画的版式，把商品照裁好、摆到指定位置，再给文案腾地方。",
+    "after": "让 Craft 按草图安排商品位置，自己核对产品比例、留白和构图。",
+    "roles": ["design", "ops", "creator"],
+    "tags": ["images"],
+    "access": "limited",
+    "limit": "适用于 Canva 国际版的 Dream Lab，公告未说明免费生成额度或国内可画版本的支持情况。",
+    "source": "https://www.canva.com/newsroom/news/canva-craft-image-references/",
+    "publisher": "Canva",
+    "try": [
+      "拍一本自己的笔记本，再画一张左侧空白、右侧有矩形的构图草图。",
+      "打开 Canva 的 Dream Lab，选 Craft，依次添加照片和草图，粘贴示例。",
+      "对照草图检查位置，在左侧试放一行标题，看空间够不够。"
+    ],
+    "sample": "做一张横版文具店横幅。保留第一张图里笔记本的颜色、封面和装订方式。用第二张图的矩形确定笔记本的位置和大小。背景浅灰，左边留白，不加文字。"
+  },
+  {
+    "id": "jianying-video-foley",
+    "date": "2026-11-30",
+    "product": "剪映",
+    "title": "看着画面给静音视频补音效",
+    "summary": "Seed Audio 1.5 可以根据参考视频中的动作生成音效、对白和配乐，还支持把人声、音效、环境声分开输出。",
+    "before": "给开箱视频配音，要分别搜撕胶带、掀纸盒的声音，拖到对应画面。",
+    "after": "让工具按动作补声音，自己听声音与手部动作是否同步，有没有多余旁白。",
+    "roles": ["creator", "ops", "design"],
+    "tags": ["video", "audio"],
+    "access": "limited",
+    "limit": "剪映 PC 专业版的轨道音频模块和即梦网页版的音频生成已接入，公告未注明免费额度。",
+    "source": "https://seed.bytedance.com/zh/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production",
+    "publisher": "字节跳动 Seed",
+    "try": [
+      "拍一段 6 秒的开盒视频，画面里只留手和空纸盒，关掉原声。",
+      "在剪映 PC 端的音频模块选 Seed Audio 1.5，以这段视频为参考，粘贴示例。",
+      "回放开盖和合盖的瞬间，检查两次声音有没有提前或滞后。"
+    ],
+    "sample": "按视频里纸盒打开和合上的动作配音。开盖时有轻微纸板摩擦声，合盖时有一声短促的轻响。保留安静的室内底噪，不加人声和音乐。"
+  },
+  {
+    "id": "firefly-storyboards",
+    "date": "2026-11-10",
+    "product": "Adobe Firefly",
+    "title": "开拍前先把短片想法画成分镜",
+    "summary": "Firefly Boards 加入 Creative Agent，可以在同一块画板上讨论短片构思、制作风格参考板和分镜图。",
+    "before": "给同伴讲清楚拍摄计划，要逐个写镜头说明，找参考图，再拼成一页。",
+    "after": "让助手先画一版分镜，自己按场地、道具和机位删掉拍不了的镜头。",
+    "roles": ["creator", "design", "ops"],
+    "tags": ["video", "images", "planning"],
+    "access": "limited",
+    "limit": "需在 Firefly Boards 中看到 Creative Agent 入口，公告没有列出可用套餐和免费额度。",
+    "source": "https://blog.adobe.com/en/publish/2026/11/10/adobe-firefly-premiere-mobile-ways-create-videos-edit-content-perfect-soundtrack-stories",
+    "publisher": "Adobe",
+    "try": [
+      "打开 Firefly Boards，新建画板，选择 Creative Agent。",
+      "用示例生成四格分镜，按顺序看一遍，标出最难拍的一格。",
+      "要求把这一格改成固定机位，核对四格的道具和光线是否连续。"
+    ],
+    "sample": "为一条 12 秒的手冲咖啡短片画四格分镜。依次拍铺滤纸、倒咖啡粉、注水、端杯。全程只有一张桌子、一只白瓷杯和一部手机，用窗边自然光。每格标明景别和秒数。"
+  },
+  {
+    "id": "seedream-transparent-assets",
+    "date": "2026-11-09",
+    "product": "即梦 AI",
+    "title": "直接生成透明底插画，放进课件就能用",
+    "summary": "Seedream 5.5 可以直接生成带透明度的图像。像叶片间的空隙、半透明水彩边缘，也能随插图一起保留。",
+    "before": "给课件加一片水彩叶子，得先去掉白底，再一点点修边。",
+    "after": "让模型直接出透明素材，自己换深浅两种底色，检查白边和假透明格。",
+    "roles": ["design", "teacher", "creator", "office"],
+    "tags": ["images", "slides"],
+    "access": "limited",
+    "limit": "即梦网页版和豆包等平台分批上线，需能选到 Seedream 5.5，公告未说明免费额度。",
+    "source": "https://seed.bytedance.com/zh/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5",
+    "publisher": "字节跳动 Seed",
+    "try": [
+      "在即梦网页版进入「创作」，在生成或画布中选 Seedream 5.5。",
+      "粘贴示例生成一枝水彩叶，下载保留透明度的原图。",
+      "把插图放到幻灯片上，分别换白底和深蓝底，放大检查叶缘。"
+    ],
+    "sample": "生成一枝淡绿色水彩银杏叶，三片叶子互相错开，边缘有半透明的颜料晕染。背景完全透明，保留枝叶间的空隙，输出带透明通道的图像。不要白底、方格或阴影。"
+  },
+  {
+    "id": "chatgpt-looping-gif",
+    "date": "2026-11-04",
+    "product": "ChatGPT",
+    "title": "用一句话做循环播放的表情动图",
+    "summary": "ChatGPT Images 2.6 支持用文字生成循环 GIF，也可以让一张静态插画里的角色动起来。",
+    "before": "做一张群聊动图，要画出几个动作，再拼成连续播放的 GIF。",
+    "after": "让 ChatGPT 生成循环动图，自己检查动作衔接和小尺寸下的辨识度。",
+    "roles": ["creator", "ops", "design", "life"],
+    "tags": ["images", "video"],
+    "access": "free",
+    "limit": "在 ChatGPT 支持地区向所有套餐开放，图像生成额度随套餐变化。",
+    "source": "https://openai.com/index/introducing-images-2-6/",
+    "publisher": "OpenAI",
+    "try": [
+      "新建 ChatGPT 对话，粘贴示例，明确要求输出循环 GIF。",
+      "打开生成的动图，连续看三遍，留意首尾有没有突然跳动。",
+      "把动图缩到聊天表情大小，若动作看不清，要求放大角色再试。"
+    ],
+    "sample": "做一个正方形、无字、循环播放的 GIF 表情。原创角色是一只背着黄色小书包的白猫，它抬起右爪挥两下，再回到最初的姿势。背景纯蓝，镜头固定，白猫占画面八成。"
+  },
+  {
+    "id": "vids-free-hd",
+    "date": "2026-09-23",
+    "product": "Google Vids",
+    "title": "用免费账号给演示做一段高清短片",
+    "summary": "Google Vids 接入 Gemini Omni 1.1 Flash，个人 Google 账号也能用文字生成 1080p 视频，创建时可以调整片长。",
+    "before": "想用几秒画面演示植物发芽，得先找素材，再裁到适合播放的长度。",
+    "after": "让 Vids 先做示意动画，自己核对过程顺序，展示时注明这是模拟画面。",
+    "roles": ["teacher", "student", "creator", "office"],
+    "tags": ["video", "slides"],
+    "access": "free",
+    "limit": "需用电脑登录可使用 Vids 的 Google 账号，免费生成次数有限，部分付费套餐提供更多次数。",
+    "source": "https://blog.google/products-and-platforms/products/workspace/gemini-omni-in-google-vids/",
+    "publisher": "Google",
+    "try": [
+      "在电脑浏览器打开 vids.new，选择「Create AI videos」。",
+      "选择 Gemini Omni 1.1 Flash，粘贴示例并选较短的时长。",
+      "暂停看根和芽出现的顺序，与教材对照，在演示页标明「AI 模拟」。"
+    ],
+    "sample": "用固定镜头做一段简洁的二维科普动画。透明玻璃杯内的湿棉花上有一粒绿豆，种皮裂开，胚根先向下伸长，随后幼芽向上生长。背景纯白，不出现文字。"
+  },
+  {
+    "id": "elevenmusic-lossless",
+    "date": "2026-09-11",
+    "product": "ElevenMusic",
+    "title": "给播客做片头曲，免费版也能下载无损音频",
+    "summary": "ElevenMusic 默认用 Music v2.5 按描述或参考素材生成音乐。发布时所有套餐均支持无损下载，免费版每天可下载 5 次。",
+    "before": "给口播找片头，要逐首试听素材库，截取合适的节奏和长度。",
+    "after": "让工具按时长、乐器和节奏生成片头，自己叠一段旁白听人声是否清楚。",
+    "roles": ["creator", "ops"],
+    "tags": ["audio"],
+    "access": "free",
+    "limit": "引用其他艺人歌曲生成的曲目不能下载。对外使用前请核对当前套餐的署名要求。",
+    "source": "https://elevenlabs.io/blog/music-v2-5-model",
+    "publisher": "ElevenLabs",
+    "try": [
+      "在 ElevenMusic 新建音乐，粘贴示例，生成一段无歌词的片头。",
+      "一边播放一边念「欢迎来到周末散步」，听第三秒后人声是否清楚。",
+      "确认鼓点没盖过说话声，再选择无损下载，保存试听版。"
+    ],
+    "sample": "给一档城市散步播客写一段 10 秒器乐片头。木吉他弹三个轻快的音，第三秒以后只留轻柔和弦，给旁白让出空间。不要鼓点、人声或歌词，结尾自然淡出。"
+  },
+  {
+    "id": "seedance-timed-edits",
+    "date": "2026-07-31",
+    "product": "即梦 AI",
+    "title": "用起止秒数指定视频里要改的一段",
+    "summary": "Seedance 2.5 支持按时间戳定向编辑视频，单次生成时长也从 15 秒延长到 30 秒。",
+    "before": "想在视频中间加一个小效果，要手动切开素材、叠特效，再拼回去。",
+    "after": "让模型按秒数改指定片段，自己检查改动前后的画面、声音是否连续。",
+    "roles": ["creator", "design", "ops"],
+    "tags": ["video"],
+    "access": "limited",
+    "limit": "即梦网页端或豆包专业版需能选到 Seedance 2.5，实际排队时长和可用额度看账号页面。",
+    "source": "https://seed.bytedance.com/zh/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5",
+    "publisher": "字节跳动 Seed",
+    "try": [
+      "用手机固定机位拍 8 秒桌面，画面中央放一只空杯。",
+      "在即梦的视频生成里选 Seedance 2.5，加入视频并粘贴示例。",
+      "对照原片查看第 1、4、7 秒，确认只有中间出现星星。"
+    ],
+    "sample": "只编辑参考视频的第 3 秒到第 5 秒。让三颗小小的金色星星从杯口升起后消失。杯子的颜色和位置、桌面纹理、镜头和原声始终保持不变。"
+  },
+  {
+    "id": "gemini-personal-images",
+    "date": "2026-06-29",
+    "product": "Gemini",
+    "title": "美国用户可免费让 Gemini 参考自己的相册作画",
+    "summary": "4 月先向美国 Google AI Plus、Pro 和 Ultra 订阅用户推出的个性化生图，6 月起对符合条件的美国用户免费开放，可经授权参考 Google 相册。",
+    "before": "做旅行纪念卡，要先翻相册、挑照片，再逐张上传作参考。",
+    "after": "让 Gemini 从已授权的相册里找参考图，自己确认地点和素材，排除人脸与隐私信息。",
+    "roles": ["life", "creator"],
+    "tags": ["images"],
+    "access": "unlocked",
+    "limit": "本次免费开放仅指符合条件的美国用户。需要主动启用 Personal Intelligence 并连接 Google 相册，不愿授权可跳过。",
+    "source": "https://blog.google/innovation-and-ai/products/gemini-app/personal-intelligence-nano-banana-us-expansion/",
+    "previousSource": "https://blog.google/innovation-and-ai/products/gemini-app/personal-intelligence-nano-banana/",
+    "publisher": "Google",
+    "try": [
+      "在已授权连接 Google 相册的 Gemini 账号里，选一次自己的旅行作主题。",
+      "将示例中的「最近一次旅行」换成目的地，再发送。",
+      "核对参考图是否来自那次旅行，检查成图有没有人脸、车牌或地址。"
+    ],
+    "sample": "请参考我在 Google 相册里最近一次旅行的自然风景照，做一张水彩明信片。只画风景，不画人物、车牌、门牌或文字。如果找不到对应照片，先提醒我。"
+  },
+  {
+    "id": "kaipai-video-planning",
+    "date": "2026-06-17",
+    "product": "开拍",
+    "title": "用一条活动通知准备短视频口播",
+    "summary": "美图为开拍加入 AI 助手，覆盖从选题策划到制作成片的过程。可以先给一段活动信息，试做两个开场。",
+    "before": "把群公告改成口播，要自己找切入点、写开头，再掐表试读。",
+    "after": "让助手试写两种角度的开场，自己核对时间、地点、参加条件，再选一版试录。",
+    "roles": ["ops", "creator", "teacher"],
+    "tags": ["writing", "planning", "video"],
+    "access": "limited",
+    "limit": "需要能看到开拍的 AI 助手入口，美图发布稿未注明适用套餐和免费次数。",
+    "source": "https://www.meitu.com/zh/media/438",
+    "publisher": "美图",
+    "try": [
+      "打开开拍 AI 助手，粘贴模拟的读书会通知。",
+      "核对两版开场，划掉通知里没提到的承诺。",
+      "选一版用手机试读 15 秒，超时就删掉一句铺垫。"
+    ],
+    "sample": "社区旧书交换会定在周日下午两点，地点是松林社区二楼阅览室。每人限带两本书，无需报名。请写两版 15 秒口播，一版从书架太满讲起，一版直接邀请读者。只用通知里的事实。"
+  }
+]

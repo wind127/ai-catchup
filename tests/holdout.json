@@ -1,0 +1,192 @@
+[
+  {
+    "role": "office",
+    "months": 1,
+    "task": "",
+    "free": false,
+    "need": "最近一个月，哪些变化最能帮我处理邮件、跟进会议和汇报进度？",
+    "expected": [
+      "gemini-productivity-plugin",
+      "meet-mandarin-notes",
+      "sheets-canvas-chinese"
+    ]
+  },
+  {
+    "role": "office",
+    "months": 12,
+    "task": "writing",
+    "free": true,
+    "need": "不想再买订阅，想更快把口头交代和零散想法整理成能发出去的通知或邮件。",
+    "expected": [
+      "dictate-live",
+      "gemini-inline-files",
+      "gmail-help-me-write-free"
+    ]
+  },
+  {
+    "role": "student",
+    "months": 3,
+    "task": "",
+    "free": false,
+    "need": "快到期末了，想把散落的课堂材料收好，再用来复习和自测。",
+    "expected": [
+      "camera-scan",
+      "notebook-sites",
+      "chat-flashcards"
+    ]
+  },
+  {
+    "role": "student",
+    "months": 6,
+    "task": "research",
+    "free": true,
+    "need": "想找不用付费、可以针对所学内容出题并检验自己是否掌握的方法。",
+    "expected": [
+      "chat-flashcards",
+      "search-practice-quizzes"
+    ]
+  },
+  {
+    "role": "teacher",
+    "months": 6,
+    "task": "",
+    "free": false,
+    "need": "过去半年里，有哪些新办法能把备课材料变成学生可以主动参与的课堂活动？",
+    "expected": [
+      "classroom-guided",
+      "notebook-sites",
+      "chat-flashcards"
+    ]
+  },
+  {
+    "role": "teacher",
+    "months": 3,
+    "task": "slides",
+    "free": false,
+    "need": "准备公开课时，想少花时间找插图、做演示素材和统一课件版式。",
+    "expected": [
+      "seedream-transparent-assets",
+      "slides-bulk-restyle",
+      "vids-free-hd"
+    ]
+  },
+  {
+    "role": "creator",
+    "months": 1,
+    "task": "",
+    "free": false,
+    "need": "一个人做短视频账号，这个月有哪些新工具能帮我处理画面和声音？",
+    "expected": [
+      "pomelli-photo-promo",
+      "jianying-video-foley",
+      "gemini-object-edit"
+    ]
+  },
+  {
+    "role": "creator",
+    "months": 6,
+    "task": "audio",
+    "free": false,
+    "need": "给新一期节目做后期，想尽量少花时间找配乐和对音效。",
+    "expected": [
+      "elevenmusic-lossless",
+      "jianying-video-foley"
+    ]
+  },
+  {
+    "role": "design",
+    "months": 3,
+    "task": "",
+    "free": false,
+    "need": "最近一季有哪些变化能帮我更快完成海报初稿和客户要求的局部改动？",
+    "expected": [
+      "canva-craft-references",
+      "gemini-object-edit",
+      "seedream-transparent-assets"
+    ]
+  },
+  {
+    "role": "design",
+    "months": 6,
+    "task": "images",
+    "free": true,
+    "need": "想用免费功能改好现有视觉素材，做成适合社交平台传播的静态图和动图。",
+    "expected": [
+      "gemini-object-edit",
+      "chatgpt-looping-gif"
+    ]
+  },
+  {
+    "role": "dev",
+    "months": 3,
+    "task": "",
+    "free": false,
+    "need": "想知道日常开发里切换任务、整理提交和检查改动有哪些新办法。",
+    "expected": [
+      "codex-cli-live-threads",
+      "github-desktop-commit-groups",
+      "github-copilot-browser-preview"
+    ]
+  },
+  {
+    "role": "dev",
+    "months": 12,
+    "task": "code",
+    "free": true,
+    "need": "还没订阅编程助手，想先免费让它实际跑一个小开发任务。",
+    "expected": [
+      "codex-chatgpt-free",
+      "gemini-free-managed-agents"
+    ]
+  },
+  {
+    "role": "ops",
+    "months": 1,
+    "task": "",
+    "free": false,
+    "need": "这个月要负责活动上线，从做宣传到跟踪进度，有哪些变化值得先试？",
+    "expected": [
+      "pomelli-photo-promo",
+      "gemini-object-edit",
+      "sheets-canvas-chinese",
+      "gemini-productivity-plugin"
+    ]
+  },
+  {
+    "role": "ops",
+    "months": 6,
+    "task": "planning",
+    "free": false,
+    "need": "活动项目里常有多人反复变更安排，想尽快把最终分工和进度理清楚。",
+    "expected": [
+      "gemini-productivity-plugin",
+      "sheets-canvas-chinese",
+      "notion-solo-notetaker"
+    ]
+  },
+  {
+    "role": "life",
+    "months": 12,
+    "task": "",
+    "free": false,
+    "need": "平时不追新工具，想了解能直接解决日常购物、出门交流或朋友聚餐小麻烦的变化。",
+    "expected": [
+      "qwen-shopping",
+      "live-translate",
+      "interactive-calculator",
+      "doubao-live"
+    ]
+  },
+  {
+    "role": "life",
+    "months": 3,
+    "task": "planning",
+    "free": true,
+    "need": "想不花订阅费，把周末朋友小聚的准备、活动和分账安排好。",
+    "expected": [
+      "gemini-errands",
+      "movie-planner",
+      "interactive-calculator"
+    ]
+  }
+]

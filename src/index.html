@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI CatchUp · 我错过了什么？</title>
+  <meta name="description" content="选好职业和离开时长，读一份有出处的 AI 简报。看看哪些活能交给 AI、哪些功能可以免费试，今天花十分钟做一件事。">
+  <meta name="theme-color" content="#e4f2ff">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%231654d9' d='M0 15 40 2 23 38 16 23 33 8 13 20Z'/%3E%3C/svg%3E">
+  <style>/*STYLE*/</style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="AI CatchUp 首页">
+        <svg width="39" height="38" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <path d="M0 15 40 2 13 21Z" fill="#3886ff"/><path d="m40 2-25 23 6 9Z" fill="#103891"/>
+          <path d="M40 2 12 20 11 32Z" fill="#92c8ff"/><path d="m11 32 5-9L40 2Z" fill="#123d9d"/><path d="M40 2 16 23 27 36Z" fill="#1654d9"/>
+        </svg>AI CatchUp
+      </a>
+      <nav aria-label="主菜单">
+        <button data-action="archive"><span data-icon="archive"></span>更新档案</button>
+        <button data-action="saved"><span data-icon="save"></span>我的收藏<span id="count"></span></button>
+        <a href="https://github.com/wind127/ai-catchup" target="_blank" rel="noopener noreferrer" class="github" aria-label="GitHub 开源仓库"><span data-icon="github"></span> <span>GitHub</span></a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section id="home" aria-labelledby="headline">
+      <div class="sky">
+        <div class="wrap scene">
+          <!--FLIGHT-->
+          <div class="intro">
+            <h1 id="headline" tabindex="-1">没追 AI 的这段时间，<br><em>我错过了什么？</em></h1>
+            <p>按你的工作和离开时长，补上真正用得上的 AI 变化。</p>
+          </div>
+        </div>
+      </div>
+      <div class="wrap">
+        <form id="choices">
+          <label class="field">
+            <span data-icon="work"></span>
+            <span>我的职业或场景</span>
+            <select id="role" aria-label="我的职业或场景"></select><span data-icon="down"></span>
+          </label>
+          <label class="field">
+            <span data-icon="calendar"></span>
+            <span>多久没关注 AI 了</span>
+            <select id="period" aria-label="多久没关注 AI 了"></select><span data-icon="down"></span>
+          </label>
+          <button class="primary generate" type="submit">生成我的简报<span data-icon="right"></span></button>
+          <label id="custom" hidden>从哪天开始补 <input type="date" id="since"></label>
+        </form>
+        <p class="edition" id="dateline"></p>
+        <section class="preview" aria-labelledby="fresh">
+          <div class="heading">
+            <h2 id="fresh">近期精选</h2>
+            <button class="text" data-action="archive">查看全部<span data-icon="next"></span></button>
+          </div>
+          <div id="recent"></div>
+        </section>
+      </div>
+    </section>
+    <section id="report" class="wrap" hidden></section>
+    <noscript>请启用 JavaScript 在本机生成简报。不需要注册或联网。</noscript>
+  </main>
+  <footer class="wrap">
+    <span>AI CatchUp · <span id="issue"></span></span>
+    <button data-action="about">收录与排序说明</button>
+  </footer>
+  <dialog id="library" aria-labelledby="libname">
+    <div class="dialogtop"><h2 id="libname"></h2><button class="close" aria-label="关闭" data-action="close" data-icon="x"></button></div>
+    <div class="librarytools">
+      <input type="search" id="find" placeholder="搜工具、任务或关键词" aria-label="搜索更新">
+      <select id="kind" aria-label="按免费情况筛选">
+        <option value="all">全部费用</option><option value="free">含免费入口</option><option value="unlocked">从付费到免费</option>
+      </select>
+    </div>
+    <div id="results"></div>
+  </dialog>
+  <dialog id="detail" aria-labelledby="itemname"></dialog>
+  <div id="notice" role="status"></div>
+  <script>/*APP*/</script>
+</body>
+</html>

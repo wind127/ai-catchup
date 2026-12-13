@@ -1,0 +1,414 @@
+[
+  {
+    "id": "recording-review",
+    "date": "2026-12-11",
+    "product": "ChatGPT",
+    "title": "从录屏里找到出错的那一秒",
+    "summary": "GPT-6.3 Astra 开始支持在 Work 和 Codex 里分析上传视频，可以结合声音和画面追问某个时间点。",
+    "before": "逐秒拖动录屏，手写复现过程",
+    "after": "让模型列出操作和时间点，对照原片复核，尤其注意听错的语音。",
+    "roles": [
+      "dev",
+      "ops",
+      "creator",
+      "teacher"
+    ],
+    "tags": [
+      "video",
+      "audio"
+    ],
+    "access": "paid",
+    "limit": "仅限已获权限的 Plus、Pro、Business 和 Enterprise 用户。音频支持依客户端而异。",
+    "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "publisher": "OpenAI",
+    "try": [
+      "用空白演示文档录一段切换标题和撤销的操作。",
+      "在有权限的 Work 或 Codex 中选择 GPT-6.3 Astra，附上录屏。",
+      "复制示例，对照时间轴确认它找到的第一次变化。"
+    ],
+    "sample": "请按时间列出这段录屏里的每一步操作，找出第一次撤销发生在几秒。只写画面可以确认的事实，声音不清楚就标记未知。"
+  },
+  {
+    "id": "live-translate",
+    "date": "2026-12-02",
+    "product": "Google 翻译",
+    "title": "戴着耳机听外语，试试新版实时翻译",
+    "summary": "Gemini 4 Live Translate 开始接入手机上的 Google 翻译，缩短开始翻译前的等待，支持 70 多种语言。",
+    "before": "听一句就暂停，再输入生词查意思",
+    "after": "先听连续译文，最后对照原句检查数字、时间和否定词。",
+    "roles": [
+      "life",
+      "student",
+      "teacher"
+    ],
+    "tags": [
+      "audio"
+    ],
+    "access": "limited",
+    "limit": "需 iOS 或 Android 的 Google 翻译及支持的语言组合。分批开放，Meet 的订阅条件另计。",
+    "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "publisher": "Google",
+    "try": [
+      "打开手机端 Google 翻译，选择实时翻译和两种语言。",
+      "戴好耳机，自己或用另一台设备读出这段英文。",
+      "看看译文有没有把周五误当成新的预约日。"
+    ],
+    "sample": "The appointment is no longer on Friday. We will meet on Thursday at a quarter past four, in room 203."
+  },
+  {
+    "id": "movie-planner",
+    "date": "2026-12-01",
+    "product": "ChatGPT",
+    "title": "把电影场次和出发时间放一起比较",
+    "summary": "可以询问附近影院、上映影片与场次，比较后再决定是否前往购票网站。",
+    "before": "在几个影院页面来回核对时间",
+    "after": "要求列出场次和链接，出门前在影院官网确认。",
+    "roles": [
+      "life"
+    ],
+    "tags": [
+      "planning"
+    ],
+    "access": "free",
+    "limit": "公告限美国，Free、Go、Plus 和未登录用户逐步开放。票价另计，不提供自动订票。",
+    "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "publisher": "OpenAI",
+    "try": [
+      "用示例地点代替个人地址，问周末的排片。",
+      "加上可接受的散场时间，让它缩短候选清单。",
+      "打开其中一个影院的页面确认场次，无需购票。"
+    ],
+    "sample": "查旧金山联合广场附近本周六下午的电影。只列晚上七点前能结束的两场，给出影院、片长及场次来源，信息不全不要推测。"
+  },
+  {
+    "id": "dictate-live",
+    "date": "2026-11-18",
+    "product": "ChatGPT",
+    "title": "说话时就能检查听写出来的文字",
+    "summary": "ChatGPT 听写支持边说边显示文字，也取消了原先十分钟的录制时长限制。",
+    "before": "一口气录完，再回头找识别错误",
+    "after": "边说边对照转写，手动核对数字，再整理成通知。",
+    "roles": [
+      "life",
+      "office",
+      "creator",
+      "student"
+    ],
+    "tags": [
+      "audio",
+      "writing"
+    ],
+    "access": "free",
+    "limit": "公告面向包括免费版在内的所有方案分批推出，需麦克风权限。",
+    "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "publisher": "OpenAI",
+    "try": [
+      "在输入框选择听写，点击波形查看转写。",
+      "朗读示例，留意改口后的时间和地点。",
+      "核对文字后再发送，检查成稿是否仍保留旧地点。"
+    ],
+    "sample": "请把我口述的内容改成 40 字以内的群通知。周三三点在东门集合，等一下，改成周四四点在西门，带一把伞。"
+  },
+  {
+    "id": "gemini-errands",
+    "date": "2026-11-17",
+    "product": "Gemini",
+    "title": "把一串家务变成可核对的待办",
+    "summary": "Gemini 的 Tasks 模式扩展了日常代办能力，可规划采购和安排日程，支持地区开始免费推出此次更新。",
+    "before": "把家人发来的零碎要求抄到不同清单里",
+    "after": "让助手准备采购与日程草案，自己核对数量和时间。",
+    "roles": [
+      "life"
+    ],
+    "tags": [
+      "planning",
+      "shopping"
+    ],
+    "access": "free",
+    "limit": "仅美国、日本、韩国、加拿大、澳大利亚和印度分批开放。高级操作另有限制。",
+    "source": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+    "publisher": "Google",
+    "try": [
+      "在支持的 Gemini 手机端切到 Tasks 模式。",
+      "试用示例，用模拟安排代替私人日历。",
+      "确认人数和日期，保留草案，不下单也不发邀请。"
+    ],
+    "sample": "周六下午三点有 4 位朋友来喝茶，家里有茶叶和两个杯子。帮我准备采购清单和当天倒计时安排。只给草稿，不联系他人，不修改日历。"
+  },
+  {
+    "id": "notebook-sites",
+    "date": "2026-11-16",
+    "product": "Gemini Notebook",
+    "title": "用笔记搭一张能点开的复习时间轴",
+    "summary": "原始笔记、研究材料可以直接变成交互网页，适合对照不同阶段或演示一段历史。",
+    "before": "把知识点手工排成表，再逐页配解释",
+    "after": "要求按来源做成交互时间轴，点开每个节点核对原文。",
+    "roles": [
+      "student",
+      "teacher"
+    ],
+    "tags": [
+      "research",
+      "docs"
+    ],
+    "access": "limited",
+    "limit": "公告面向 18 岁以上网页用户逐步开放，包含 Workspace 订阅用户。",
+    "source": "https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites/",
+    "publisher": "Google",
+    "try": [
+      "在网页端新建笔记本，把示例里的三条记录作为文本来源。",
+      "在对话框输入示例末尾的建站要求。",
+      "打开新标签页，逐项检查日期和解释能否在原文找到。"
+    ],
+    "sample": "模拟笔记。3 月 2 日播种，3 月 6 日第一棵萌芽，3 月 12 日长出第一对真叶。\n\n建站要求。Make me a site. 做一条中文时间轴，点开每个日期显示对应观察记录，不补写来源以外的过程。"
+  },
+  {
+    "id": "meeting-image",
+    "date": "2026-11-10",
+    "product": "腾讯会议",
+    "title": "把共享画面放回对应的会议纪要",
+    "summary": "录制纪要新增图文总结。系统可从屏幕共享里选取截图，配到对应的文字记录旁。",
+    "before": "边开会边截屏，会后再找截图对应哪一段",
+    "after": "先取图文初稿，检查配图是否对应最终结论，再决定哪些可以分享。",
+    "roles": [
+      "office",
+      "teacher",
+      "ops"
+    ],
+    "tags": [
+      "meetings",
+      "docs"
+    ],
+    "access": "limited",
+    "limit": "见 3.48.0 版本。需要录制和纪要权限，实际可用范围以账号为准。",
+    "source": "https://meeting.tencent.com/support/version/",
+    "publisher": "腾讯会议",
+    "try": [
+      "单人开会，开启录制，屏幕共享一页虚构的项目安排。",
+      "用示例里的两版计划切换一次画面，结束后查看图文总结。",
+      "检查时间和截图是否对应最终版本，删掉不需要的画面。"
+    ],
+    "sample": "第一版计划周一 10 点评审。切换画面后改口说明最终时间为周二 14 点，负责人小林，地点二楼。"
+  },
+  {
+    "id": "classroom-guided",
+    "date": "2026-11-03",
+    "product": "Google Classroom",
+    "title": "让学生按提示分步解题",
+    "summary": "Guided Learning 推向各地的 Google Classroom。可以把一个练习拆成一连串引导问题。",
+    "before": "为每种易错思路单独写一套追问",
+    "after": "先试跑引导问题，再由老师核对推理过程有没有直接泄露答案。",
+    "roles": [
+      "teacher",
+      "student"
+    ],
+    "tags": [
+      "research",
+      "writing"
+    ],
+    "access": "limited",
+    "limit": "需教师使用教育版账号，管理员为师生分别开启 Gemini。请在电脑端创建作业，题目要放在附件中。",
+    "currentSource": "https://support.google.com/edu/classroom/answer/18866217?hl=en",
+    "source": "https://blog.google/products-and-platforms/products/education/ai-learning-era-2026/",
+    "publisher": "Google",
+    "try": [
+      "将下方数学题保存为文档，在电脑端的测试课程里创建作业并附上文档。",
+      "选择 Guided Learning，点「创建并预览」，不要发布或输入学生资料。",
+      "故意混淆两次百分比的基数，看提示能否引导纠正。"
+    ],
+    "sample": "商品先降价 20%，再提价 20%，回到原价了吗？请先引导我画出两次变化各自的基数。每次只提一个问题，让我先回答。"
+  },
+  {
+    "id": "recording-notes",
+    "date": "2026-10-19",
+    "product": "腾讯会议",
+    "title": "把讨论录音整理成可编辑的笔记",
+    "summary": "录音笔可以边录边生成结构化纪要。云录制详情还可导出含时间轴、逐字稿和纪要的 Markdown 文件。",
+    "before": "听回放整理发言，再把内容复制到笔记",
+    "after": "导出初稿，保留待办项和时间轴，自己对照原声修正责任人。",
+    "roles": [
+      "office",
+      "student",
+      "teacher"
+    ],
+    "tags": [
+      "meetings",
+      "audio",
+      "docs"
+    ],
+    "access": "limited",
+    "limit": "见 3.47.0 版本。录音笔和云录制导出入口不同，需相应权限。",
+    "source": "https://meeting.tencent.com/support/version/",
+    "publisher": "腾讯会议",
+    "try": [
+      "先用自己的模拟发言试一遍录音笔，观察纪要变化。",
+      "核对临时变更，区分提议和最终决定。",
+      "如有云录制权限，在详情中导出 Markdown，检查时间点能否对应原话。"
+    ],
+    "sample": "周二先拟了个草案，原定由小吴周五送样。现在调整为小刘周四送样，小吴只负责核对地址。"
+  },
+  {
+    "id": "interactive-calculator",
+    "date": "2026-10-07",
+    "product": "ChatGPT",
+    "title": "在聊天里直接试算分摊方案",
+    "summary": "Intelligent UI 支持在回复中显示可操作的计算器、分摊工具与对比图，适合反复更换条件。",
+    "before": "每次改动一个数字就重新提问",
+    "after": "生成可调整的分摊表，变更人数后自己核对总数。",
+    "roles": [
+      "life",
+      "office",
+      "student"
+    ],
+    "tags": [
+      "sheets",
+      "planning"
+    ],
+    "access": "free",
+    "limit": "公告说明 Free 和 Go 从次日起开始推送，需支持的模型和聊天入口。",
+    "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "publisher": "OpenAI",
+    "try": [
+      "在 Chat 输入一段虚构聚餐记录。",
+      "要求提供能调整人数和总价的交互表，对比不同方案。",
+      "人数改为 4，检查合计是否仍等于原金额。"
+    ],
+    "sample": "5 个朋友聚餐共 240 元，请做一个能直接改人数和总价的交互式均摊计算器，分别列出每人金额和合计，显示四舍五入的尾差。"
+  },
+  {
+    "id": "camera-scan",
+    "date": "2026-10-01",
+    "product": "ChatGPT",
+    "title": "用手机把多页笔记扫成一份 PDF",
+    "summary": "iOS 端相机可以连续扫描多页，合成一个 PDF 后放进对话。",
+    "before": "分别拍照，给图片排好顺序再合并",
+    "after": "扫描后按页提取要点，对照纸面检查页序和手写数字。",
+    "roles": [
+      "student",
+      "teacher",
+      "office"
+    ],
+    "tags": [
+      "docs",
+      "research"
+    ],
+    "access": "limited",
+    "limit": "公告为 iOS 逐步推出，需要相机和文件上传权限。",
+    "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "publisher": "OpenAI",
+    "try": [
+      "在两张纸上分别写下两行模拟笔记。",
+      "打开 ChatGPT 相机，在更多菜单中选扫描，按顺序连拍。",
+      "检查 PDF，再让助手按页提取内容，核对两个编号。"
+    ],
+    "sample": "第一页仅写 A17，第二页仅写 B71。请按页列出看到的编号，模糊的字符用问号代替。"
+  },
+  {
+    "id": "chat-flashcards",
+    "date": "2026-09-22",
+    "product": "ChatGPT",
+    "title": "从讲义生成能反复练的记忆卡",
+    "summary": "聊天内可以生成交互式记忆卡，自己标记掌握程度，之后从资料库再次练习。",
+    "before": "把概念拆成问题和答案，逐张抄到卡片上",
+    "after": "先生成一小组卡片，翻面核对概念，再重练没记住的题。",
+    "roles": [
+      "student",
+      "teacher"
+    ],
+    "tags": [
+      "research",
+      "docs"
+    ],
+    "access": "free",
+    "limit": "网页和手机端面向所有方案开放，功能与文件额度以账号为准。",
+    "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "publisher": "OpenAI",
+    "try": [
+      "粘贴下面的复习提纲。",
+      "生成卡片后先回答再翻面，标出还不熟悉的概念。",
+      "回到资料库，打乱卡片抽查两道。"
+    ],
+    "sample": "请用交互式记忆卡帮助我区分比喻、拟人和排比。每张正面给一句原创例句，背面注明手法及一句解释，共 6 张。"
+  },
+  {
+    "id": "notebook-talk",
+    "date": "2026-09-15",
+    "product": "Gemini Notebook",
+    "title": "边听笔记边用语音追问",
+    "summary": "Gemini Notebook 引入围绕资料的实时语音对话、录音及交互式复习等功能。",
+    "before": "重新翻阅一整章笔记才能找到不懂的段落",
+    "after": "围绕给定的资料语音提问，回到原文核对关键术语。",
+    "roles": [
+      "student",
+      "teacher"
+    ],
+    "tags": [
+      "research",
+      "audio"
+    ],
+    "access": "limited",
+    "limit": "实时语音对话限年满 18 岁的移动端用户，需麦克风权限。首发面向 Google AI Ultra 订阅者，分阶段开放。",
+    "currentSource": "https://support.google.com/gemininotebook/answer/16179559?hl=en",
+    "source": "https://blog.google/innovation-and-ai/products/gemini-notebook/new-study-tools-september-2026/",
+    "publisher": "Google",
+    "try": [
+      "先放入一段自己写的例子，作为唯一资料。",
+      "选择笔记本语音对话，问它该如何理解最后一句。",
+      "对照原文，分清笔记中的事实和额外的推论。"
+    ],
+    "sample": "观察记录。甲盆每天光照 6 小时，乙盆 3 小时。甲盆发芽早一天。两盆浇水量未知。为什么还不能确定光照就是原因？"
+  },
+  {
+    "id": "doubao-live",
+    "date": "2026-08-05",
+    "product": "豆包",
+    "title": "对着实物说话，让豆包看着讲",
+    "summary": "豆包 App 上线 SeedRealtime 音视频交互，在视频通话中结合画面、说话内容和先后顺序回应。",
+    "before": "拍好多张照片，逐一解释自己正指向哪里",
+    "after": "直接在视频里指给它看，结合实物检查它有没有认错对象。",
+    "roles": [
+      "life",
+      "student",
+      "teacher"
+    ],
+    "tags": [
+      "audio",
+      "video"
+    ],
+    "access": "limited",
+    "limit": "需要更新豆包 App 和授权相机、麦克风。避免拍到他人和私人信息。",
+    "source": "https://seed.bytedance.com/zh/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction",
+    "publisher": "字节跳动 Seed",
+    "try": [
+      "准备一本书和一个杯子，放在没有个人信息的桌面。",
+      "在豆包对话框选打电话并开启视频，读出示例。",
+      "移动杯子，再追问一次，看回答是否随画面变化。"
+    ],
+    "sample": "请用简单英语描述我现在指的物品放在什么地方。等我移动杯子，再用另一句英语描述位置变化。"
+  },
+  {
+    "id": "qwen-shopping",
+    "date": "2026-05-11",
+    "product": "千问",
+    "title": "把购物要求变成并排对比",
+    "summary": "千问接入淘宝商品信息，淘宝消息页的千问购物助手可以围绕使用场景比较候选产品。",
+    "before": "打开多个详情页逐项抄录参数",
+    "after": "先整理两款商品的差异，再回到商家页面核对尺寸和价格。",
+    "roles": [
+      "life"
+    ],
+    "tags": [
+      "shopping"
+    ],
+    "access": "limited",
+    "limit": "此次发布面向中国用户。需要相应 App 入口及账号，商品信息可能变化。无需实际下单。",
+    "source": "https://home.alibabagroup.com/en-US/document-1991231293551017984",
+    "publisher": "阿里巴巴",
+    "try": [
+      "在淘宝的消息页找到千问购物助手。",
+      "输入示例，先让它问清要求，再并列候选。",
+      "打开一个商品的详情页，核对页面上是否有依据。"
+    ],
+    "sample": "找两款能放进宽 22 厘米书架的桌面收纳盒。请逐项列出外部尺寸、材质与分隔方式，未写明的项目留空。"
+  }
+]

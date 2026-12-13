@@ -1,0 +1,255 @@
+[
+  {
+    "id": "gemini-productivity-plugin",
+    "date": "2026-12-10",
+    "product": "Gemini",
+    "title": "从来回改口的邮件里提取最终待办",
+    "summary": "Gemini 推出办公效率插件。用 @ 调出后，可以从邮件往来中整理行动项，也能结合已授权的日历和邮件做早间简报。",
+    "before": "一串邮件里先定了周三，后面又改到周五，整理待办得逐封看谁说了算。",
+    "after": "让插件提取每件事的负责人和最新期限，自己回看最后一封邮件，确认旧日期已经作废。",
+    "roles": ["office", "ops"],
+    "tags": ["planning", "automation"],
+    "access": "free",
+    "limit": "在支持的地区和语言下，年满 18 岁的个人 Google 账号可用。需手动添加插件，读取真实邮件或日历需另行授权。",
+    "source": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html",
+    "publisher": "Google",
+    "try": [
+      "在 Gemini 侧栏进入 Customize，在 Discover 中找到并添加 Productivity suite。",
+      "新建对话，输入 @ 选中该插件，粘贴模拟邮件。练习时无需连接真实邮箱。",
+      "检查清单只留下周五交稿和周一校对，且没有把尚未确定的发布日当成任务。"
+    ],
+    "sample": "只分析以下模拟邮件，不访问邮箱或日历，不创建任务。列出每个人最终要做的事、截止时间和待确认项。第一封，小林周三交稿。第二封，交稿改到周五，小周下周一校对。第三封，发布日等校对后再定。"
+  },
+  {
+    "id": "meet-mandarin-notes",
+    "date": "2026-12-08",
+    "product": "Google Meet",
+    "title": "普通话会议也能自动记要点和转写原话",
+    "summary": "Meet 的自动笔记和会议转写新增普通话，可选简体或繁体中文。中文笔记目前只提供标准长度。",
+    "before": "开会时边听边记，会后还要问同事，讨论过的日期到底定了没有。",
+    "after": "让 Meet 先记下讨论，再用转写原文核对最后拍板的日期和负责人。",
+    "roles": ["office", "ops"],
+    "tags": ["meetings", "docs"],
+    "access": "paid",
+    "limit": "Workspace 商务标准版、Plus 等分批开放两项功能，每场限一种口语。个人 AI Pro 和 Ultra 仅含自动笔记，短会可能没有摘要。",
+    "source": "https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html",
+    "publisher": "Google",
+    "try": [
+      "用支持转写的账号开一场只有自己的测试会议，口语选普通话简体。",
+      "启动转写，确认出现转写提示后，朗读示例并停止转写。",
+      "结束会议，确认转写文件的保存位置。文件生成后检查两次日期是否都记对。"
+    ],
+    "sample": "原计划周三交初稿。刚核对过排期，初稿改到周五，由小林负责。发布日期还要等评审后再定。"
+  },
+  {
+    "id": "sheets-canvas-chinese",
+    "date": "2026-12-07",
+    "product": "Google 表格",
+    "title": "用中文把进度表变成能筛选的看板",
+    "summary": "Sheets canvas 新增简体中文等 28 种语言。用中文描述想看的数据，生成的看板标题、标签和控件也会用中文。",
+    "before": "每次周会前都要把任务按状态分组，再挨个数每个人手上有几件事。",
+    "after": "让 Gemini 按状态搭看板，自己筛选一位同事，把任务数和原表对一遍。",
+    "roles": ["office", "ops"],
+    "tags": ["sheets", "planning"],
+    "access": "paid",
+    "limit": "分批开放给部分 Workspace 套餐及 Google AI Pro、Ultra 等用户。需开启智能功能，账号语言须受支持，有用量限制。",
+    "source": "https://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html",
+    "publisher": "Google",
+    "try": [
+      "在新表格的 A1 粘贴示例，确认任务、负责人、状态分成三列。",
+      "打开 Gemini 侧栏，输入「创建一个按状态分列的中文看板，允许按负责人筛选」。",
+      "筛选小林，核对是否只剩海报和文案两张卡，且状态不同。"
+    ],
+    "sample": "任务\t负责人\t状态\n海报\t小林\t进行中\n场地\t小周\t已完成\n文案\t小林\t待开始"
+  },
+  {
+    "id": "notion-solo-notetaker",
+    "date": "2026-12-01",
+    "product": "Notion",
+    "title": "一个人说完想法，直接得到待办清单",
+    "summary": "Notion Notetaker 支持转写个人口述，提炼摘要和行动项。笔记还能接着整理成项目计划或跟进文稿。",
+    "before": "灵感先录成语音，回去重听，逐条抄下要做的事。",
+    "after": "把想法讲给 Notion，检查它有没有把还在犹豫的选项写成已决定的任务。",
+    "roles": ["office", "creator", "design", "ops"],
+    "tags": ["audio", "planning", "docs"],
+    "access": "paid",
+    "limit": "需 Business、Enterprise 或符合条件的移动订阅。生成摘要至少需要一分钟录音，录到其他人前须取得同意。",
+    "source": "https://www.notion.com/releases/2026-12-01",
+    "publisher": "Notion",
+    "try": [
+      "在自己的 Notion 私人页面输入 /meet，选择开始转写。",
+      "按示例口述活动计划，展开讲讲每件事的准备过程，说满一分钟后停止。",
+      "查看自动摘要，确认周四的任务是询价，印不印海报尚未决定。"
+    ],
+    "sample": "我在筹备周末的读书会。周二要确定场地，周三发报名表。海报先别印，周四只问打印店价格。是否印刷要看报名人数，目前没定。"
+  },
+  {
+    "id": "powerpoint-source-picker",
+    "date": "2026-11-30",
+    "product": "PowerPoint",
+    "title": "直接选一段 Teams 聊天做汇报初稿",
+    "summary": "PowerPoint 的 Copilot 新增邮件、会议、Teams 聊天和人员等资料来源。做演示时可以直接指定要参考的对话。",
+    "before": "从群聊里翻出进度和风险，复制到文档，再拆成几页汇报。",
+    "after": "选定聊天让 Copilot 生成几页初稿，再回到原对话核实数字和待确认项。",
+    "roles": ["office", "ops"],
+    "tags": ["slides", "meetings"],
+    "access": "limited",
+    "limit": "需工作账号能使用 PowerPoint 中的 Copilot，且来源选择器可读取相应 Teams 对话。具体权限由组织设置决定。",
+    "source": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--november-2026/4576395",
+    "publisher": "Microsoft",
+    "try": [
+      "把模拟进度放到只有自己的 Teams 测试聊天里。",
+      "在 PowerPoint 的 Copilot 来源中选择这段聊天，要求「做两页汇报，分别列出已完成和待确认」。",
+      "核对已完成的只有 8 家，另 2 家没有被算进签约数。"
+    ],
+    "sample": "试点计划覆盖 10 家门店。小张已与 8 家签约，另 2 家还在审合同。小张周五跟进，正式启动日期待确认。"
+  },
+  {
+    "id": "slides-bulk-restyle",
+    "date": "2026-10-30",
+    "product": "Google 幻灯片",
+    "title": "一次统一整套幻灯片的标题样式",
+    "summary": "Gemini 可以根据一条指令在多页甚至整套演示文稿中修改内容和样式，改完的幻灯片仍可逐项编辑。",
+    "before": "合并同事的汇报后，得一页页检查标题字号、颜色和位置。",
+    "after": "让 Gemini 批量统一标题，再检查长标题有没有被截断、正文数字有没有变。",
+    "roles": ["office", "teacher", "design"],
+    "tags": ["slides"],
+    "access": "paid",
+    "limit": "首发仅支持英语。适用于部分 Workspace 套餐及 Google AI Pro、Ultra 等用户，受使用额度限制。",
+    "source": "https://workspaceupdates.googleblog.com/2026/10/edit-entire-presentations-with-gemini-in-Google-Slides.html",
+    "publisher": "Google",
+    "try": [
+      "新建两页幻灯片，标题分别写报名和到场，设成不同颜色，正文填 56 人和 43 人。",
+      "把示例英文指令粘贴到 Gemini 侧栏，要求只统一标题。",
+      "检查两页标题是否同色同字号，正文仍为 56 人和 43 人。"
+    ],
+    "sample": "Make every slide title dark blue and 32 pt. Keep all body text and numbers exactly as they are."
+  },
+  {
+    "id": "gemini-inline-files",
+    "date": "2026-10-29",
+    "product": "Gemini",
+    "title": "在聊天里做一页 PDF，选中一句就能改",
+    "summary": "Gemini 现在能在对话里生成、预览和修改 PDF。选中一段就可以要求局部重写，也能自己直接编辑。",
+    "before": "把聊天里的文案复制到文档，排好版，发现一句不对又得改完重新导出。",
+    "after": "让 Gemini 直接做出 PDF 预览，选中要改的一句，最后核对时间、地点和分页。",
+    "roles": ["office", "teacher", "student", "life"],
+    "tags": ["docs", "writing"],
+    "access": "free",
+    "limit": "在 Gemini 已开放的地区，个人 Google 账号也能用。网页和手机均支持 PDF，表格、演示等其他格式仅支持网页。",
+    "source": "https://workspaceupdates.googleblog.com/2026/10/create-preview-and-edit-files-directly-in-the-Gemini-app.html",
+    "publisher": "Google",
+    "try": [
+      "在 Gemini 新对话中粘贴示例，打开生成的 PDF 预览。",
+      "选中最后一条提醒，请它改成更亲切的说法。",
+      "确认文件只有一页，时间仍为周六上午十点，地点没变，也没多出收费信息。"
+    ],
+    "sample": "生成一页可下载的中文 PDF 活动通知。标题用「周末图书交换会」。时间是周六上午十点，地点是社区二楼阅览室。最后单列一条提醒「请自带一本想交换的书」。不添加其他信息。"
+  },
+  {
+    "id": "excel-jump-to-edits",
+    "date": "2026-09-23",
+    "product": "Excel",
+    "title": "点一下回复，跳到 AI 改过的单元格",
+    "summary": "Excel 的 Copilot 会在回复里附上定位链接，点击即可找到刚改动的区域、新工作表、图表等对象。",
+    "before": "AI 说已加好公式，还得翻遍工作表找它到底改了哪里。",
+    "after": "从回复跳到改动位置，点开单元格核对公式和引用范围。",
+    "roles": ["office", "ops"],
+    "tags": ["sheets"],
+    "access": "limited",
+    "limit": "适用于可使用 Copilot 编辑功能的 Excel Windows、Mac 或网页版，需有工作簿编辑权限。",
+    "source": "https://learn.microsoft.com/en-us/microsoft-365-copilot/release-notes",
+    "publisher": "Microsoft",
+    "try": [
+      "在空白测试工作簿中打开 Copilot 的编辑功能。",
+      "提交示例，让它在新工作表写入数据和公式，再点击回复里的定位链接。",
+      "检查总计是否为 48，把第一笔改成 20，确认总计跟着变成 56。"
+    ],
+    "sample": "新建名为「活动支出」的工作表。在 A1 和 B1 写项目、金额，下面依次填入纸张 12、胶带 6、展板 30。在 B5 用 SUM 公式汇总 B2 到 B4。"
+  },
+  {
+    "id": "feishu-proactive-brief",
+    "date": "2026-09-01",
+    "product": "飞书豆包工作伙伴",
+    "title": "把日程和待办合成每日提醒，试用已结束",
+    "summary": "「主动工作」会结合日程、聊天、文档和待办，在飞书里推送每日前瞻、回顾和会议提醒。9 月起这项功能开始计费。",
+    "before": "每天上班先翻日历，再查群聊和待办，拼出今天要准备的事。",
+    "after": "先看工作伙伴整理的前瞻，再回到日历确认临时改期和时间冲突。",
+    "roles": ["office", "ops"],
+    "tags": ["planning", "meetings", "automation"],
+    "access": "paid",
+    "limit": "仅限飞书，需管理员允许并由本人开启。按公告，有有效推送的法定工作日扣 20 点，普通对话另计。",
+    "source": "https://aily.feishu.cn/hc/1u7kleqg_1cnvbb55",
+    "publisher": "飞书",
+    "try": [
+      "在飞书里查看工作伙伴的「主动工作」开关和额度，先保持原设置。",
+      "用已有的 AI 对话粘贴示例，模拟一张每日前瞻，体验时无需开启付费推送。",
+      "检查是否找出重叠的 15 分钟，再判断自己是否每天都需要这种提醒。"
+    ],
+    "sample": "只根据下面的模拟日程写一张今日前瞻，列出会前准备和时间冲突，不要修改日历。上午十点到十点四十五分培训，十点半到十一点客户会，客户会前要准备新版演示稿。"
+  },
+  {
+    "id": "search-practice-quizzes",
+    "date": "2026-08-19",
+    "product": "Google 搜索",
+    "title": "用英语搜一个考点，直接做带解析的小测",
+    "summary": "Google 搜索将交互式练习题免费开放到全球英语版 AI 模式和 AI 概览。答题后可以查看每个选项的解释和延伸资料。",
+    "before": "学完一个语法点，四处找例题，还要另外查错因。",
+    "after": "让搜索现场出题，先作答再看解释，拿有疑问的答案和教材核对。",
+    "roles": ["student", "teacher"],
+    "tags": ["research", "writing"],
+    "access": "free",
+    "limit": "面向 Google 搜索 AI 模式或 AI 概览可用地区的英语用户，需用英文提问。",
+    "source": "https://blog.google/products-and-platforms/products/search/back-to-school-study-tools/",
+    "publisher": "Google",
+    "try": [
+      "把 Google 搜索切换至英语，打开 AI Mode，粘贴示例。",
+      "先独立完成三道题，再打开每题解析。",
+      "找出一道容易混淆的题，把主语从单数换成复数，看答案是否也需要改变。"
+    ],
+    "sample": "Create an interactive three-question quiz on subject-verb agreement for English learners. Include a sentence about a box of pencils and explain each option after I answer."
+  },
+  {
+    "id": "wukong-office-skills",
+    "date": "2026-04-10",
+    "product": "钉钉悟空",
+    "title": "按项目整理对话，再用办公技能做交接表",
+    "summary": "悟空 v0.9.24 支持把相关会话归入同一个项目，并更新了 Word、Excel 和 PPT 生成与处理技能。",
+    "before": "临时接手活动时，要从不同对话里找材料，再手工建一张交接表。",
+    "after": "把相关对话归到同一项目，提供汇总材料生成 Excel，自己补齐还没定的负责人。",
+    "roles": ["office", "ops"],
+    "tags": ["docs", "sheets", "planning"],
+    "access": "limited",
+    "limit": "需悟空 v0.9.24 或更高版本，并能使用 Excel 技能。具体可用额度以账号和组织设置为准。",
+    "source": "https://wukong.dingtalk.com/docs/changelog/",
+    "publisher": "钉钉",
+    "try": [
+      "在悟空工作区创建一个「展会交接」测试项目。",
+      "在项目里新建会话，选择 Excel 技能并粘贴示例。",
+      "打开交接表，核对三行任务，确认撤展负责人和设备归还日期没有被杜撰。"
+    ],
+    "sample": "请生成 Excel 交接表，每项一行，列为任务、负责人、截止时间。缺失信息写「待确认」。小陈周三下午搭展台，周五晚上撤展但还没安排人，小郭负责归还设备，时间没定。"
+  },
+  {
+    "id": "gmail-help-me-write-free",
+    "date": "2026-01-08",
+    "product": "Gmail",
+    "title": "Gmail 的 AI 代写和润色开始免费开放",
+    "summary": "此前面向订阅用户的「帮我写」开始免费开放。可以在写信窗口起草邮件、调整措辞，也能使用新版建议回复。",
+    "before": "写一封英文改期邮件，反复查用词，担心语气太硬。",
+    "after": "让 Gmail 起草并压缩篇幅，自己核实时间、称呼，以及有没有擅自替对方确认。",
+    "roles": ["office", "student", "life"],
+    "tags": ["writing"],
+    "access": "unlocked",
+    "limit": "公告从美国英语用户开始分批开放，其他地区看账号入口。高级校对 Proofread 在公告中仍限 Google AI Pro 和 Ultra。",
+    "source": "https://blog.google/products-and-platforms/products/gmail/gmail-is-entering-the-gemini-era/",
+    "previousSource": "https://blog.google/products-and-platforms/products/gmail/how-to-use-gemini-gmail-app/",
+    "publisher": "Google",
+    "try": [
+      "在 Gmail 新建一封空邮件，留空收件人，选择 Help me write。",
+      "粘贴英文示例生成初稿，再用 Shorten 缩短。",
+      "检查是否用问句提出改期、保留两个时间。练习只看草稿，无需发送。"
+    ],
+    "sample": "Draft a polite email to Alex asking to move our Tuesday 2 pm meeting to Thursday 10 am. Ask if that works. Do not imply the new time is confirmed. Keep it under 60 words."
+  }
+]

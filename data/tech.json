@@ -1,0 +1,235 @@
+[
+  {
+    "id": "codex-cli-live-threads",
+    "date": "2026-12-11",
+    "product": "Codex CLI",
+    "title": "切换编程对话时保留运行输出和草稿",
+    "summary": "Codex CLI 0.177.0 可在主对话、旁支对话和任务之间切换，保留实时输出和编辑状态。",
+    "before": "一边等测试结果，一边写下一个需求，切换任务前要先另存草稿。",
+    "after": "在同一终端里切换对话，回来再核对当前任务和未发送的文字。",
+    "roles": ["dev"],
+    "tags": ["code", "automation"],
+    "access": "limited",
+    "limit": "需要 Codex CLI 0.177.0 或更新版本，模型用量按登录方式和账户额度计算。",
+    "source": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+    "publisher": "OpenAI",
+    "try": [
+      "在测试目录里打开新版 Codex CLI，粘贴示例。",
+      "边等回复边输入一句追问，先别发送，切到另一个对话。",
+      "切回来，检查输出是否延续、输入框里的追问是否完整。"
+    ],
+    "sample": "只在对话里写一组日期格式化测试用例，覆盖闰日、月末、无效日期和空值。列出每组输入和预期结果，不改文件。"
+  },
+  {
+    "id": "github-desktop-commit-groups",
+    "date": "2026-12-10",
+    "product": "GitHub Desktop",
+    "title": "把混在一起的代码改动拆成多次提交",
+    "summary": "GitHub Desktop 4.0 可让 Copilot 将选中的变更按目的分组，生成各组的提交说明并创建本地提交。",
+    "before": "一批改动同时修了问题、改了文档，需要逐个选择文件，分别撰写提交说明。",
+    "after": "让 Copilot 先拆分，自己检查每次提交能否独立理解、有没有混入无关文件。",
+    "roles": ["dev"],
+    "tags": ["code", "automation"],
+    "access": "free",
+    "limit": "GitHub Desktop 4.0 支持所有 Copilot 套餐，包括有用量限制的 Free。需登录可用的 Copilot 账户。",
+    "source": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+    "publisher": "GitHub",
+    "try": [
+      "用已有初始提交的本地练习仓库，按示例新建两个文件。",
+      "在 Desktop 中选中这两项，使用 Copilot 辅助提交，仅在练习仓库操作。",
+      "在历史记录中核对分组和说明，不推送到远端。"
+    ],
+    "sample": "在练习仓库新建 sum.js，内容为 export function sum(a, b) { return a + b }。再新建 CONTRIBUTING.md，写入“提问时请注明操作系统和复现步骤”。检查功能和贡献指南是否被拆成两次提交。"
+  },
+  {
+    "id": "github-review-severity",
+    "date": "2026-12-09",
+    "product": "GitHub Copilot",
+    "title": "给代码审查意见设定严重程度门槛",
+    "summary": "仓库管理员可以让 Copilot 发布所有审查意见、仅发布中高严重度意见，或只发布高严重度意见。",
+    "before": "在一长串审查意见里逐条挑出需要优先修复的问题。",
+    "after": "根据仓库需要过滤低优先级建议，团队仍要检查被过滤的意见会不会影响质量。",
+    "roles": ["dev"],
+    "tags": ["code"],
+    "access": "paid",
+    "limit": "需要有 Copilot 代码审查功能的仓库和管理员权限，公告列出 Pro、Pro+、Max、Business 和 Enterprise。",
+    "source": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+    "publisher": "GitHub",
+    "try": [
+      "按示例列出三档建议，先想清哪些建议不能漏。",
+      "在有权限的练习仓库中，进入 Settings 下的 Copilot，打开 Code review。",
+      "对照三个选项，确认每档会隐藏哪些意见，体验时无需保存更改。"
+    ],
+    "sample": "模拟一次评审，已标为高的意见是订单计算漏项，中等的意见是空数据未处理，低的是变量名不清楚。若只想保留前两条，找出对应的设置。"
+  },
+  {
+    "id": "github-copilot-browser-preview",
+    "date": "2026-11-17",
+    "product": "GitHub Copilot",
+    "title": "让 Copilot 在浏览器里点一遍网页",
+    "summary": "GitHub Copilot 应用加入浏览器操作预览，可通过扩展在 Chrome、Edge 等浏览器中检查网页交互。",
+    "before": "每改一次页面，都要打开浏览器、重复点击并记录结果。",
+    "after": "交给 Copilot 执行限定范围的页面检查，自己核对截图和实际跳转。",
+    "roles": ["dev", "design"],
+    "tags": ["code", "automation"],
+    "access": "limited",
+    "limit": "预览功能默认关闭，需要 Copilot 应用和浏览器扩展。建议用独立测试配置，避免带入个人登录信息。",
+    "source": "https://blog.github.com/changelog/2026-11-17-github-copilot-app-microsoft-ignite-releases/",
+    "publisher": "GitHub",
+    "try": [
+      "在不含个人数据的测试浏览器中装好官方扩展。",
+      "在应用的 Computer Use 设置里启用 Computer Use 和 Browser Use，只授权测试所需范围。",
+      "提交示例任务，对照自己看到的页面验证标题和链接。"
+    ],
+    "sample": "只打开 https://example.com/ ，读出标题和页面中第一个链接的文字，截取当前页面。不要访问其他页面，不要提交任何信息。"
+  },
+  {
+    "id": "github-copilot-evals",
+    "date": "2026-11-17",
+    "product": "GitHub Copilot Evals",
+    "title": "用同一道题复测改过的编程助手",
+    "summary": "Copilot Evals 开放公开预览，可以给技能、自定义助手或 MCP 工具设定任务和验收条件，再对比修改前后的表现。",
+    "before": "调整了一句提示词，要反复手工复制测试题，对照两次输出找差异。",
+    "after": "让工具重复跑同一项检查，再由你看失败原因，避免用一次碰巧成功的回答作判断。",
+    "roles": ["dev"],
+    "tags": ["code", "automation"],
+    "access": "limited",
+    "limit": "公告列出 Copilot 个人、Business 和 Enterprise 套餐。需安装 Evals 扩展或插件，运行前检查账户权限和用量。",
+    "source": "https://blog.github.com/changelog/2026-11-17-github-copilot-evals-is-now-in-public-preview/",
+    "publisher": "GitHub",
+    "try": [
+      "在已有自定义助手的练习项目里安装 VS Code 的 GitHub Copilot Evals 扩展。",
+      "输入示例，核对它生成的两个验收条件，再批准测试。",
+      "把助手的回复规则改得更明确，重跑同一题，比对两次通过情况。"
+    ],
+    "sample": "请为当前项目的自定义助手创建评测。输入一个函数 add(a, b) 返回 a + b，要求只生成三条测试用例。检查输出数量恰好为三，并且至少一条包含负数。"
+  },
+  {
+    "id": "cursor-voice-chat",
+    "date": "2026-11-06",
+    "product": "Cursor",
+    "title": "边改代码边和编程助手通话",
+    "summary": "Cursor 新增双向语音对话。可以口头交代改动，在任务进行中追问进度，也能听助手汇报结果。",
+    "before": "需要来回切换输入框，一边打字描述需求，一边读进度。",
+    "after": "口述小改动并随时追问，最后自己检查代码差异和测试结果。",
+    "roles": ["dev"],
+    "tags": ["code", "audio"],
+    "access": "limited",
+    "limit": "需新版 Cursor 和麦克风授权，支持 IDE、Agents 窗口、网页端和 iOS。用量与开放范围以账号为准。",
+    "source": "https://cursor.com/changelog/voice-chat",
+    "publisher": "Cursor",
+    "try": [
+      "在空白练习项目里等待助手空闲，清空输入框。",
+      "点击 Start voice chat 波形按钮，读出示例，过程中追问它准备怎么处理重复项。",
+      "核对给出的结果是否保留首次出现的顺序。"
+    ],
+    "sample": "用 JavaScript 写一个数组去重函数，保留原始顺序。用三、一、三、二、一演示，并告诉我会得到什么结果。"
+  },
+  {
+    "id": "cursor-build-live-apps",
+    "date": "2026-11-05",
+    "product": "Cursor",
+    "title": "用一句话搭一个能分享的内部小工具",
+    "summary": "Cursor 的云端助手支持创建网页应用，按需配置数据库、登录和托管。用户确认发布后，可通过链接分享。",
+    "before": "活动报名页写完还得找人准备服务器、配置账号和部署。",
+    "after": "让助手搭样页，自己检查名额、重复报名规则和分享权限，再决定是否发布。",
+    "roles": ["dev", "ops", "office"],
+    "tags": ["code", "automation"],
+    "access": "limited",
+    "limit": "需要 Cursor 云端助手及可用项目，可能消耗云端额度。组织管理员可以限制发布和访问范围。",
+    "source": "https://cursor.com/changelog/build-live-apps",
+    "publisher": "Cursor",
+    "try": [
+      "在 Cursor 中打开练习项目，选择云端助手。",
+      "粘贴示例，明确只要预览，先不发布。",
+      "在预览里试一次重复报名和一次超额报名，核对剩余名额。"
+    ],
+    "sample": "创建一个读书会报名网页应用，只有三个名额，禁止同名重复报名，满员后提示候补。用小明、小林、小陈做演示数据，只用模拟信息，暂不发布。"
+  },
+  {
+    "id": "cursor-cloud-canvas",
+    "date": "2026-10-16",
+    "product": "Cursor",
+    "title": "让云端助手交付能点开的交互画布",
+    "summary": "Cursor 云端助手可以直接制作交互画布，完成后可把链接分享给同事。",
+    "before": "讨论一个筛选功能时，要先写长文档或手工做多个静态示意图。",
+    "after": "让助手用模拟数据生成可切换的演示画布，自己检查状态与数量是否对应。",
+    "roles": ["dev", "design", "ops"],
+    "tags": ["code", "planning"],
+    "access": "limited",
+    "limit": "需要 Cursor 云端助手权限，可能消耗云端额度。分享前确认访问范围。",
+    "source": "https://cursor.com/changelog/cloud-agent-canvases-and-environments",
+    "publisher": "Cursor",
+    "try": [
+      "从练习项目启动 Cursor 云端助手。",
+      "要求它按示例生成交互画布，打开预览。",
+      "切换三种筛选状态，核对总数和筛选结果，不必分享链接。"
+    ],
+    "sample": "请制作一个交互画布，演示课程列表筛选。写作课和摄影课可报名，绘画课已满。顶部放全部、可报名、已满三个按钮，点击后更新列表与数量。"
+  },
+  {
+    "id": "claude-code-agents-md",
+    "date": "2026-09-18",
+    "product": "Claude Code",
+    "title": "多款编程工具可以共用一份项目约定",
+    "summary": "项目里没有 CLAUDE.md 时，Claude Code 默认读取 AGENTS.md，团队可复用已经为其他工具编写的说明。",
+    "before": "同一套测试规则和回复要求，需要给不同助手各维护一份文件。",
+    "after": "保留一份共用说明，新开对话验证助手是否读到了预期规则。",
+    "roles": ["dev"],
+    "tags": ["code", "docs"],
+    "access": "limited",
+    "limit": "需要可用的 Claude Code 账户。通常要求 2.1.277 以上，部分环境需 2.1.281 以上，可在 /config 修改读取方式。",
+    "source": "https://claude.com/changelog/claude-code-reads-agents-md",
+    "publisher": "Anthropic",
+    "try": [
+      "在没有 CLAUDE.md 的独立练习目录里创建 AGENTS.md。",
+      "写入示例规则后启动新的 Claude Code 会话，问它如何整理项目文档。",
+      "检查是否先列两条建议、最后给出验收方法，确认未改动文件。"
+    ],
+    "sample": "默认使用简体中文。每次先给两条建议，结尾给一个可手动验证的验收方法。仅作解释，不修改文件。"
+  },
+  {
+    "id": "gemini-free-managed-agents",
+    "date": "2026-07-28",
+    "product": "Gemini API",
+    "title": "免费项目也能试跑云端编程任务",
+    "summary": "Gemini API 向免费项目开放托管智能体，还可以给单次任务设置总用量上限，达到上限时自动暂停。",
+    "before": "让助手连续执行多步任务时，要自己盯着用量，必要时手动停止。",
+    "after": "预先限制任务用量，等待助手在云端跑完脚本，自己核对结果和完成状态。",
+    "roles": ["dev", "student"],
+    "tags": ["code", "automation"],
+    "access": "free",
+    "limit": "需要支持地区内未启用结算的 Gemini API 项目和密钥。受免费额度及可用智能体范围限制，示例需已配置开发环境。",
+    "source": "https://blog.google/innovation-and-ai/technology/developers-tools/expanding-managed-agents-gemini-api-3-6-flash-hooks/",
+    "publisher": "Google",
+    "try": [
+      "选用未开启结算的练习项目，在本地打开官方托管智能体快速入门示例。",
+      "把示例任务放入 input，在 agent_config 中将 max_total_tokens 设为 10000，运行一次。",
+      "检查任务状态。已完成时核对数字 2 出现了两次，若返回 incomplete 则查看暂停原因。"
+    ],
+    "sample": "用 Python 统计列表 [2, 4, 2, 0] 中每个数字的出现次数。运行脚本，按数字从小到大列出结果，同时给出所有次数之和。"
+  },
+  {
+    "id": "codex-chatgpt-free",
+    "date": "2026-02-02",
+    "product": "Codex",
+    "title": "ChatGPT 免费账户也能试用 Codex 编程",
+    "summary": "OpenAI 将原先面向付费方案的 Codex 使用权扩展到 ChatGPT Free 和 Go，免费用户也可以在本地试做小工具。",
+    "before": "用 ChatGPT 账户体验 Codex 编程需要符合条件的付费套餐。",
+    "after": "在本地让助手生成一个小程序，自己试两组输入，再决定是否继续使用。",
+    "roles": ["dev", "student", "life"],
+    "tags": ["code", "automation"],
+    "access": "unlocked",
+    "limit": "原公告说明为限时开放。当前帮助页仍列出 Free，有使用额度和地区限制，不含 Codex Cloud。",
+    "source": "https://openai.com/index/introducing-the-codex-app/",
+    "previousSource": "https://openai.com/index/introducing-codex/",
+    "currentSource": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",
+    "publisher": "OpenAI",
+    "try": [
+      "用 ChatGPT Free 账户登录支持的本地 Codex 客户端，打开空练习文件夹。",
+      "粘贴示例，只允许创建这个练习文件。",
+      "用浏览器打开生成的页面，确认 25 分钟等于 1500 秒，输入负数时有提醒。"
+    ],
+    "sample": "在当前练习目录创建 minutes.html。制作一个离线可用的分钟转秒计算器，输入负数或空值时给出中文提示。全部代码放在同一文件里，不依赖外部服务。"
+  }
+]

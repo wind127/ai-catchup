@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI CatchUp · 我错过了什么？</title>
+  <meta name="description" content="选好职业和离开时长，读一份有出处的 AI 简报。看看哪些活能交给 AI、哪些功能可以免费试，今天花十分钟做一件事。">
+  <meta name="theme-color" content="#e4f2ff">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%231654d9' d='M0 15 40 2 23 38 16 23 33 8 13 20Z'/%3E%3C/svg%3E">
+  <style>*{box-sizing:border-box}
+:root{--ink:#102849;--blue:#1654d9;--secondary:#4c627d;--line:#dce5f0;--sky:#e6f3ff;--soft:#f4f8ff;--green:#096354;color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-synthesis:weight}
+body{margin:0;background:white;line-height:1.65;overflow-wrap:anywhere}
+[hidden]{display:none!important}
+button,input,select{font:inherit;color:inherit}
+button,a,select{cursor:pointer;-webkit-tap-highlight-color:transparent}
+a,button{display:inline-flex;align-items:center;gap:7px;text-decoration:none;color:inherit;transition:color .16s,background-color .16s}
+button{border:0;padding:0;background:none;justify-content:center}
+button:hover,a:hover{color:var(--blue)}
+button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible,select:focus-visible,[tabindex="0"]:focus-visible{outline:3px solid #2071eb;outline-offset:3px;border-radius:4px}
+h1:focus,.practice:focus{outline:none}
+h1,h2,h3,p,dl,dd{margin:0}
+h1,h2,h3{line-height:1.4;text-wrap:pretty;letter-spacing:-.02em}
+h2{font-size:24px}
+h3{font-size:19px}
+.icon{width:20px;height:20px;display:block;flex:none}
+.wrap{width:min(1040px,88%);margin-inline:auto}
+header{background:var(--sky);position:relative;z-index:2}
+.nav,nav,.heading,.topline,.bottomline,.dialogtop,.filters,.kicker,footer{display:flex;align-items:center;justify-content:space-between}
+.nav{height:83px}
+.brand{font-size:25px;font-weight:800;letter-spacing:-1.05px;gap:7px}
+nav{gap:32px;font-size:15px;font-weight:550}
+nav button,nav a{min-height:44px}
+#count:empty{display:none}
+.github{font-size:16px}
+.sky{background:linear-gradient(180deg,var(--sky),#d7ebff 83%,#e2f1ff);overflow:hidden}
+.scene{position:relative;display:flex;align-items:center;height:355px;padding-bottom:67px}
+.flight{position:absolute;width:67%;right:-8%;top:-6px;overflow:visible;pointer-events:none}
+.intro{position:relative}
+h1{font-weight:800;font-size:clamp(40px,4.1vw,57px);line-height:1.3;letter-spacing:-.045em}
+h1 em{font-style:normal;color:var(--blue)}
+.intro p{color:#405976;font-size:17px;margin-top:16px}
+#choices{background:white;border:1px solid rgba(40,84,152,.13);border-radius:20px;box-shadow:0 14px 35px rgba(34,77,141,.11),0 2px 6px #254d8910;position:relative;margin-top:-58px;padding:26px 30px;display:grid;grid-template-columns:1fr 1.08fr .83fr;gap:0 34px;align-items:center}
+.field{position:relative;display:grid;grid-template-columns:44px 1fr;grid-template-rows:auto auto;column-gap:14px;align-items:center;cursor:pointer}
+.field:first-child{border-right:1px solid var(--line);padding-right:32px}
+.field>span:first-child{grid-row:1/3;display:grid;place-items:center;color:var(--blue);background:#ecf4ff;border-radius:13px;aspect-ratio:1}
+.field>span:first-child svg{width:23px;height:23px}
+.field>span:nth-child(2){color:var(--secondary);font-size:13px;line-height:1.6}
+.field select{-webkit-appearance:none;appearance:none;border:none;background:transparent;line-height:1.55;font-size:19px;font-weight:650;padding:0 28px 0 0;width:100%;min-width:0;outline-offset:4px}
+.field [data-icon=down]{position:absolute;right:4px;pointer-events:none}
+.field:first-child [data-icon=down]{right:36px}
+.field:focus-within [data-icon=down],.field:hover [data-icon=down]{color:var(--blue)}
+.primary,.secondary{gap:9px;min-height:46px;padding:10px 20px;border-radius:11px;font-weight:600;font-size:15px}
+.primary{background:var(--blue);color:white}
+.primary:hover{background:#103fb3;color:white}
+.secondary{background:#ebf3ff;color:#164fc2}
+.secondary:hover{background:#dcecff;color:#123e9f}
+.generate{min-height:62px;font-size:18px;gap:16px;border-radius:13px}
+.generate svg{width:23px;height:23px}
+#custom{grid-column:1/-1;margin-top:22px;display:flex;align-items:center;gap:16px;border-top:1px solid var(--line);padding-top:16px}
+.edition{text-align:center;color:var(--secondary);margin:22px 0 0;font-size:14px}
+.preview{margin-top:43px}
+.heading{margin-bottom:8px}
+.text{color:#1851c1;font-size:15px;font-weight:550;min-height:40px;gap:5px}
+.text:hover,.sources a:hover{text-decoration:underline}
+.text .icon,.sources .icon{width:17px;height:17px}
+.row{display:flex;align-items:center;gap:26px;border-bottom:1px solid var(--line);padding:3px 2px 3px 0}
+.row:last-child{border-bottom:none}
+.openrow{text-align:left;justify-content:flex-start;gap:17px;flex:1;min-width:0;padding:15px 0}
+.topic{height:46px;width:46px;border-radius:14px;display:grid;place-items:center;flex:none;background:#e7f1ff;color:#2460d5}
+.topic svg{height:24px;width:24px}
+.topic.images,.topic.meetings{color:#7141be;background:#f2ebff}
+.topic.video,.topic.slides{color:#bc5024;background:#fff0df}
+.topic.research,.topic.sheets,.topic.audio{background:#dcf7ef;color:#137766}
+.textcol{flex:1}
+.textcol b{display:block;font-size:17px;font-weight:650;line-height:1.5}
+.rowmeta,.meta{display:flex;align-items:center;flex-wrap:wrap;font-size:13px;gap:6px 10px;color:var(--secondary);margin-top:5px}
+.row time{color:var(--secondary);font-variant-numeric:tabular-nums;font-size:14px}
+.small-date{display:none}
+.topline [data-action=poster]{margin-left:auto;margin-right:24px}
+.badge,.complete{display:inline-block;padding:1px 7px;background:#f0f3f8;color:#47607f;border-radius:5px;font-size:12px;line-height:1.6;font-weight:500}
+.badge.free,.complete{background:#e3f6ee;color:var(--green)}
+.badge.unlocked{background:#fff1c5;color:#805200}
+.save,.close{width:42px;height:42px;border-radius:50%;color:#536d8d;flex-shrink:0}
+.save:hover,.close:hover{background:#edf4ff}
+.save[aria-pressed=true]{color:var(--blue)}
+.save[aria-pressed=true] svg{fill:var(--blue)}
+footer{border-top:1px solid var(--line);padding:24px 0;margin-top:48px;color:var(--secondary);font-size:14px}
+footer button{min-height:40px}
+body.brief header{background:white;border-bottom:1px solid var(--line)}
+#report{max-width:810px;padding:27px 0 8px}
+#report h1{font-size:clamp(29px,4vw,41px);margin:26px 0 8px}
+#report h1 span{color:var(--blue)}
+.range,.muted,.limit{color:var(--secondary);font-size:14px}
+.warning{border-left:3px solid #efb331;padding-left:12px;margin-top:15px;color:#774900;font-size:14px}
+.filters{gap:20px;justify-content:flex-start;margin:26px 0 18px;font-size:15px}
+.filters label{cursor:pointer;display:flex;align-items:center;gap:9px;min-height:42px}
+input[type=checkbox]{width:18px;height:18px;margin:0;accent-color:var(--blue)}
+input:not([type=checkbox]),.filters select,.librarytools select{border:1px solid #aabbcf;background:white;border-radius:9px;min-height:43px;padding:6px 12px;width:auto;max-width:100%;min-width:0}
+.filters select{min-width:142px;max-width:206px}
+.countline{color:#394f6b;font-size:15px}
+.countline strong{color:var(--blue)}
+.pick{padding:30px 0 36px;border-bottom:1px solid var(--line)}
+.pick:first-of-type{background:var(--soft);border:1px solid #cfdff9;border-radius:18px;margin:20px 0 0;padding:20px 29px 28px}
+.kicker{color:#1654c3;font-weight:650;font-size:15px;justify-content:flex-start;gap:9px}
+.kicker .save{margin-left:auto;margin-right:-9px}
+.pick h3,#itemname{font-size:clamp(21px,3vw,26px);margin:3px 0 8px}
+.pick>p,article>p{margin:16px 0;line-height:1.85}
+.meta{font-size:14px}
+.meta b{font-weight:600}
+.meta time{font-variant-numeric:tabular-nums}
+dl{display:grid;grid-template-columns:3.3em 1fr;row-gap:8px;line-height:1.75}
+dt{font-weight:650;color:var(--secondary)}
+dt:nth-child(3){color:#164fc2}
+.limit strong{margin-right:6px}
+.actions,.sources,.dialogactions{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px}
+.actions,.dialogactions{margin-top:22px}
+.dialogactions .save{margin-right:auto}
+.sources{justify-content:flex-start}
+.sources a,.about a{font-size:14px;color:#1552bc;gap:3px}
+.extra{padding:32px 0;border-bottom:1px solid var(--line)}
+.extra h2{margin-bottom:12px}
+.extra h3{margin-top:20px}
+.extra p{margin-top:10px}
+.extra details{margin-top:12px}
+summary{color:#184db4;font-weight:550;cursor:pointer;padding:12px 0}
+.more{margin-top:10px}
+.skip{padding-top:17px;display:grid;justify-items:start}
+.skip button{text-align:left}
+.bottomline{margin-top:30px}
+.empty{margin:22px 0;background:var(--soft);padding:25px;border-radius:13px;color:#405570}
+.empty .secondary{margin-top:18px}
+body:has(dialog[open]){overflow:hidden}
+dialog{color:var(--ink);border:none;width:min(700px,93vw);max-width:none;max-height:90dvh;overscroll-behavior:contain;border-radius:18px;padding:0 30px 30px;box-shadow:0 24px 100px #0820444d}
+dialog::backdrop{background:#0b223e73;backdrop-filter:blur(4px)}
+.dialogtop{padding:21px 0 13px;background:#fff}
+.librarytools{display:flex;gap:10px;position:sticky;top:0;background:white;padding:10px 0 11px;z-index:1}
+.librarytools input{flex:1}
+#results .muted{margin:8px 0}
+#library .row{gap:8px}
+#library .row time{font-size:13px}
+#library .textcol b{font-size:16px}
+#library .topic{height:38px;width:38px;border-radius:11px}
+#library .topic svg{height:21px;width:21px}
+#detail{padding-top:28px}
+#detail>.close{float:right;margin:-10px -10px 0 0}
+#detail .meta,#detail #itemname{padding-right:33px}
+#detail #itemname{margin-top:10px}
+.practice{margin-top:26px;padding-top:22px;border-top:1px solid var(--line);scroll-margin-top:12px}
+.practice h3{display:flex;gap:9px;align-items:center;color:#164fc2;margin-bottom:6px}
+.practice ol{padding-left:24px}
+.practice li{padding:3px 0 3px 4px}
+.practice li::marker{color:#1654d9;font-weight:600}
+.sample{border-radius:12px;background:var(--soft);padding:12px 18px 18px}
+.sample b{display:inline-block;line-height:40px}
+.sample .text{float:right}
+.sample p{white-space:pre-wrap;clear:both;font-size:15px;margin-top:5px}
+.dialogactions button[aria-pressed=true].primary{background:#0d6955}
+.about h3{margin-top:23px}
+.about p{margin-top:7px}
+#notice:not(:empty){position:fixed;bottom:5vh;left:50%;transform:translateX(-50%);background:#112849;color:white;z-index:10;font-size:14px;pointer-events:none;padding:11px 21px;border-radius:10px;white-space:normal;width:max-content;max-width:90vw;box-shadow:0 6px 23px #061b3833}
+@media(max-width:1000px){
+  .wrap{width:90%}
+  .scene{height:319px}
+  .flight{width:63%;right:-10%;top:10px}
+  .intro p{font-size:15px;max-width:360px}
+  #choices{gap:0 20px;padding:22px 23px;grid-template-columns:1.08fr 1fr .9fr}
+  .field:first-child{padding-right:22px}
+  .field:first-child [data-icon=down]{right:23px}
+  .field{grid-template-columns:40px 1fr;column-gap:10px}
+  .field select,.generate{font-size:17px}
+  .generate{gap:8px;padding-inline:12px}
+}
+@media(max-width:760px){
+  .nav{height:68px}
+  .brand{font-size:21px;gap:4px}
+  .brand svg{width:31px}
+  nav{gap:18px;font-size:14px}
+  nav button{gap:4px}
+  .github span:last-child{display:none}
+  .scene{height:281px;padding-bottom:65px}
+  .flight{top:33px;width:62%}
+  h1{font-size:clamp(29px,5vw,38px)}
+  .intro p{max-width:275px}
+  #choices{grid-template-columns:1fr 1fr;gap:18px;padding:19px 21px;border-radius:17px}
+  .generate{grid-column:1/-1;min-height:52px}
+  #custom{grid-row:2;margin-top:0;padding-top:12px}
+  .edition{font-size:13px;margin-top:16px}
+  .preview{margin-top:34px}
+  h2{font-size:22px}
+  .row{gap:7px}
+  .row time{display:none}
+  .row .small-date{display:inline;font-size:11px}
+  .openrow{gap:11px}
+  .textcol b{font-size:16px}
+  .topic{height:40px;width:40px;border-radius:12px}
+  .filters{font-size:14px;gap:15px;flex-wrap:wrap}
+  .filters select{min-width:122px}
+  .pick:first-of-type{padding:15px 20px 23px}
+  .actions{align-items:flex-start;flex-direction:column}
+  .pick{padding:24px 0}
+  .extra{padding:25px 0}
+  dialog{padding:0 20px 23px}
+  footer{margin-top:36px;font-size:13px;gap:12px}
+}
+@media(max-width:560px){
+  .nav{height:62px}
+  .brand{font-size:20px;letter-spacing:-.9px}
+  .brand svg{width:28px}
+  nav{gap:15px;font-size:13px}
+  nav button [data-icon]{display:none}
+  nav .icon{width:19px}
+  .scene{height:328px;align-items:flex-start;padding:24px 0 0}
+  .intro{width:100%}
+  h1{font-size:clamp(28px,7.7vw,35px);line-height:1.32}
+  .intro p{font-size:14px;max-width:none;margin-top:12px}
+  .flight{width:330px;right:-4%;top:auto;bottom:21px}
+  #choices{margin-top:-49px;padding:15px 17px 17px;gap:0;grid-template-columns:1fr}
+  .field,.field:first-child{padding:0;min-height:58px;grid-template-columns:34px 1fr auto;grid-template-rows:auto;border-right:none;column-gap:9px}
+  .field:first-child{border-bottom:1px solid var(--line)}
+  .field>span:first-child{grid-row:auto;border-radius:10px}
+  .field>span:first-child svg{width:19px;height:19px}
+  .field>span:nth-child(2){font-size:14px}
+  .field select{font-size:16px;min-height:46px;text-align:right;text-align-last:right;padding-right:24px}
+  .field [data-icon=down],.field:first-child [data-icon=down]{right:0}
+  .field .icon{width:17px}
+  .generate{margin-top:12px;border-radius:11px}
+  #custom{grid-row:3;font-size:14px;justify-content:space-between;gap:5px}
+  .edition{font-size:12px}
+  .preview{margin-top:29px}
+  .heading{margin:0}
+  .heading h2{font-size:20px}
+  .heading button{font-size:14px}
+  .openrow{align-items:flex-start;gap:10px}
+  .topic{margin-top:3px;width:36px;height:36px;border-radius:10px}
+  .topic svg{width:20px;height:20px}
+  .textcol b,#library .textcol b{font-size:15px}
+  .row{gap:2px}
+  .rowmeta{gap:4px 6px;font-size:12px}
+  .row .badge{font-size:11px;padding:1px 5px}
+  .row .save{width:34px}
+  footer{flex-direction:column;padding:19px 0;gap:0}
+  #report{padding-top:12px}
+  .topline [data-action=poster]{margin-right:13px}
+  .topline .text{font-size:14px;gap:3px}
+  #report h1{font-size:27px;margin-top:18px}
+  .range{font-size:13px}
+  .filters{gap:6px 12px;margin:18px 0 12px}
+  .filters select{padding-inline:6px;flex:1;max-width:calc(50% - 6px)}
+  .filters input{width:16px;height:16px}
+  .pick:first-of-type{padding:11px 16px 21px}
+  .pick>p,article>p,dl,.extra p,ol{font-size:15px}
+  .limit,article>.limit,.extra .muted{font-size:13px}
+  .meta{gap:6px 9px;font-size:13px}
+  dl{grid-template-columns:2.8em 1fr}
+  .librarytools{font-size:14px;gap:6px}
+  .librarytools select,.librarytools input[type=search]{padding-inline:6px}
+  #library .row{gap:2px}
+  #library .topic{display:none}
+  .sample{padding:10px 12px 15px}
+  .sample p{font-size:14px}
+}
+@media(max-width:370px){
+  nav{gap:10px;font-size:12px}
+  .brand{font-size:18px}
+  .scene{height:332px}
+  .flight{width:295px}
+  .intro p{max-width:240px}
+  .field>span:nth-child(2){font-size:12px}
+  .field select{font-size:14px}
+  .field{column-gap:6px}
+  .edition{font-size:11px}
+  .filters{font-size:13px}
+  .filters select{min-width:102px}
+  .topline .text{font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="AI CatchUp 首页">
+        <svg width="39" height="38" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <path d="M0 15 40 2 13 21Z" fill="#3886ff"/><path d="m40 2-25 23 6 9Z" fill="#103891"/>
+          <path d="M40 2 12 20 11 32Z" fill="#92c8ff"/><path d="m11 32 5-9L40 2Z" fill="#123d9d"/><path d="M40 2 16 23 27 36Z" fill="#1654d9"/>
+        </svg>AI CatchUp
+      </a>
+      <nav aria-label="主菜单">
+        <button data-action="archive"><span data-icon="archive"></span>更新档案</button>
+        <button data-action="saved"><span data-icon="save"></span>我的收藏<span id="count"></span></button>
+        <a href="https://github.com/wind127/ai-catchup" target="_blank" rel="noopener noreferrer" class="github" aria-label="GitHub 开源仓库"><span data-icon="github"></span> <span>GitHub</span></a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section id="home" aria-labelledby="headline">
+      <div class="sky">
+        <div class="wrap scene">
+          <svg class="flight" viewBox="0 0 700 355" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="top" x1=".15" x2=".75" y1=".6" y2=".1">
+      <stop stop-color="#6cb0ff"/><stop offset="1" stop-color="#2e7bfc"/>
+    </linearGradient>
+    <linearGradient id="fold" x2=".8" y2="1">
+      <stop stop-color="#3684ff"/><stop offset=".67" stop-color="#1154de"/><stop offset="1" stop-color="#093793"/>
+    </linearGradient>
+    <linearGradient id="paper" x2=".8" y2=".8">
+      <stop stop-color="#fff"/><stop offset=".42" stop-color="#d2ebff"/><stop offset="1" stop-color="#82beff"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffc657"/><stop offset="1" stop-color="#ffe69c"/></linearGradient>
+    <linearGradient id="bank" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#eef8ff"/></linearGradient>
+  </defs>
+  <circle cx="530" cy="128" r="81" fill="url(#sun)"/>
+  <g fill="#fff">
+    <path d="M59 105q9-23 35-18c8-34 64-37 75-3q35-1 45 21Z" opacity=".85"/>
+    <path d="M369 48q9-13 20-10c6-21 34-22 42-2q15-1 25 12Z" opacity=".65"/>
+    <path d="M514 168q7-26 44-24c11-43 78-54 95-10q41-5 60 34Z"/>
+    <path d="M-65 345c6-22 13-42 57-48q16-45 76-41c25-49 102-49 127 0q48-7 61 31 31-8 59 13l64 55h-444Z" opacity=".58"/>
+  </g>
+  <path d="M320 355c52-28 89-53 130-51 11-27 35-49 75-49 22-51 76-63 115-44 22-64 105-89 161-50q24-37 65-39 61-59 128-14l115 30v217Z" fill="url(#bank)" opacity=".87"/>
+  <path d="M468 350q28-64 100-46c27-52 88-73 145-46 48-74 133-72 165-44q67-33 192-3v145Z" fill="#d8edff" opacity=".65"/>
+  <path d="M-48 276c89 35 226 1 219-63-5-46-73-24-54 13 20 40 108 43 219-40" fill="none" stroke="#367dec" stroke-width="2.6" stroke-dasharray="7 8" stroke-linecap="round"/>
+  <g fill="none" stroke="#4585db" stroke-width="2.6" stroke-linecap="round">
+    <path d="M239 39q10-1 15 9 3-12 16-15M214 64q6-1 11 5 4-9 9-9M630 44q6-1 12 5 2-8 10-10"/>
+  </g>
+  <g>
+    <path d="M186 139 537 54 331 175Z" fill="url(#top)"/>
+    <path d="M331 175 537 54 324 250Z" fill="url(#paper)"/>
+    <path d="M324 250 537 54 394 212Z" fill="#0f3b96"/>
+    <path d="M324 250 365 188 537 54Z" fill="#2564ca"/>
+    <path d="M365 188 537 54 445 273Z" fill="url(#fold)"/>
+    <path d="M186 139 537 54 332 172Z" fill="#fff" opacity=".09"/>
+    <path d="M366 188 537 54 368 191Z" fill="#97c8ff"/>
+    <path d="M445 273 436 260 537 54Z" fill="#062c9d" opacity=".18"/>
+  </g>
+  <g fill="#347ff5">
+    <path d="M553 203q2 12 12 14-10 1-12 14-2-13-12-14 10-2 12-14Z"/>
+    <path d="M87 143q2 9 10 10-8 2-10 11-2-9-10-11 8-1 10-10Z" opacity=".6"/>
+  </g>
+  <path d="M306 71q1 9 9 11-8 1-9 10-2-9-10-10 8-2 10-11Z" fill="#ffac22"/>
+</svg>
+
+          <div class="intro">
+            <h1 id="headline" tabindex="-1">没追 AI 的这段时间，<br><em>我错过了什么？</em></h1>
+            <p>按你的工作和离开时长，补上真正用得上的 AI 变化。</p>
+          </div>
+        </div>
+      </div>
+      <div class="wrap">
+        <form id="choices">
+          <label class="field">
+            <span data-icon="work"></span>
+            <span>我的职业或场景</span>
+            <select id="role" aria-label="我的职业或场景"></select><span data-icon="down"></span>
+          </label>
+          <label class="field">
+            <span data-icon="calendar"></span>
+            <span>多久没关注 AI 了</span>
+            <select id="period" aria-label="多久没关注 AI 了"></select><span data-icon="down"></span>
+          </label>
+          <button class="primary generate" type="submit">生成我的简报<span data-icon="right"></span></button>
+          <label id="custom" hidden>从哪天开始补 <input type="date" id="since"></label>
+        </form>
+        <p class="edition" id="dateline"></p>
+        <section class="preview" aria-labelledby="fresh">
+          <div class="heading">
+            <h2 id="fresh">近期精选</h2>
+            <button class="text" data-action="archive">查看全部<span data-icon="next"></span></button>
+          </div>
+          <div id="recent"></div>
+        </section>
+      </div>
+    </section>
+    <section id="report" class="wrap" hidden></section>
+    <noscript>请启用 JavaScript 在本机生成简报。不需要注册或联网。</noscript>
+  </main>
+  <footer class="wrap">
+    <span>AI CatchUp · <span id="issue"></span></span>
+    <button data-action="about">收录与排序说明</button>
+  </footer>
+  <dialog id="library" aria-labelledby="libname">
+    <div class="dialogtop"><h2 id="libname"></h2><button class="close" aria-label="关闭" data-action="close" data-icon="x"></button></div>
+    <div class="librarytools">
+      <input type="search" id="find" placeholder="搜工具、任务或关键词" aria-label="搜索更新">
+      <select id="kind" aria-label="按免费情况筛选">
+        <option value="all">全部费用</option><option value="free">含免费入口</option><option value="unlocked">从付费到免费</option>
+      </select>
+    </div>
+    <div id="results"></div>
+  </dialog>
+  <dialog id="detail" aria-labelledby="itemname"></dialog>
+  <div id="notice" role="status"></div>
+  <script>(()=>{var H=[{id:"codex-cli-live-threads",date:"2026-12-11",product:"Codex CLI",title:"切换编程对话时保留运行输出和草稿",summary:"Codex CLI 0.177.0 可在主对话、旁支对话和任务之间切换，保留实时输出和编辑状态。",before:"一边等测试结果，一边写下一个需求，切换任务前要先另存草稿。",after:"在同一终端里切换对话，回来再核对当前任务和未发送的文字。",roles:["dev"],tags:["code","automation"],access:"limited",limit:"需要 Codex CLI 0.177.0 或更新版本，模型用量按登录方式和账户额度计算。",source:"https://github.com/openai/codex/releases/tag/rust-v0.177.0",publisher:"OpenAI",try:["在测试目录里打开新版 Codex CLI，粘贴示例。","边等回复边输入一句追问，先别发送，切到另一个对话。","切回来，检查输出是否延续、输入框里的追问是否完整。"],sample:"只在对话里写一组日期格式化测试用例，覆盖闰日、月末、无效日期和空值。列出每组输入和预期结果，不改文件。"},{id:"recording-review",date:"2026-12-11",product:"ChatGPT",title:"从录屏里找到出错的那一秒",summary:"GPT-6.3 Astra 开始支持在 Work 和 Codex 里分析上传视频，可以结合声音和画面追问某个时间点。",before:"逐秒拖动录屏，手写复现过程",after:"让模型列出操作和时间点，对照原片复核，尤其注意听错的语音。",roles:["dev","ops","creator","teacher"],tags:["video","audio"],access:"paid",limit:"仅限已获权限的 Plus、Pro、Business 和 Enterprise 用户。音频支持依客户端而异。",source:"https://help.openai.com/en/articles/6825453-chatgpt-release-notes",publisher:"OpenAI",try:["用空白演示文档录一段切换标题和撤销的操作。","在有权限的 Work 或 Codex 中选择 GPT-6.3 Astra，附上录屏。","复制示例，对照时间轴确认它找到的第一次变化。"],sample:"请按时间列出这段录屏里的每一步操作，找出第一次撤销发生在几秒。只写画面可以确认的事实，声音不清楚就标记未知。"},{id:"gemini-productivity-plugin",date:"2026-12-10",product:"Gemini",title:"从来回改口的邮件里提取最终待办",summary:"Gemini 推出办公效率插件。用 @ 调出后，可以从邮件往来中整理行动项，也能结合已授权的日历和邮件做早间简报。",before:"一串邮件里先定了周三，后面又改到周五，整理待办得逐封看谁说了算。",after:"让插件提取每件事的负责人和最新期限，自己回看最后一封邮件，确认旧日期已经作废。",roles:["office","ops"],tags:["planning","automation"],access:"free",limit:"在支持的地区和语言下，年满 18 岁的个人 Google 账号可用。需手动添加插件，读取真实邮件或日历需另行授权。",source:"https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html",publisher:"Google",try:["在 Gemini 侧栏进入 Customize，在 Discover 中找到并添加 Productivity suite。","新建对话，输入 @ 选中该插件，粘贴模拟邮件。练习时无需连接真实邮箱。","检查清单只留下周五交稿和周一校对，且没有把尚未确定的发布日当成任务。"],sample:"只分析以下模拟邮件，不访问邮箱或日历，不创建任务。列出每个人最终要做的事、截止时间和待确认项。第一封，小林周三交稿。第二封，交稿改到周五，小周下周一校对。第三封，发布日等校对后再定。"},{id:"github-desktop-commit-groups",date:"2026-12-10",product:"GitHub Desktop",title:"把混在一起的代码改动拆成多次提交",summary:"GitHub Desktop 4.0 可让 Copilot 将选中的变更按目的分组，生成各组的提交说明并创建本地提交。",before:"一批改动同时修了问题、改了文档，需要逐个选择文件，分别撰写提交说明。",after:"让 Copilot 先拆分，自己检查每次提交能否独立理解、有没有混入无关文件。",roles:["dev"],tags:["code","automation"],access:"free",limit:"GitHub Desktop 4.0 支持所有 Copilot 套餐，包括有用量限制的 Free。需登录可用的 Copilot 账户。",source:"https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",publisher:"GitHub",try:["用已有初始提交的本地练习仓库，按示例新建两个文件。","在 Desktop 中选中这两项，使用 Copilot 辅助提交，仅在练习仓库操作。","在历史记录中核对分组和说明，不推送到远端。"],sample:"在练习仓库新建 sum.js，内容为 export function sum(a, b) { return a + b }。再新建 CONTRIBUTING.md，写入“提问时请注明操作系统和复现步骤”。检查功能和贡献指南是否被拆成两次提交。"},{id:"github-review-severity",date:"2026-12-09",product:"GitHub Copilot",title:"给代码审查意见设定严重程度门槛",summary:"仓库管理员可以让 Copilot 发布所有审查意见、仅发布中高严重度意见，或只发布高严重度意见。",before:"在一长串审查意见里逐条挑出需要优先修复的问题。",after:"根据仓库需要过滤低优先级建议，团队仍要检查被过滤的意见会不会影响质量。",roles:["dev"],tags:["code"],access:"paid",limit:"需要有 Copilot 代码审查功能的仓库和管理员权限，公告列出 Pro、Pro+、Max、Business 和 Enterprise。",source:"https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",publisher:"GitHub",try:["按示例列出三档建议，先想清哪些建议不能漏。","在有权限的练习仓库中，进入 Settings 下的 Copilot，打开 Code review。","对照三个选项，确认每档会隐藏哪些意见，体验时无需保存更改。"],sample:"模拟一次评审，已标为高的意见是订单计算漏项，中等的意见是空数据未处理，低的是变量名不清楚。若只想保留前两条，找出对应的设置。"},{id:"gemini-object-edit",date:"2026-12-08",product:"Gemini",title:"点选海报里的物件，单独改颜色",summary:"Gemini 换用 Nano Banana 3，图片编辑器可以识别单个物件。点选后就能要求局部修改，保留其余排版。",before:"改邀请函上吉他的颜色，要先抠出轮廓，避开旁边的小字。",after:"让编辑器选中吉他并换色，自己对照原图核对日期、地点和标题。",roles:["design","ops","creator","student"],tags:["images"],access:"free",limit:"在 Gemini 支持地区向年满 18 岁的用户开放，免费账号有次数限制，新编辑器分批上线。",source:"https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",publisher:"Google",try:["在 Gemini 粘贴示例，生成一张邀请函。","打开图片编辑器，点选吉他，输入「只把琴身改成蓝色」。","对照两张图，确认时间、地点和文字位置有没有变化。"],sample:"设计一张米白底的竖版邀请函，标题为「周末合唱会」，下一行写「周六下午三点 · 蓝厅」。右下角画一把红色木吉他，琴颈靠近文字但不遮挡。"},{id:"meet-mandarin-notes",date:"2026-12-08",product:"Google Meet",title:"普通话会议也能自动记要点和转写原话",summary:"Meet 的自动笔记和会议转写新增普通话，可选简体或繁体中文。中文笔记目前只提供标准长度。",before:"开会时边听边记，会后还要问同事，讨论过的日期到底定了没有。",after:"让 Meet 先记下讨论，再用转写原文核对最后拍板的日期和负责人。",roles:["office","ops"],tags:["meetings","docs"],access:"paid",limit:"Workspace 商务标准版、Plus 等分批开放两项功能，每场限一种口语。个人 AI Pro 和 Ultra 仅含自动笔记，短会可能没有摘要。",source:"https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html",publisher:"Google",try:["用支持转写的账号开一场只有自己的测试会议，口语选普通话简体。","启动转写，确认出现转写提示后，朗读示例并停止转写。","结束会议，确认转写文件的保存位置。文件生成后检查两次日期是否都记对。"],sample:"原计划周三交初稿。刚核对过排期，初稿改到周五，由小林负责。发布日期还要等评审后再定。"},{id:"pomelli-photo-promo",date:"2026-12-07",product:"Pomelli",title:"用几张商品照剪一条竖屏宣传片",summary:"Pomelli 可以把几张照片编成多镜头竖屏短片，加上配乐和沿用品牌配色、字体的文案。",before:"发一条上新视频，要给照片排顺序、做转场，再配字幕和音乐。",after:"把商品照交给工具生成初剪，自己检查商品外观、文案和字幕遮挡。",roles:["ops","creator","design"],tags:["video","images","audio"],access:"free",limit:"需先在 Pomelli 建好商家档案。仅在支持地区向年满 18 岁的用户免费开放，使用英语。",source:"https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/",publisher:"Google",try:["准备同一只杯子的正面、细节和使用场景三张自有照片。","打开 Pomelli 的 Promo Video，选照片转宣传片，添加照片并按示例设定内容。","静音预览一遍，核对字幕和商品细节，再开声音听配乐。"],sample:"Make a vertical promo for a handmade mug. Start with the whole mug, cut to the glaze, then show it on the desk. Use only the words “Morning in a mug”. No prices or discounts."},{id:"sheets-canvas-chinese",date:"2026-12-07",product:"Google 表格",title:"用中文把进度表变成能筛选的看板",summary:"Sheets canvas 新增简体中文等 28 种语言。用中文描述想看的数据，生成的看板标题、标签和控件也会用中文。",before:"每次周会前都要把任务按状态分组，再挨个数每个人手上有几件事。",after:"让 Gemini 按状态搭看板，自己筛选一位同事，把任务数和原表对一遍。",roles:["office","ops"],tags:["sheets","planning"],access:"paid",limit:"分批开放给部分 Workspace 套餐及 Google AI Pro、Ultra 等用户。需开启智能功能，账号语言须受支持，有用量限制。",source:"https://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html",publisher:"Google",try:["在新表格的 A1 粘贴示例，确认任务、负责人、状态分成三列。","打开 Gemini 侧栏，输入「创建一个按状态分列的中文看板，允许按负责人筛选」。","筛选小林，核对是否只剩海报和文案两张卡，且状态不同。"],sample:`任务	负责人	状态
+海报	小林	进行中
+场地	小周	已完成
+文案	小林	待开始`},{id:"canva-craft-references",date:"2026-12-04",product:"Canva Craft",title:"把产品照和手绘草图一起交给 AI 排版",summary:"Canva 的 Dream Lab 里，Craft 每次最多能参考 12 张图。可以用一张图指定产品，另一张图指定构图。",before:"按照纸上画的版式，把商品照裁好、摆到指定位置，再给文案腾地方。",after:"让 Craft 按草图安排商品位置，自己核对产品比例、留白和构图。",roles:["design","ops","creator"],tags:["images"],access:"limited",limit:"适用于 Canva 国际版的 Dream Lab，公告未说明免费生成额度或国内可画版本的支持情况。",source:"https://www.canva.com/newsroom/news/canva-craft-image-references/",publisher:"Canva",try:["拍一本自己的笔记本，再画一张左侧空白、右侧有矩形的构图草图。","打开 Canva 的 Dream Lab，选 Craft，依次添加照片和草图，粘贴示例。","对照草图检查位置，在左侧试放一行标题，看空间够不够。"],sample:"做一张横版文具店横幅。保留第一张图里笔记本的颜色、封面和装订方式。用第二张图的矩形确定笔记本的位置和大小。背景浅灰，左边留白，不加文字。"},{id:"live-translate",date:"2026-12-02",product:"Google 翻译",title:"戴着耳机听外语，试试新版实时翻译",summary:"Gemini 4 Live Translate 开始接入手机上的 Google 翻译，缩短开始翻译前的等待，支持 70 多种语言。",before:"听一句就暂停，再输入生词查意思",after:"先听连续译文，最后对照原句检查数字、时间和否定词。",roles:["life","student","teacher"],tags:["audio"],access:"limited",limit:"需 iOS 或 Android 的 Google 翻译及支持的语言组合。分批开放，Meet 的订阅条件另计。",source:"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",publisher:"Google",try:["打开手机端 Google 翻译，选择实时翻译和两种语言。","戴好耳机，自己或用另一台设备读出这段英文。","看看译文有没有把周五误当成新的预约日。"],sample:"The appointment is no longer on Friday. We will meet on Thursday at a quarter past four, in room 203."},{id:"movie-planner",date:"2026-12-01",product:"ChatGPT",title:"把电影场次和出发时间放一起比较",summary:"可以询问附近影院、上映影片与场次，比较后再决定是否前往购票网站。",before:"在几个影院页面来回核对时间",after:"要求列出场次和链接，出门前在影院官网确认。",roles:["life"],tags:["planning"],access:"free",limit:"公告限美国，Free、Go、Plus 和未登录用户逐步开放。票价另计，不提供自动订票。",source:"https://help.openai.com/en/articles/6825453-chatgpt-release-notes",publisher:"OpenAI",try:["用示例地点代替个人地址，问周末的排片。","加上可接受的散场时间，让它缩短候选清单。","打开其中一个影院的页面确认场次，无需购票。"],sample:"查旧金山联合广场附近本周六下午的电影。只列晚上七点前能结束的两场，给出影院、片长及场次来源，信息不全不要推测。"},{id:"notion-solo-notetaker",date:"2026-12-01",product:"Notion",title:"一个人说完想法，直接得到待办清单",summary:"Notion Notetaker 支持转写个人口述，提炼摘要和行动项。笔记还能接着整理成项目计划或跟进文稿。",before:"灵感先录成语音，回去重听，逐条抄下要做的事。",after:"把想法讲给 Notion，检查它有没有把还在犹豫的选项写成已决定的任务。",roles:["office","creator","design","ops"],tags:["audio","planning","docs"],access:"paid",limit:"需 Business、Enterprise 或符合条件的移动订阅。生成摘要至少需要一分钟录音，录到其他人前须取得同意。",source:"https://www.notion.com/releases/2026-12-01",publisher:"Notion",try:["在自己的 Notion 私人页面输入 /meet，选择开始转写。","按示例口述活动计划，展开讲讲每件事的准备过程，说满一分钟后停止。","查看自动摘要，确认周四的任务是询价，印不印海报尚未决定。"],sample:"我在筹备周末的读书会。周二要确定场地，周三发报名表。海报先别印，周四只问打印店价格。是否印刷要看报名人数，目前没定。"},{id:"jianying-video-foley",date:"2026-11-30",product:"剪映",title:"看着画面给静音视频补音效",summary:"Seed Audio 1.5 可以根据参考视频中的动作生成音效、对白和配乐，还支持把人声、音效、环境声分开输出。",before:"给开箱视频配音，要分别搜撕胶带、掀纸盒的声音，拖到对应画面。",after:"让工具按动作补声音，自己听声音与手部动作是否同步，有没有多余旁白。",roles:["creator","ops","design"],tags:["video","audio"],access:"limited",limit:"剪映 PC 专业版的轨道音频模块和即梦网页版的音频生成已接入，公告未注明免费额度。",source:"https://seed.bytedance.com/zh/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production",publisher:"字节跳动 Seed",try:["拍一段 6 秒的开盒视频，画面里只留手和空纸盒，关掉原声。","在剪映 PC 端的音频模块选 Seed Audio 1.5，以这段视频为参考，粘贴示例。","回放开盖和合盖的瞬间，检查两次声音有没有提前或滞后。"],sample:"按视频里纸盒打开和合上的动作配音。开盖时有轻微纸板摩擦声，合盖时有一声短促的轻响。保留安静的室内底噪，不加人声和音乐。"},{id:"powerpoint-source-picker",date:"2026-11-30",product:"PowerPoint",title:"直接选一段 Teams 聊天做汇报初稿",summary:"PowerPoint 的 Copilot 新增邮件、会议、Teams 聊天和人员等资料来源。做演示时可以直接指定要参考的对话。",before:"从群聊里翻出进度和风险，复制到文档，再拆成几页汇报。",after:"选定聊天让 Copilot 生成几页初稿，再回到原对话核实数字和待确认项。",roles:["office","ops"],tags:["slides","meetings"],access:"limited",limit:"需工作账号能使用 PowerPoint 中的 Copilot，且来源选择器可读取相应 Teams 对话。具体权限由组织设置决定。",source:"https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--november-2026/4576395",publisher:"Microsoft",try:["把模拟进度放到只有自己的 Teams 测试聊天里。","在 PowerPoint 的 Copilot 来源中选择这段聊天，要求「做两页汇报，分别列出已完成和待确认」。","核对已完成的只有 8 家，另 2 家没有被算进签约数。"],sample:"试点计划覆盖 10 家门店。小张已与 8 家签约，另 2 家还在审合同。小张周五跟进，正式启动日期待确认。"},{id:"dictate-live",date:"2026-11-18",product:"ChatGPT",title:"说话时就能检查听写出来的文字",summary:"ChatGPT 听写支持边说边显示文字，也取消了原先十分钟的录制时长限制。",before:"一口气录完，再回头找识别错误",after:"边说边对照转写，手动核对数字，再整理成通知。",roles:["life","office","creator","student"],tags:["audio","writing"],access:"free",limit:"公告面向包括免费版在内的所有方案分批推出，需麦克风权限。",source:"https://help.openai.com/en/articles/6825453-chatgpt-release-notes",publisher:"OpenAI",try:["在输入框选择听写，点击波形查看转写。","朗读示例，留意改口后的时间和地点。","核对文字后再发送，检查成稿是否仍保留旧地点。"],sample:"请把我口述的内容改成 40 字以内的群通知。周三三点在东门集合，等一下，改成周四四点在西门，带一把伞。"},{id:"gemini-errands",date:"2026-11-17",product:"Gemini",title:"把一串家务变成可核对的待办",summary:"Gemini 的 Tasks 模式扩展了日常代办能力，可规划采购和安排日程，支持地区开始免费推出此次更新。",before:"把家人发来的零碎要求抄到不同清单里",after:"让助手准备采购与日程草案，自己核对数量和时间。",roles:["life"],tags:["planning","shopping"],access:"free",limit:"仅美国、日本、韩国、加拿大、澳大利亚和印度分批开放。高级操作另有限制。",source:"https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",publisher:"Google",try:["在支持的 Gemini 手机端切到 Tasks 模式。","试用示例，用模拟安排代替私人日历。","确认人数和日期，保留草案，不下单也不发邀请。"],sample:"周六下午三点有 4 位朋友来喝茶，家里有茶叶和两个杯子。帮我准备采购清单和当天倒计时安排。只给草稿，不联系他人，不修改日历。"},{id:"github-copilot-browser-preview",date:"2026-11-17",product:"GitHub Copilot",title:"让 Copilot 在浏览器里点一遍网页",summary:"GitHub Copilot 应用加入浏览器操作预览，可通过扩展在 Chrome、Edge 等浏览器中检查网页交互。",before:"每改一次页面，都要打开浏览器、重复点击并记录结果。",after:"交给 Copilot 执行限定范围的页面检查，自己核对截图和实际跳转。",roles:["dev","design"],tags:["code","automation"],access:"limited",limit:"预览功能默认关闭，需要 Copilot 应用和浏览器扩展。建议用独立测试配置，避免带入个人登录信息。",source:"https://blog.github.com/changelog/2026-11-17-github-copilot-app-microsoft-ignite-releases/",publisher:"GitHub",try:["在不含个人数据的测试浏览器中装好官方扩展。","在应用的 Computer Use 设置里启用 Computer Use 和 Browser Use，只授权测试所需范围。","提交示例任务，对照自己看到的页面验证标题和链接。"],sample:"只打开 https://example.com/ ，读出标题和页面中第一个链接的文字，截取当前页面。不要访问其他页面，不要提交任何信息。"},{id:"github-copilot-evals",date:"2026-11-17",product:"GitHub Copilot Evals",title:"用同一道题复测改过的编程助手",summary:"Copilot Evals 开放公开预览，可以给技能、自定义助手或 MCP 工具设定任务和验收条件，再对比修改前后的表现。",before:"调整了一句提示词，要反复手工复制测试题，对照两次输出找差异。",after:"让工具重复跑同一项检查，再由你看失败原因，避免用一次碰巧成功的回答作判断。",roles:["dev"],tags:["code","automation"],access:"limited",limit:"公告列出 Copilot 个人、Business 和 Enterprise 套餐。需安装 Evals 扩展或插件，运行前检查账户权限和用量。",source:"https://blog.github.com/changelog/2026-11-17-github-copilot-evals-is-now-in-public-preview/",publisher:"GitHub",try:["在已有自定义助手的练习项目里安装 VS Code 的 GitHub Copilot Evals 扩展。","输入示例，核对它生成的两个验收条件，再批准测试。","把助手的回复规则改得更明确，重跑同一题，比对两次通过情况。"],sample:"请为当前项目的自定义助手创建评测。输入一个函数 add(a, b) 返回 a + b，要求只生成三条测试用例。检查输出数量恰好为三，并且至少一条包含负数。"},{id:"notebook-sites",date:"2026-11-16",product:"Gemini Notebook",title:"用笔记搭一张能点开的复习时间轴",summary:"原始笔记、研究材料可以直接变成交互网页，适合对照不同阶段或演示一段历史。",before:"把知识点手工排成表，再逐页配解释",after:"要求按来源做成交互时间轴，点开每个节点核对原文。",roles:["student","teacher"],tags:["research","docs"],access:"limited",limit:"公告面向 18 岁以上网页用户逐步开放，包含 Workspace 订阅用户。",source:"https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites/",publisher:"Google",try:["在网页端新建笔记本，把示例里的三条记录作为文本来源。","在对话框输入示例末尾的建站要求。","打开新标签页，逐项检查日期和解释能否在原文找到。"],sample:`模拟笔记。3 月 2 日播种，3 月 6 日第一棵萌芽，3 月 12 日长出第一对真叶。
+
+建站要求。Make me a site. 做一条中文时间轴，点开每个日期显示对应观察记录，不补写来源以外的过程。`},{id:"firefly-storyboards",date:"2026-11-10",product:"Adobe Firefly",title:"开拍前先把短片想法画成分镜",summary:"Firefly Boards 加入 Creative Agent，可以在同一块画板上讨论短片构思、制作风格参考板和分镜图。",before:"给同伴讲清楚拍摄计划，要逐个写镜头说明，找参考图，再拼成一页。",after:"让助手先画一版分镜，自己按场地、道具和机位删掉拍不了的镜头。",roles:["creator","design","ops"],tags:["video","images","planning"],access:"limited",limit:"需在 Firefly Boards 中看到 Creative Agent 入口，公告没有列出可用套餐和免费额度。",source:"https://blog.adobe.com/en/publish/2026/11/10/adobe-firefly-premiere-mobile-ways-create-videos-edit-content-perfect-soundtrack-stories",publisher:"Adobe",try:["打开 Firefly Boards，新建画板，选择 Creative Agent。","用示例生成四格分镜，按顺序看一遍，标出最难拍的一格。","要求把这一格改成固定机位，核对四格的道具和光线是否连续。"],sample:"为一条 12 秒的手冲咖啡短片画四格分镜。依次拍铺滤纸、倒咖啡粉、注水、端杯。全程只有一张桌子、一只白瓷杯和一部手机，用窗边自然光。每格标明景别和秒数。"},{id:"meeting-image",date:"2026-11-10",product:"腾讯会议",title:"把共享画面放回对应的会议纪要",summary:"录制纪要新增图文总结。系统可从屏幕共享里选取截图，配到对应的文字记录旁。",before:"边开会边截屏，会后再找截图对应哪一段",after:"先取图文初稿，检查配图是否对应最终结论，再决定哪些可以分享。",roles:["office","teacher","ops"],tags:["meetings","docs"],access:"limited",limit:"见 3.48.0 版本。需要录制和纪要权限，实际可用范围以账号为准。",source:"https://meeting.tencent.com/support/version/",publisher:"腾讯会议",try:["单人开会，开启录制，屏幕共享一页虚构的项目安排。","用示例里的两版计划切换一次画面，结束后查看图文总结。","检查时间和截图是否对应最终版本，删掉不需要的画面。"],sample:"第一版计划周一 10 点评审。切换画面后改口说明最终时间为周二 14 点，负责人小林，地点二楼。"},{id:"seedream-transparent-assets",date:"2026-11-09",product:"即梦 AI",title:"直接生成透明底插画，放进课件就能用",summary:"Seedream 5.5 可以直接生成带透明度的图像。像叶片间的空隙、半透明水彩边缘，也能随插图一起保留。",before:"给课件加一片水彩叶子，得先去掉白底，再一点点修边。",after:"让模型直接出透明素材，自己换深浅两种底色，检查白边和假透明格。",roles:["design","teacher","creator","office"],tags:["images","slides"],access:"limited",limit:"即梦网页版和豆包等平台分批上线，需能选到 Seedream 5.5，公告未说明免费额度。",source:"https://seed.bytedance.com/zh/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5",publisher:"字节跳动 Seed",try:["在即梦网页版进入「创作」，在生成或画布中选 Seedream 5.5。","粘贴示例生成一枝水彩叶，下载保留透明度的原图。","把插图放到幻灯片上，分别换白底和深蓝底，放大检查叶缘。"],sample:"生成一枝淡绿色水彩银杏叶，三片叶子互相错开，边缘有半透明的颜料晕染。背景完全透明，保留枝叶间的空隙，输出带透明通道的图像。不要白底、方格或阴影。"},{id:"cursor-voice-chat",date:"2026-11-06",product:"Cursor",title:"边改代码边和编程助手通话",summary:"Cursor 新增双向语音对话。可以口头交代改动，在任务进行中追问进度，也能听助手汇报结果。",before:"需要来回切换输入框，一边打字描述需求，一边读进度。",after:"口述小改动并随时追问，最后自己检查代码差异和测试结果。",roles:["dev"],tags:["code","audio"],access:"limited",limit:"需新版 Cursor 和麦克风授权，支持 IDE、Agents 窗口、网页端和 iOS。用量与开放范围以账号为准。",source:"https://cursor.com/changelog/voice-chat",publisher:"Cursor",try:["在空白练习项目里等待助手空闲，清空输入框。","点击 Start voice chat 波形按钮，读出示例，过程中追问它准备怎么处理重复项。","核对给出的结果是否保留首次出现的顺序。"],sample:"用 JavaScript 写一个数组去重函数，保留原始顺序。用三、一、三、二、一演示，并告诉我会得到什么结果。"},{id:"cursor-build-live-apps",date:"2026-11-05",product:"Cursor",title:"用一句话搭一个能分享的内部小工具",summary:"Cursor 的云端助手支持创建网页应用，按需配置数据库、登录和托管。用户确认发布后，可通过链接分享。",before:"活动报名页写完还得找人准备服务器、配置账号和部署。",after:"让助手搭样页，自己检查名额、重复报名规则和分享权限，再决定是否发布。",roles:["dev","ops","office"],tags:["code","automation"],access:"limited",limit:"需要 Cursor 云端助手及可用项目，可能消耗云端额度。组织管理员可以限制发布和访问范围。",source:"https://cursor.com/changelog/build-live-apps",publisher:"Cursor",try:["在 Cursor 中打开练习项目，选择云端助手。","粘贴示例，明确只要预览，先不发布。","在预览里试一次重复报名和一次超额报名，核对剩余名额。"],sample:"创建一个读书会报名网页应用，只有三个名额，禁止同名重复报名，满员后提示候补。用小明、小林、小陈做演示数据，只用模拟信息，暂不发布。"},{id:"chatgpt-looping-gif",date:"2026-11-04",product:"ChatGPT",title:"用一句话做循环播放的表情动图",summary:"ChatGPT Images 2.6 支持用文字生成循环 GIF，也可以让一张静态插画里的角色动起来。",before:"做一张群聊动图，要画出几个动作，再拼成连续播放的 GIF。",after:"让 ChatGPT 生成循环动图，自己检查动作衔接和小尺寸下的辨识度。",roles:["creator","ops","design","life"],tags:["images","video"],access:"free",limit:"在 ChatGPT 支持地区向所有套餐开放，图像生成额度随套餐变化。",source:"https://openai.com/index/introducing-images-2-6/",publisher:"OpenAI",try:["新建 ChatGPT 对话，粘贴示例，明确要求输出循环 GIF。","打开生成的动图，连续看三遍，留意首尾有没有突然跳动。","把动图缩到聊天表情大小，若动作看不清，要求放大角色再试。"],sample:"做一个正方形、无字、循环播放的 GIF 表情。原创角色是一只背着黄色小书包的白猫，它抬起右爪挥两下，再回到最初的姿势。背景纯蓝，镜头固定，白猫占画面八成。"},{id:"classroom-guided",date:"2026-11-03",product:"Google Classroom",title:"让学生按提示分步解题",summary:"Guided Learning 推向各地的 Google Classroom。可以把一个练习拆成一连串引导问题。",before:"为每种易错思路单独写一套追问",after:"先试跑引导问题，再由老师核对推理过程有没有直接泄露答案。",roles:["teacher","student"],tags:["research","writing"],access:"limited",limit:"需教师使用教育版账号，管理员为师生分别开启 Gemini。请在电脑端创建作业，题目要放在附件中。",currentSource:"https://support.google.com/edu/classroom/answer/18866217?hl=en",source:"https://blog.google/products-and-platforms/products/education/ai-learning-era-2026/",publisher:"Google",try:["将下方数学题保存为文档，在电脑端的测试课程里创建作业并附上文档。","选择 Guided Learning，点「创建并预览」，不要发布或输入学生资料。","故意混淆两次百分比的基数，看提示能否引导纠正。"],sample:"商品先降价 20%，再提价 20%，回到原价了吗？请先引导我画出两次变化各自的基数。每次只提一个问题，让我先回答。"},{id:"slides-bulk-restyle",date:"2026-10-30",product:"Google 幻灯片",title:"一次统一整套幻灯片的标题样式",summary:"Gemini 可以根据一条指令在多页甚至整套演示文稿中修改内容和样式，改完的幻灯片仍可逐项编辑。",before:"合并同事的汇报后，得一页页检查标题字号、颜色和位置。",after:"让 Gemini 批量统一标题，再检查长标题有没有被截断、正文数字有没有变。",roles:["office","teacher","design"],tags:["slides"],access:"paid",limit:"首发仅支持英语。适用于部分 Workspace 套餐及 Google AI Pro、Ultra 等用户，受使用额度限制。",source:"https://workspaceupdates.googleblog.com/2026/10/edit-entire-presentations-with-gemini-in-Google-Slides.html",publisher:"Google",try:["新建两页幻灯片，标题分别写报名和到场，设成不同颜色，正文填 56 人和 43 人。","把示例英文指令粘贴到 Gemini 侧栏，要求只统一标题。","检查两页标题是否同色同字号，正文仍为 56 人和 43 人。"],sample:"Make every slide title dark blue and 32 pt. Keep all body text and numbers exactly as they are."},{id:"gemini-inline-files",date:"2026-10-29",product:"Gemini",title:"在聊天里做一页 PDF，选中一句就能改",summary:"Gemini 现在能在对话里生成、预览和修改 PDF。选中一段就可以要求局部重写，也能自己直接编辑。",before:"把聊天里的文案复制到文档，排好版，发现一句不对又得改完重新导出。",after:"让 Gemini 直接做出 PDF 预览，选中要改的一句，最后核对时间、地点和分页。",roles:["office","teacher","student","life"],tags:["docs","writing"],access:"free",limit:"在 Gemini 已开放的地区，个人 Google 账号也能用。网页和手机均支持 PDF，表格、演示等其他格式仅支持网页。",source:"https://workspaceupdates.googleblog.com/2026/10/create-preview-and-edit-files-directly-in-the-Gemini-app.html",publisher:"Google",try:["在 Gemini 新对话中粘贴示例，打开生成的 PDF 预览。","选中最后一条提醒，请它改成更亲切的说法。","确认文件只有一页，时间仍为周六上午十点，地点没变，也没多出收费信息。"],sample:"生成一页可下载的中文 PDF 活动通知。标题用「周末图书交换会」。时间是周六上午十点，地点是社区二楼阅览室。最后单列一条提醒「请自带一本想交换的书」。不添加其他信息。"},{id:"recording-notes",date:"2026-10-19",product:"腾讯会议",title:"把讨论录音整理成可编辑的笔记",summary:"录音笔可以边录边生成结构化纪要。云录制详情还可导出含时间轴、逐字稿和纪要的 Markdown 文件。",before:"听回放整理发言，再把内容复制到笔记",after:"导出初稿，保留待办项和时间轴，自己对照原声修正责任人。",roles:["office","student","teacher"],tags:["meetings","audio","docs"],access:"limited",limit:"见 3.47.0 版本。录音笔和云录制导出入口不同，需相应权限。",source:"https://meeting.tencent.com/support/version/",publisher:"腾讯会议",try:["先用自己的模拟发言试一遍录音笔，观察纪要变化。","核对临时变更，区分提议和最终决定。","如有云录制权限，在详情中导出 Markdown，检查时间点能否对应原话。"],sample:"周二先拟了个草案，原定由小吴周五送样。现在调整为小刘周四送样，小吴只负责核对地址。"},{id:"cursor-cloud-canvas",date:"2026-10-16",product:"Cursor",title:"让云端助手交付能点开的交互画布",summary:"Cursor 云端助手可以直接制作交互画布，完成后可把链接分享给同事。",before:"讨论一个筛选功能时，要先写长文档或手工做多个静态示意图。",after:"让助手用模拟数据生成可切换的演示画布，自己检查状态与数量是否对应。",roles:["dev","design","ops"],tags:["code","planning"],access:"limited",limit:"需要 Cursor 云端助手权限，可能消耗云端额度。分享前确认访问范围。",source:"https://cursor.com/changelog/cloud-agent-canvases-and-environments",publisher:"Cursor",try:["从练习项目启动 Cursor 云端助手。","要求它按示例生成交互画布，打开预览。","切换三种筛选状态，核对总数和筛选结果，不必分享链接。"],sample:"请制作一个交互画布，演示课程列表筛选。写作课和摄影课可报名，绘画课已满。顶部放全部、可报名、已满三个按钮，点击后更新列表与数量。"},{id:"interactive-calculator",date:"2026-10-07",product:"ChatGPT",title:"在聊天里直接试算分摊方案",summary:"Intelligent UI 支持在回复中显示可操作的计算器、分摊工具与对比图，适合反复更换条件。",before:"每次改动一个数字就重新提问",after:"生成可调整的分摊表，变更人数后自己核对总数。",roles:["life","office","student"],tags:["sheets","planning"],access:"free",limit:"公告说明 Free 和 Go 从次日起开始推送，需支持的模型和聊天入口。",source:"https://help.openai.com/en/articles/6825453-chatgpt-release-notes",publisher:"OpenAI",try:["在 Chat 输入一段虚构聚餐记录。","要求提供能调整人数和总价的交互表，对比不同方案。","人数改为 4，检查合计是否仍等于原金额。"],sample:"5 个朋友聚餐共 240 元，请做一个能直接改人数和总价的交互式均摊计算器，分别列出每人金额和合计，显示四舍五入的尾差。"},{id:"camera-scan",date:"2026-10-01",product:"ChatGPT",title:"用手机把多页笔记扫成一份 PDF",summary:"iOS 端相机可以连续扫描多页，合成一个 PDF 后放进对话。",before:"分别拍照，给图片排好顺序再合并",after:"扫描后按页提取要点，对照纸面检查页序和手写数字。",roles:["student","teacher","office"],tags:["docs","research"],access:"limited",limit:"公告为 iOS 逐步推出，需要相机和文件上传权限。",source:"https://help.openai.com/en/articles/6825453-chatgpt-release-notes",publisher:"OpenAI",try:["在两张纸上分别写下两行模拟笔记。","打开 ChatGPT 相机，在更多菜单中选扫描，按顺序连拍。","检查 PDF，再让助手按页提取内容，核对两个编号。"],sample:"第一页仅写 A17，第二页仅写 B71。请按页列出看到的编号，模糊的字符用问号代替。"},{id:"excel-jump-to-edits",date:"2026-09-23",product:"Excel",title:"点一下回复，跳到 AI 改过的单元格",summary:"Excel 的 Copilot 会在回复里附上定位链接，点击即可找到刚改动的区域、新工作表、图表等对象。",before:"AI 说已加好公式，还得翻遍工作表找它到底改了哪里。",after:"从回复跳到改动位置，点开单元格核对公式和引用范围。",roles:["office","ops"],tags:["sheets"],access:"limited",limit:"适用于可使用 Copilot 编辑功能的 Excel Windows、Mac 或网页版，需有工作簿编辑权限。",source:"https://learn.microsoft.com/en-us/microsoft-365-copilot/release-notes",publisher:"Microsoft",try:["在空白测试工作簿中打开 Copilot 的编辑功能。","提交示例，让它在新工作表写入数据和公式，再点击回复里的定位链接。","检查总计是否为 48，把第一笔改成 20，确认总计跟着变成 56。"],sample:"新建名为「活动支出」的工作表。在 A1 和 B1 写项目、金额，下面依次填入纸张 12、胶带 6、展板 30。在 B5 用 SUM 公式汇总 B2 到 B4。"},{id:"vids-free-hd",date:"2026-09-23",product:"Google Vids",title:"用免费账号给演示做一段高清短片",summary:"Google Vids 接入 Gemini Omni 1.1 Flash，个人 Google 账号也能用文字生成 1080p 视频，创建时可以调整片长。",before:"想用几秒画面演示植物发芽，得先找素材，再裁到适合播放的长度。",after:"让 Vids 先做示意动画，自己核对过程顺序，展示时注明这是模拟画面。",roles:["teacher","student","creator","office"],tags:["video","slides"],access:"free",limit:"需用电脑登录可使用 Vids 的 Google 账号，免费生成次数有限，部分付费套餐提供更多次数。",source:"https://blog.google/products-and-platforms/products/workspace/gemini-omni-in-google-vids/",publisher:"Google",try:["在电脑浏览器打开 vids.new，选择「Create AI videos」。","选择 Gemini Omni 1.1 Flash，粘贴示例并选较短的时长。","暂停看根和芽出现的顺序，与教材对照，在演示页标明「AI 模拟」。"],sample:"用固定镜头做一段简洁的二维科普动画。透明玻璃杯内的湿棉花上有一粒绿豆，种皮裂开，胚根先向下伸长，随后幼芽向上生长。背景纯白，不出现文字。"},{id:"chat-flashcards",date:"2026-09-22",product:"ChatGPT",title:"从讲义生成能反复练的记忆卡",summary:"聊天内可以生成交互式记忆卡，自己标记掌握程度，之后从资料库再次练习。",before:"把概念拆成问题和答案，逐张抄到卡片上",after:"先生成一小组卡片，翻面核对概念，再重练没记住的题。",roles:["student","teacher"],tags:["research","docs"],access:"free",limit:"网页和手机端面向所有方案开放，功能与文件额度以账号为准。",source:"https://help.openai.com/en/articles/6825453-chatgpt-release-notes",publisher:"OpenAI",try:["粘贴下面的复习提纲。","生成卡片后先回答再翻面，标出还不熟悉的概念。","回到资料库，打乱卡片抽查两道。"],sample:"请用交互式记忆卡帮助我区分比喻、拟人和排比。每张正面给一句原创例句，背面注明手法及一句解释，共 6 张。"},{id:"claude-code-agents-md",date:"2026-09-18",product:"Claude Code",title:"多款编程工具可以共用一份项目约定",summary:"项目里没有 CLAUDE.md 时，Claude Code 默认读取 AGENTS.md，团队可复用已经为其他工具编写的说明。",before:"同一套测试规则和回复要求，需要给不同助手各维护一份文件。",after:"保留一份共用说明，新开对话验证助手是否读到了预期规则。",roles:["dev"],tags:["code","docs"],access:"limited",limit:"需要可用的 Claude Code 账户。通常要求 2.1.277 以上，部分环境需 2.1.281 以上，可在 /config 修改读取方式。",source:"https://claude.com/changelog/claude-code-reads-agents-md",publisher:"Anthropic",try:["在没有 CLAUDE.md 的独立练习目录里创建 AGENTS.md。","写入示例规则后启动新的 Claude Code 会话，问它如何整理项目文档。","检查是否先列两条建议、最后给出验收方法，确认未改动文件。"],sample:"默认使用简体中文。每次先给两条建议，结尾给一个可手动验证的验收方法。仅作解释，不修改文件。"},{id:"notebook-talk",date:"2026-09-15",product:"Gemini Notebook",title:"边听笔记边用语音追问",summary:"Gemini Notebook 引入围绕资料的实时语音对话、录音及交互式复习等功能。",before:"重新翻阅一整章笔记才能找到不懂的段落",after:"围绕给定的资料语音提问，回到原文核对关键术语。",roles:["student","teacher"],tags:["research","audio"],access:"limited",limit:"实时语音对话限年满 18 岁的移动端用户，需麦克风权限。首发面向 Google AI Ultra 订阅者，分阶段开放。",currentSource:"https://support.google.com/gemininotebook/answer/16179559?hl=en",source:"https://blog.google/innovation-and-ai/products/gemini-notebook/new-study-tools-september-2026/",publisher:"Google",try:["先放入一段自己写的例子，作为唯一资料。","选择笔记本语音对话，问它该如何理解最后一句。","对照原文，分清笔记中的事实和额外的推论。"],sample:"观察记录。甲盆每天光照 6 小时，乙盆 3 小时。甲盆发芽早一天。两盆浇水量未知。为什么还不能确定光照就是原因？"},{id:"elevenmusic-lossless",date:"2026-09-11",product:"ElevenMusic",title:"给播客做片头曲，免费版也能下载无损音频",summary:"ElevenMusic 默认用 Music v2.5 按描述或参考素材生成音乐。发布时所有套餐均支持无损下载，免费版每天可下载 5 次。",before:"给口播找片头，要逐首试听素材库，截取合适的节奏和长度。",after:"让工具按时长、乐器和节奏生成片头，自己叠一段旁白听人声是否清楚。",roles:["creator","ops"],tags:["audio"],access:"free",limit:"引用其他艺人歌曲生成的曲目不能下载。对外使用前请核对当前套餐的署名要求。",source:"https://elevenlabs.io/blog/music-v2-5-model",publisher:"ElevenLabs",try:["在 ElevenMusic 新建音乐，粘贴示例，生成一段无歌词的片头。","一边播放一边念「欢迎来到周末散步」，听第三秒后人声是否清楚。","确认鼓点没盖过说话声，再选择无损下载，保存试听版。"],sample:"给一档城市散步播客写一段 10 秒器乐片头。木吉他弹三个轻快的音，第三秒以后只留轻柔和弦，给旁白让出空间。不要鼓点、人声或歌词，结尾自然淡出。"},{id:"feishu-proactive-brief",date:"2026-09-01",product:"飞书豆包工作伙伴",title:"把日程和待办合成每日提醒，试用已结束",summary:"「主动工作」会结合日程、聊天、文档和待办，在飞书里推送每日前瞻、回顾和会议提醒。9 月起这项功能开始计费。",before:"每天上班先翻日历，再查群聊和待办，拼出今天要准备的事。",after:"先看工作伙伴整理的前瞻，再回到日历确认临时改期和时间冲突。",roles:["office","ops"],tags:["planning","meetings","automation"],access:"paid",limit:"仅限飞书，需管理员允许并由本人开启。按公告，有有效推送的法定工作日扣 20 点，普通对话另计。",source:"https://aily.feishu.cn/hc/1u7kleqg_1cnvbb55",publisher:"飞书",try:["在飞书里查看工作伙伴的「主动工作」开关和额度，先保持原设置。","用已有的 AI 对话粘贴示例，模拟一张每日前瞻，体验时无需开启付费推送。","检查是否找出重叠的 15 分钟，再判断自己是否每天都需要这种提醒。"],sample:"只根据下面的模拟日程写一张今日前瞻，列出会前准备和时间冲突，不要修改日历。上午十点到十点四十五分培训，十点半到十一点客户会，客户会前要准备新版演示稿。"},{id:"search-practice-quizzes",date:"2026-08-19",product:"Google 搜索",title:"用英语搜一个考点，直接做带解析的小测",summary:"Google 搜索将交互式练习题免费开放到全球英语版 AI 模式和 AI 概览。答题后可以查看每个选项的解释和延伸资料。",before:"学完一个语法点，四处找例题，还要另外查错因。",after:"让搜索现场出题，先作答再看解释，拿有疑问的答案和教材核对。",roles:["student","teacher"],tags:["research","writing"],access:"free",limit:"面向 Google 搜索 AI 模式或 AI 概览可用地区的英语用户，需用英文提问。",source:"https://blog.google/products-and-platforms/products/search/back-to-school-study-tools/",publisher:"Google",try:["把 Google 搜索切换至英语，打开 AI Mode，粘贴示例。","先独立完成三道题，再打开每题解析。","找出一道容易混淆的题，把主语从单数换成复数，看答案是否也需要改变。"],sample:"Create an interactive three-question quiz on subject-verb agreement for English learners. Include a sentence about a box of pencils and explain each option after I answer."},{id:"doubao-live",date:"2026-08-05",product:"豆包",title:"对着实物说话，让豆包看着讲",summary:"豆包 App 上线 SeedRealtime 音视频交互，在视频通话中结合画面、说话内容和先后顺序回应。",before:"拍好多张照片，逐一解释自己正指向哪里",after:"直接在视频里指给它看，结合实物检查它有没有认错对象。",roles:["life","student","teacher"],tags:["audio","video"],access:"limited",limit:"需要更新豆包 App 和授权相机、麦克风。避免拍到他人和私人信息。",source:"https://seed.bytedance.com/zh/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction",publisher:"字节跳动 Seed",try:["准备一本书和一个杯子，放在没有个人信息的桌面。","在豆包对话框选打电话并开启视频，读出示例。","移动杯子，再追问一次，看回答是否随画面变化。"],sample:"请用简单英语描述我现在指的物品放在什么地方。等我移动杯子，再用另一句英语描述位置变化。"},{id:"seedance-timed-edits",date:"2026-07-31",product:"即梦 AI",title:"用起止秒数指定视频里要改的一段",summary:"Seedance 2.5 支持按时间戳定向编辑视频，单次生成时长也从 15 秒延长到 30 秒。",before:"想在视频中间加一个小效果，要手动切开素材、叠特效，再拼回去。",after:"让模型按秒数改指定片段，自己检查改动前后的画面、声音是否连续。",roles:["creator","design","ops"],tags:["video"],access:"limited",limit:"即梦网页端或豆包专业版需能选到 Seedance 2.5，实际排队时长和可用额度看账号页面。",source:"https://seed.bytedance.com/zh/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5",publisher:"字节跳动 Seed",try:["用手机固定机位拍 8 秒桌面，画面中央放一只空杯。","在即梦的视频生成里选 Seedance 2.5，加入视频并粘贴示例。","对照原片查看第 1、4、7 秒，确认只有中间出现星星。"],sample:"只编辑参考视频的第 3 秒到第 5 秒。让三颗小小的金色星星从杯口升起后消失。杯子的颜色和位置、桌面纹理、镜头和原声始终保持不变。"},{id:"gemini-free-managed-agents",date:"2026-07-28",product:"Gemini API",title:"免费项目也能试跑云端编程任务",summary:"Gemini API 向免费项目开放托管智能体，还可以给单次任务设置总用量上限，达到上限时自动暂停。",before:"让助手连续执行多步任务时，要自己盯着用量，必要时手动停止。",after:"预先限制任务用量，等待助手在云端跑完脚本，自己核对结果和完成状态。",roles:["dev","student"],tags:["code","automation"],access:"free",limit:"需要支持地区内未启用结算的 Gemini API 项目和密钥。受免费额度及可用智能体范围限制，示例需已配置开发环境。",source:"https://blog.google/innovation-and-ai/technology/developers-tools/expanding-managed-agents-gemini-api-3-6-flash-hooks/",publisher:"Google",try:["选用未开启结算的练习项目，在本地打开官方托管智能体快速入门示例。","把示例任务放入 input，在 agent_config 中将 max_total_tokens 设为 10000，运行一次。","检查任务状态。已完成时核对数字 2 出现了两次，若返回 incomplete 则查看暂停原因。"],sample:"用 Python 统计列表 [2, 4, 2, 0] 中每个数字的出现次数。运行脚本，按数字从小到大列出结果，同时给出所有次数之和。"},{id:"gemini-personal-images",date:"2026-06-29",product:"Gemini",title:"美国用户可免费让 Gemini 参考自己的相册作画",summary:"4 月先向美国 Google AI Plus、Pro 和 Ultra 订阅用户推出的个性化生图，6 月起对符合条件的美国用户免费开放，可经授权参考 Google 相册。",before:"做旅行纪念卡，要先翻相册、挑照片，再逐张上传作参考。",after:"让 Gemini 从已授权的相册里找参考图，自己确认地点和素材，排除人脸与隐私信息。",roles:["life","creator"],tags:["images"],access:"unlocked",limit:"本次免费开放仅指符合条件的美国用户。需要主动启用 Personal Intelligence 并连接 Google 相册，不愿授权可跳过。",source:"https://blog.google/innovation-and-ai/products/gemini-app/personal-intelligence-nano-banana-us-expansion/",previousSource:"https://blog.google/innovation-and-ai/products/gemini-app/personal-intelligence-nano-banana/",publisher:"Google",try:["在已授权连接 Google 相册的 Gemini 账号里，选一次自己的旅行作主题。","将示例中的「最近一次旅行」换成目的地，再发送。","核对参考图是否来自那次旅行，检查成图有没有人脸、车牌或地址。"],sample:"请参考我在 Google 相册里最近一次旅行的自然风景照，做一张水彩明信片。只画风景，不画人物、车牌、门牌或文字。如果找不到对应照片，先提醒我。"},{id:"kaipai-video-planning",date:"2026-06-17",product:"开拍",title:"用一条活动通知准备短视频口播",summary:"美图为开拍加入 AI 助手，覆盖从选题策划到制作成片的过程。可以先给一段活动信息，试做两个开场。",before:"把群公告改成口播，要自己找切入点、写开头，再掐表试读。",after:"让助手试写两种角度的开场，自己核对时间、地点、参加条件，再选一版试录。",roles:["ops","creator","teacher"],tags:["writing","planning","video"],access:"limited",limit:"需要能看到开拍的 AI 助手入口，美图发布稿未注明适用套餐和免费次数。",source:"https://www.meitu.com/zh/media/438",publisher:"美图",try:["打开开拍 AI 助手，粘贴模拟的读书会通知。","核对两版开场，划掉通知里没提到的承诺。","选一版用手机试读 15 秒，超时就删掉一句铺垫。"],sample:"社区旧书交换会定在周日下午两点，地点是松林社区二楼阅览室。每人限带两本书，无需报名。请写两版 15 秒口播，一版从书架太满讲起，一版直接邀请读者。只用通知里的事实。"},{id:"qwen-shopping",date:"2026-05-11",product:"千问",title:"把购物要求变成并排对比",summary:"千问接入淘宝商品信息，淘宝消息页的千问购物助手可以围绕使用场景比较候选产品。",before:"打开多个详情页逐项抄录参数",after:"先整理两款商品的差异，再回到商家页面核对尺寸和价格。",roles:["life"],tags:["shopping"],access:"limited",limit:"此次发布面向中国用户。需要相应 App 入口及账号，商品信息可能变化。无需实际下单。",source:"https://home.alibabagroup.com/en-US/document-1991231293551017984",publisher:"阿里巴巴",try:["在淘宝的消息页找到千问购物助手。","输入示例，先让它问清要求，再并列候选。","打开一个商品的详情页，核对页面上是否有依据。"],sample:"找两款能放进宽 22 厘米书架的桌面收纳盒。请逐项列出外部尺寸、材质与分隔方式，未写明的项目留空。"},{id:"wukong-office-skills",date:"2026-04-10",product:"钉钉悟空",title:"按项目整理对话，再用办公技能做交接表",summary:"悟空 v0.9.24 支持把相关会话归入同一个项目，并更新了 Word、Excel 和 PPT 生成与处理技能。",before:"临时接手活动时，要从不同对话里找材料，再手工建一张交接表。",after:"把相关对话归到同一项目，提供汇总材料生成 Excel，自己补齐还没定的负责人。",roles:["office","ops"],tags:["docs","sheets","planning"],access:"limited",limit:"需悟空 v0.9.24 或更高版本，并能使用 Excel 技能。具体可用额度以账号和组织设置为准。",source:"https://wukong.dingtalk.com/docs/changelog/",publisher:"钉钉",try:["在悟空工作区创建一个「展会交接」测试项目。","在项目里新建会话，选择 Excel 技能并粘贴示例。","打开交接表，核对三行任务，确认撤展负责人和设备归还日期没有被杜撰。"],sample:"请生成 Excel 交接表，每项一行，列为任务、负责人、截止时间。缺失信息写「待确认」。小陈周三下午搭展台，周五晚上撤展但还没安排人，小郭负责归还设备，时间没定。"},{id:"codex-chatgpt-free",date:"2026-02-02",product:"Codex",title:"ChatGPT 免费账户也能试用 Codex 编程",summary:"OpenAI 将原先面向付费方案的 Codex 使用权扩展到 ChatGPT Free 和 Go，免费用户也可以在本地试做小工具。",before:"用 ChatGPT 账户体验 Codex 编程需要符合条件的付费套餐。",after:"在本地让助手生成一个小程序，自己试两组输入，再决定是否继续使用。",roles:["dev","student","life"],tags:["code","automation"],access:"unlocked",limit:"原公告说明为限时开放。当前帮助页仍列出 Free，有使用额度和地区限制，不含 Codex Cloud。",source:"https://openai.com/index/introducing-the-codex-app/",previousSource:"https://openai.com/index/introducing-codex/",currentSource:"https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",publisher:"OpenAI",try:["用 ChatGPT Free 账户登录支持的本地 Codex 客户端，打开空练习文件夹。","粘贴示例，只允许创建这个练习文件。","用浏览器打开生成的页面，确认 25 分钟等于 1500 秒，输入负数时有提醒。"],sample:"在当前练习目录创建 minutes.html。制作一个离线可用的分钟转秒计算器，输入负数或空值时给出中文提示。全部代码放在同一文件里，不依赖外部服务。"},{id:"gmail-help-me-write-free",date:"2026-01-08",product:"Gmail",title:"Gmail 的 AI 代写和润色开始免费开放",summary:"此前面向订阅用户的「帮我写」开始免费开放。可以在写信窗口起草邮件、调整措辞，也能使用新版建议回复。",before:"写一封英文改期邮件，反复查用词，担心语气太硬。",after:"让 Gmail 起草并压缩篇幅，自己核实时间、称呼，以及有没有擅自替对方确认。",roles:["office","student","life"],tags:["writing"],access:"unlocked",limit:"公告从美国英语用户开始分批开放，其他地区看账号入口。高级校对 Proofread 在公告中仍限 Google AI Pro 和 Ultra。",source:"https://blog.google/products-and-platforms/products/gmail/gmail-is-entering-the-gemini-era/",previousSource:"https://blog.google/products-and-platforms/products/gmail/how-to-use-gemini-gmail-app/",publisher:"Google",try:["在 Gmail 新建一封空邮件，留空收件人，选择 Help me write。","粘贴英文示例生成初稿，再用 Shorten 缩短。","检查是否用问句提出改期、保留两个时间。练习只看草稿，无需发送。"],sample:"Draft a polite email to Alex asking to move our Tuesday 2 pm meeting to Thursday 10 am. Ask if that works. Do not imply the new time is confirmed. Keep it under 60 words."}];var F={asOf:"2026-12-13",coverageStart:"2026-01-01"};var A={office:["行政办公","meetings","planning","sheets","docs","slides","writing","automation"],student:["学生 / 研究","research","docs","audio","slides","writing","code"],teacher:["教师 / 培训","research","slides","docs","meetings","writing","audio"],ops:["运营 / 市场","planning","sheets","writing","images","slides","video","automation"],creator:["内容创作","video","images","writing","audio","research"],design:["设计 / 视觉","images","video","slides","planning"],dev:["开发 / 技术","code","automation","docs","research"],life:["日常生活","audio","planning","shopping","images","writing"]},k={docs:"文档处理",sheets:"数据表格",slides:"演示汇报",meetings:"会议纪要",research:"学习研究",images:"图片设计",video:"视频制作",code:"编程开发",writing:"写作润色",planning:"计划安排",audio:"音频与听译",automation:"自动化",shopping:"购物比选"},L={free:"含免费入口",unlocked:"从付费到免费",paid:"需要付费",limited:"有使用条件"},O=new Set(["free","unlocked"]),q={1:"1 个月",3:"3 个月",6:"6 个月",12:"1 年"};function B(e){if(typeof e!="string"||!/^\d{4}-\d\d-\d\d$/.test(e))return!1;let t=Date.parse(e);return Number.isFinite(t)&&new Date(t).toISOString().slice(0,10)===e}function Se(e,t){if(!B(e)||!Number.isInteger(t)||t<0||t>120)throw Error("无效的时间范围");let o=new Date(e),s=o.getUTCDate();o.setUTCMonth(o.getUTCMonth()-t,1);let a=new Date(Date.UTC(o.getUTCFullYear(),o.getUTCMonth()+1,0));return o.setUTCDate(Math.min(s,a.getUTCDate())),o.toISOString().slice(0,10)}function K(e,t){e??={};let o=typeof e.role=="string"&&Object.hasOwn(A,e.role)?e.role:"office",s=typeof e.task=="string"&&Object.hasOwn(k,e.task)?e.task:"",a=e.since;if(a&&(!B(a)||a>t.asOf))throw Error("请选择截至本期日期的有效日期");let m=Object.hasOwn(q,e.months)?Number(e.months):3,d=a||Se(t.asOf,m);return{role:o,task:s,since:a||"",months:m,start:d,end:t.asOf,partial:d<t.coverageStart}}function re(e,t){return t.date.localeCompare(e.date)||e.id.localeCompare(t.id)}function xe(e,t){return e.filter(o=>o.date>=t.start&&o.date<=t.end).sort(re)}function ae(e,t){let[o]=e.tags,s=A[t.role].indexOf(o),a=t.task?o===t.task?30:12:[0,32,28,22,18,15,12,10][s]||0,m=(Date.parse(t.end)-Date.parse(e.date))/864e5,d=O.has(e.access)?8:e.access==="paid"?-4:0;return a+d+18*Math.exp(-m/45)}var Y=new Set(["剪映","腾讯会议","飞书豆包工作伙伴","豆包","即梦 AI","开拍","千问","钉钉悟空"]);function ne(e,t,o=!1,s=""){let a=xe(e,t),m=n=>!s||(s==="domestic"?Y.has(n.product):s===n.product),d=a.filter(n=>n.roles.includes(t.role)&&(!t.task||n.tags.includes(t.task))&&m(n)),y=d.filter(n=>!o||O.has(n.access)).sort((n,c)=>ae(c,t)-ae(n,t)||re(n,c)),S=new Set,u=new Set,f=[];for(let n of t.task?[!1]:[!0,!1])for(let c of y){if(f.length===3)break;S.has(c.product)||n&&u.has(c.tags[0])||(f.push(c),S.add(c.product),u.add(c.tags[0]))}let l=[...f,...y.filter(n=>!f.includes(n))];f.length<3&&f.push(...l.slice(f.length,3));let T=a.filter(n=>m(n)&&!n.roles.includes(t.role)&&!A[t.role].includes(n.tags[0])&&(!t.task||!n.tags.includes(t.task))&&!f.some(c=>c.tags[0]===n.tags[0]));return{events:a,matched:d,all:l,picks:f,skip:T,unlocked:d.filter(n=>n.access==="unlocked"),freebies:d.filter(n=>O.has(n.access))}}var Ae={archive:"M3 4h18v4H3z M5 8v12h14V8 M10 12h4",save:"M6 4q0-1 1-1h10q1 0 1 1v17l-6-4-6 4z",work:"M3 7h18v13H3z M9 7V4h6v3 M3 11q9 5 18 0 M12 12v3",calendar:"M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2 M3 10h18 M8 3v4 M16 3v4 M8 15h2 M14 15h2",down:"M6 9l6 6 6-6",next:"M9 6l6 6-6 6",right:"M4 12h16m-7-7 7 7-7 7",back:"M20 12H4m7 7-7-7 7-7",x:"M6 6l12 12M18 6 6 18",check:"M4 12l5 5L20 6",link:"M14 4h6v6 M20 4l-9 9 M10 5H5v14h14v-5",copy:"M8 8h12v13H8z M4 16V3h12",download:"M12 3v12 M6 10l6 6 6-6 M4 16v5h16v-5",clock:"M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0 M12 7v5l4 2",docs:"M5 3h10l4 4v14H5z M14 3v5h5 M9 12h6m-6 4h5",meetings:"M3 5h13v14H3z M16 10l5-3v10l-5-3",research:"M2 5q6-2 10 1 4-3 10-1v14q-6-2-10 1-4-3-10-1z M12 6v14",images:"M3 3h18v18H3z M3 17l6-6 7 7 M14 16l3-3 4 4M17 8a1.5 1.5 0 1 1-3 0 1.5 1.5 0 1 1 3 0",planning:"M4 6l2 2 3-4m-5 9 2 2 3-4 M12 6h8m-8 7h8M5 20h15",video:"M3 5h18v14H3z M10 9l5 3-5 3Z",code:"M7 7l-5 5 5 5 M17 7l5 5-5 5 M14 4l-4 16",audio:"M12 3v18 M8 7v10 M16 6v12 M4 10v4 M20 10v4",slides:"M2 4h20 M4 4v12h16V4 M12 16v5 M8 21h8 M8 12l3-3 2 2 3-3",sheets:"M3 4h18v16H3z M3 9h18M3 14h18 M9 9v11 M15 9v11",writing:"M4 20l1-5L17 3l4 4L9 19z M14 6l4 4 M13 20h8",shopping:"M4 7h16l1 14H3z M8 10V7a4 4 0 1 1 8 0v3",automation:"M14 2 4 14h7l-1 8 10-12h-7z",github:"M12 .8a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.56v-2.23c-3.21.7-3.89-1.36-3.89-1.36-.52-1.33-1.27-1.68-1.27-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.76 2.69 1.25 3.34.96.1-.74.4-1.25.73-1.54-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.4-5.27 5.69.42.36.78 1.06.78 2.14v3.24c0 .32.21.68.79.56A11.5 11.5 0 0 0 12 .8Z"};function h(e){let t=e==="github";return`<svg class="icon" viewBox="0 0 24 24" fill="${t?"currentColor":"none"}" stroke="${t?"none":"currentColor"}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${Ae[e]}"/></svg>`}async function le(e,t){let o=document.createElement("canvas");o.width=1080,o.height=1440;let s=o.getContext("2d"),a="#102849",m="#1654d9",d="#405976",y="#e6f3ff";function S(c,b,g,C,E){s.fillStyle=E,s.fillRect(c,b,g,C)}function u(c,b,g,C,E=500,N=a,w=940){s.font=E+" "+C+'px "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif',s.fillStyle=N,s.fillText(c,b,g,w)}function f(c,b){s.font='400 32px "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif';let g=w=>s.measureText(w).width;if(g(c)<=940){u(c,72,b,32,400,d);return}let C=Array.from(c),E=0,N=1/0;for(let w=1;w<C.length;w++){if(/[，。！？、；：）”]/.test(C[w]))continue;let oe=g(C.slice(0,w).join("")),se=g(C.slice(w).join("")),ie=Math.abs(oe-se)+Math.max(0,oe-940,se-940)*4+(/[，。！？]/.test(C[w-1])?0:250);ie<N&&(E=w,N=ie)}u(C.slice(0,E).join(""),72,b,32,400,d),u(C.slice(E).join(""),72,b+49,32,400,d)}S(0,0,1080,1440,"white"),S(0,0,1080,376,y);let l=document.querySelector(".flight").cloneNode(!0);l.setAttribute("width","700"),l.setAttribute("height","355");let T=new Image;T.src="data:image/svg+xml;charset=utf-8,"+encodeURIComponent(new XMLSerializer().serializeToString(l)),await T.decode(),s.drawImage(T,554,90,564,286),u("AI CatchUp",70,84,40,800,m),u(A[e.role][0]+"简报",66,183,64,800,a,530),u("先看这 "+t.length+" 件事",66,267,67,800,m,505),u(e.start.replaceAll("-",".")+" — "+e.end.replaceAll("-","."),71,332,28,500,d);let n=880/t.length;return t.forEach((c,b)=>{let g=440+b*n+(n-293)*.4;b>0&&S(70,g-60,940,2,"#dce5f0"),u("0"+(b+1)+"   "+k[c.tags[0]]+"   /   "+c.product,72,g,31,600,m,650),s.textAlign="right",u(L[c.access],1005,g,28,500,d,246),s.textAlign="left",u(c.title,70,g+74,46,700,a,940),f(c.after,g+136)}),S(0,1264,1080,176,y),u("查看原文和使用条件，跟着做一次十分钟练习",70,1332,32,600,a),u("wind127.github.io/ai-catchup/",70,1391,34,700,m),new Promise((c,b)=>o.toBlob(g=>g?c(g):b(Error("PNG")),"image/png"))}var x=H,M=F,V=new Map(x.map(e=>[e.id,e])),i=e=>document.querySelector(e),p=e=>String(e).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;"),$=e=>e.replaceAll("-","."),Ie=e=>"近 "+q[e.months],_=e=>A[e.role][0],R=(e,t)=>`<a href="${p(e)}" target="_blank" rel="noopener noreferrer">${p(t)}${h("link")}</a>`,v=(e,t,o="",s="")=>`<button class="${s}" data-action="${e}" data-id="${o}">${t}</button>`,de=(e,t)=>Object.entries(e).map(([o,s])=>`<option value="${o}">${t(s)}</option>`).join(""),pe="ai-catchup.v1.";function ue(e){try{let t=JSON.parse(localStorage.getItem(pe+e));if(Array.isArray(t))return new Set(t.filter(o=>V.has(o)))}catch{}return new Set}var P=ue("saved"),X=ue("done"),r,D,G,Q,ce,I;function U(e){let t=i("#notice");(i("#detail").open?i("#detail"):i("#library").open?i("#library"):document.body).append(t),t.textContent=e,clearTimeout(ce),ce=setTimeout(()=>{t.textContent=""},2400)}function Pe(e,t){e.has(t)?e.delete(t):e.add(t);try{localStorage.setItem(pe+(e===P?"saved":"done"),JSON.stringify([...e])),U(e===P?e.has(t)?"已收藏到本机":"已取消收藏":e.has(t)?"已记录这次练习":"已撤销完成标记")}catch{U("本机未开启存储，本次记录仅在当前页面有效")}j()}function j(){i("#count").textContent=P.size?" "+P.size:"",document.querySelectorAll('[data-action="save"],[data-action="done"]').forEach(e=>{let t=e.dataset.action==="save",o=e.dataset.id,s=(t?P:X).has(o);e.setAttribute("aria-pressed",s),t?e.setAttribute("aria-label",(s?"取消收藏":"收藏")+" · "+V.get(o).title):e.innerHTML=h("check")+(s?"已完成练习":"标记为已完成")}),document.querySelectorAll("[data-complete]").forEach(e=>{e.hidden=!X.has(e.dataset.complete)})}var ee=e=>`<button data-action="save" data-id="${e.id}" class="save" aria-label="收藏 · ${p(e.title)}">${h("save")}</button>`,me=e=>`<span class="complete" data-complete="${e.id}" hidden>已练习</span>`,ge=e=>`<span class="badge ${e.access}">${L[e.access]}</span>`,he=e=>`<div class="meta"><b>${p(e.product)}</b><time datetime="${e.date}">${$(e.date)}</time>${ge(e)}${me(e)}</div>`,fe=e=>`<div class="sources">${R(e.source,e.publisher+" 原文")}
+  ${e.previousSource?R(e.previousSource,"此前的付费条件"):""}
+  ${e.currentSource?R(e.currentSource,"使用说明"):""}</div>`,be=e=>`<p class="limit"><strong>使用条件</strong> ${p(e.limit)}</p>`,ve=e=>`<dl><dt>过去</dt><dd>${p(e.before)}</dd><dt>现在</dt><dd>${p(e.after)}</dd></dl>`;function z(e){return e.map(t=>`<div class="row">
+    <button class="openrow" data-action="detail" data-id="${t.id}">
+      <span class="topic ${t.tags[0]}">${h(t.tags[0])}</span>
+      <span class="textcol"><b>${p(t.title)}</b><span class="rowmeta">${p(t.product)} · ${k[t.tags[0]]} ${ge(t)}${me(t)}<span class="small-date">${$(t.date)}</span></span></span>
+      <time datetime="${t.date}">${$(t.date)}</time>
+    </button>${ee(t)}</div>`).join("")}function Te(){let e=[],t=new Set;for(let o of x)if(!(t.has(o.tags[0])||!O.has(o.access)||o.roles.length<2)&&(t.add(o.tags[0]),e.push(o),e.length===4))break;i("#recent").innerHTML=z(e.length?e:x.slice(0,4)),j()}function W(){let e=i("#find").value.trim().toLowerCase(),t=i("#kind").value,o=Q==="saved",s=x.filter(a=>o&&!P.has(a.id)||t==="free"&&!O.has(a.access)||t==="unlocked"&&a.access!=="unlocked"?!1:[a.title,a.product,a.publisher,a.summary,...a.tags.map(m=>k[m])].join(" ").toLowerCase().includes(e));i("#results").innerHTML=`<p class="muted" role="status">共 ${s.length} 条 · ${o?"仅保存在此浏览器":"按收录事件日期倒序"}</p>`+(s.length?z(s):`<p class="empty">${o&&!P.size?"还没有收藏。点击变化旁的书签，就能在这里找回来。":"没有匹配的变化，换个关键词或费用条件试试。"}</p>`),j()}function Ee(e){Q=e,i("#libname").textContent=e==="saved"?"我的收藏":"更新档案",i("#find").value="",i("#kind").value="all",W(),i("#library").showModal(),i("#find").focus({preventScroll:!0})}function ye(e){document.body.append(i("#notice"));let t=i("#detail");t.innerHTML=`<button class="close" data-action="close" aria-label="关闭">${h("x")}</button>`+e,t.showModal(),t.scrollTop=0,j()}function Oe(e,t=!1){ye(`<article>
+    ${he(e)}<h2 id="itemname">${p(e.title)}</h2>
+    ${t?"":`<p>${p(e.summary)}</p>${ve(e)}`}
+    ${be(e)}${fe(e)}
+    <section class="practice" tabindex="-1">
+      <h3>${h("clock")} 十分钟试一试</h3>
+      <p class="muted">请在 ${p(e.product)} 中使用模拟材料。登录、开通和排队时间另计。</p>
+      <ol>${e.try.map(o=>`<li>${p(o)}</li>`).join("")}</ol>
+      <div class="sample"><b>练习材料</b>${v("copy",h("copy")+"复制材料",e.id,"text")}
+        <p id="sample" tabindex="0">${p(e.sample)}</p></div>
+      <div class="dialogactions">${v("done","",e.id,"primary")}${ee(e)}${v("close","关闭","","text")}</div>
+    </section>
+  </article>`)}function Le(){ye(`<article class="about"><h2 id="itemname">收录与排序说明</h2>
+  <h3>这是一份有截止日期的精选简报</h3>
+  <p>本期收录 ${$(M.coverageStart)} 至 ${$(M.asOf)} 的 ${x.length} 项变化。按厂商公告或生效日期归档，并非所有更新的实时清单。时间段从本期截止日往前推算，含起止两天。</p>
+  <h3>为什么只选这几件？</h3>
+  <p>按职业、时间、工具和任务筛选，优先考虑常做的事、明确的免费入口和较新的变化。前三项尽量覆盖不同任务和产品。可跳过的条目基于职业和主要任务判断，你可以自行查看原文。</p>
+  <p>「国内工具」包括${[...Y].join("、")}。这一分组仅方便查找熟悉的产品，能否使用以个人账号为准。</p>
+  <h3>能免费用吗？</h3>
+  <p>「从付费到免费」需同时提供过去和现在的依据。「含免费入口」只说明有免费额度或免费套餐，不保证一直免费。地区、语言、账号和组织权限都可能影响使用。条件不明的更新不计入免费。</p>
+  <h3>数据保存在哪里？</h3>
+  <p>职业、时间和筛选条件只写入网址井号后，分享链接时会一并带上。收藏和练习记录放在当前浏览器里。本站不调用模型，不上传材料。外部工具按其各自条款处理数据。</p>
+  ${R("https://github.com/wind127/ai-catchup","查看开源项目")}</article>`)}function De(e,t){return`<article class="pick">
+    <div class="kicker">${t===0?"今天先试这个":"0"+(t+1)} <span>·</span> ${k[e.tags[0]]}${ee(e)}</div>
+    <h3>${p(e.title)}</h3>${he(e)}
+    <p>${p(e.summary)}</p>${ve(e)}${be(e)}
+    <div class="actions">${v("practice",h("clock")+"十分钟试一试",e.id,t===0?"primary":"secondary")}${fe(e)}</div>
+  </article>`}function Ue(){let{freebies:e,unlocked:t}=G,o=e.filter(s=>s.access==="free");return`<section class="extra">
+    <h2>哪些现在能免费用？</h2>
+    ${t.length?`<h3>从付费到免费</h3>${z(t)}`:"<p>本期所选范围内，没有收录证据充分的付费转免费变化。</p>"}
+    ${o.length?`<details><summary>另有 ${o.length} 项含免费入口，查看条件</summary>${z(o)}</details>`:""}
+    <p class="muted">免费入口可能有地区、账号或用量限制，点开条目查看具体条件和依据。</p>
+  </section>`}function Z(){let e=new Map;for(let t of G.skip)if(e.has(t.tags[0])||e.set(t.tags[0],t),e.size===2)break;return[...e.values()]}function He(){let e=Z();return e.length?`<section class="extra"><h2>这些可以先跳过</h2>
+    <p>如果你目前只关注${_(r)}，下面的变化可以等用到时再看。</p>
+    ${e.map(t=>`<div class="skip"><b>暂时不做${k[t.tags[0]]}？</b>${v("detail",p(t.product)+" · "+p(t.title)+h("next"),t.id,"text")}</div>`).join("")}
+    </section>`:""}function Ce(e,t,o=""){let s=new URLSearchParams({role:e.role});return e.since?s.set("since",e.since):s.set("months",String(e.months)),e.task&&s.set("task",e.task),o&&s.set("tool",o),t&&s.set("free","1"),"#brief?"+s}function we(e){location.hash===e?J():location.hash=e}function ke(e,t,o=""){let s={...r,task:e};history.replaceState(null,"",Ce(s,t,o)),J(!0)}function J(e=!1){for(let l of document.querySelectorAll("dialog[open]"))l.close();let[t,o]=location.hash.split("?"),s=Object.fromEntries(new URLSearchParams(o));s.since&&(!B(s.since)||s.since>M.asOf)&&(delete s.since,U("链接日期无效，已按默认时段显示"));let a=t==="#brief";if(i("#home").hidden=a,i("#report").hidden=!a,document.body.classList.toggle("brief",a),!a){document.title="AI CatchUp · 我错过了什么？",r&&(i("#headline").focus({preventScroll:!0}),window.scrollTo(0,0));return}r=K(s,M),D=s.free==="1",i("#role").value=r.role,i("#period").value=r.since?"custom":String(r.months),i("#since").value=r.since,te();let m=[...new Set(x.filter(l=>l.roles.includes(r.role)).map(l=>l.product))].sort((l,T)=>l.localeCompare(T,"zh"));I=m.includes(s.tool)||s.tool==="domestic"?s.tool:"",G=ne(x,r,D,I),document.title=_(r)+"简报 · AI CatchUp";let{picks:d,all:y,matched:S}=G,u=[...new Set(x.filter(l=>l.roles.includes(r.role)).flatMap(l=>l.tags))];r.task&&!u.includes(r.task)&&u.push(r.task);let f=D&&S.length?"符合条件的变化里，暂时没有明确的免费入口。":"这段时间内，编辑库还没有收录符合条件的变化。";i("#report").innerHTML=`
+  <div class="topline">${v("change",h("back")+"调整选择","","text")}${d.length?v("poster",h("images")+"存为图片","","text"):""}${v("export",h("download")+"导出简报","","text")}</div>
+  <h1 id="briefname" tabindex="-1">${_(r)}<span> · </span>${r.since?"我的":Ie(r)}简报</h1>
+  <p class="range">${$(r.start)} — ${$(r.end)} · 按本期截止日计算</p>
+  ${r.partial?`<p class="warning">当前内容从 ${$(M.coverageStart)} 开始收录，更早的部分未覆盖。</p>`:""}
+  <div class="filters">
+    <select id="task" aria-label="关注任务"><option value="">全部任务</option>${u.map(l=>`<option value="${l}" ${r.task===l?"selected":""}>${k[l]}</option>`).join("")}</select>
+    <select id="tool" aria-label="常用工具"><option value="">全部工具</option>
+      <option value="domestic" ${I==="domestic"?"selected":""}>国内工具</option>
+      ${m.map(l=>`<option value="${p(l)}" ${I===l?"selected":""}>${p(l)}</option>`).join("")}
+    </select>
+    <label><input id="free" type="checkbox" ${D?"checked":""}>只看有免费入口的推荐</label>
+  </div>
+  <p class="countline" role="status">筛出 <strong>${y.length}</strong> 项${y.length?"，先看这 "+d.length+" 项就够了":""}</p>
+  ${d.length?d.map(De).join(""):`<div class="empty"><p>${f}</p>
+    ${r.task||D||I?v("reset","清除筛选","","secondary"):""} ${v("change","换个时段","","secondary")}</div>`}
+  ${y.length>d.length?`<details class="more"><summary>其余 ${y.length-d.length} 项相关变化</summary>${z(y.slice(d.length))}</details>`:""}
+  ${Ue()}${He()}
+  <div class="bottomline">${v("change",h("back")+"重新选择","","text")}${v("export",h("download")+"保存这份简报","","secondary")}</div>`,j(),e||(i("#briefname").focus({preventScroll:!0}),window.scrollTo(0,0))}function Fe(){let e=["# AI CatchUp · "+_(r),r.start+" — "+r.end+" · "+(k[r.task]||"全部任务")+(I?" · "+(I==="domestic"?"国内工具":I):"")+(D?" · 仅免费入口":""),r.partial?"收录起点 "+M.coverageStart+"，更早的部分未覆盖。":"","## 优先尝试"],t=o=>"["+o.product+" · "+o.title+"]("+o.source+")";G.picks.length||e.push("暂无符合条件的收录。");for(let o of G.picks)e.push("### "+t(o),o.date+" · "+L[o.access],o.summary,"过去 · "+o.before,"现在 · "+o.after,"使用条件 · "+o.limit,"十分钟试一试",o.try.map((s,a)=>a+1+". "+s).join(`
+`),`练习材料
+
+> `+o.sample.replaceAll(`
+`,`
+> `));G.all.length>3&&e.push("## 其他相关变化",...G.all.slice(3).map(o=>t(o)+" · "+o.limit)),e.push("## 有免费入口的变化"),G.unlocked.length||e.push("所选范围内未收录证据充分的付费转免费变化。");for(let o of G.freebies)e.push(t(o)+" · "+L[o.access]+" · "+o.limit+(o.previousSource?" [此前条件]("+o.previousSource+")":"")+(o.currentSource?" [使用说明]("+o.currentSource+")":""));Z().length&&e.push("## 可以先跳过",...Z().map(o=>"暂时不做"+k[o.tags[0]]+"时可跳过 "+t(o))),e.push("来自 [AI CatchUp](https://github.com/wind127/ai-catchup) · 精选内容，实际开放条件请核对原文。"),Ge(new Blob([e.join(`
+
+`)],{type:"text/markdown;charset=utf-8"}),"md")}function Ge(e,t){let o=document.createElement("a");o.download="AI-CatchUp-"+r.role+"-"+r.end+"."+t,o.href=URL.createObjectURL(e),o.click(),setTimeout(()=>URL.revokeObjectURL(o.href),5e3)}function te(){let e=i("#period").value==="custom";i("#custom").hidden=!e,i("#since").required=e,i("#since").disabled=!e}document.addEventListener("click",async e=>{let t=e.target.closest("button[data-action]");if(!t)return;let{action:o,id:s}=t.dataset;switch(o){case"close":t.closest("dialog").close();break;case"saved":case"archive":Ee(o);break;case"detail":case"practice":Oe(V.get(s),o==="practice");break;case"about":Le();break;case"save":case"done":Pe(o==="save"?P:X,s),o==="save"&&i("#library").open&&Q==="saved"&&W();break;case"change":we("#home");break;case"export":Fe();break;case"poster":try{Ge(await le(r,G.picks),"png")}catch{U("当前浏览器无法生成图片，可导出文字简报")}break;case"reset":ke("",!1),i("#task").focus();break;case"copy":try{await navigator.clipboard.writeText(V.get(s).sample),U("已复制练习材料")}catch{let a=document.createRange();a.selectNodeContents(i("#sample")),window.getSelection().removeAllRanges(),window.getSelection().addRange(a),U("材料已选中，请手动复制")}}});i("#report").addEventListener("change",e=>{let t=e.target.id;ke(i("#task").value,i("#free").checked,i("#tool").value),i("#"+t).focus({preventScroll:!0})});i("#choices").addEventListener("submit",e=>{e.preventDefault(),we(Ce(K({role:i("#role").value,months:i("#period").value,since:i("#since").disabled?"":i("#since").value},M),!1))});i("#period").addEventListener("change",te);i("#find").addEventListener("input",W);i("#kind").addEventListener("change",W);for(let e of document.querySelectorAll("dialog"))e.addEventListener("close",()=>{e.contains(i("#notice"))&&document.body.append(i("#notice"))}),e.addEventListener("click",t=>{if(t.target!==e)return;let o=e.getBoundingClientRect();(t.clientX<o.left||t.clientX>o.right||t.clientY<o.top||t.clientY>o.bottom)&&e.close()});document.querySelectorAll("[data-icon]").forEach(e=>{e.innerHTML=h(e.dataset.icon)});i("#role").innerHTML=de(A,e=>e[0]);i("#period").innerHTML=de(q,e=>e)+'<option value="custom">自选起始日</option>';i("#period").value="3";i("#since").max=M.asOf;i("#issue").textContent="内容截至 "+$(M.asOf);i("#dateline").textContent="内容截至 "+$(M.asOf)+"　·　"+x.length+" 项精选变化，均附官方来源";window.addEventListener("hashchange",()=>J());te();Te();J();})();
+</script>
+</body>
+</html>

@@ -1,0 +1,194 @@
+[
+  {
+    "role": "office",
+    "months": 1,
+    "task": "",
+    "free": false,
+    "need": "上班第一天要理清邮件、开会和跟进进度，想知道哪些重复工作现在能省下来。",
+    "expected": ["gemini-productivity-plugin", "meet-mandarin-notes", "sheets-canvas-chinese"]
+  },
+  {
+    "role": "office",
+    "months": 3,
+    "task": "meetings",
+    "free": false,
+    "need": "会后要还原最后定下的内容，希望能回查原话或当时展示的画面。",
+    "expected": ["meet-mandarin-notes", "meeting-image", "recording-notes"]
+  },
+  {
+    "role": "office",
+    "months": 12,
+    "task": "writing",
+    "free": true,
+    "need": "不买订阅，也想把零散想法迅速整理成同事能读的邮件或通知。",
+    "expected": ["gmail-help-me-write-free", "gemini-inline-files", "dictate-live"]
+  },
+  {
+    "role": "student",
+    "months": 3,
+    "task": "",
+    "free": false,
+    "need": "落下几周的课，想用现成笔记补进度，再确认自己是否真的记住了。",
+    "expected": ["chat-flashcards", "notebook-sites", "notebook-talk", "camera-scan"]
+  },
+  {
+    "role": "student",
+    "months": 1,
+    "task": "audio",
+    "free": false,
+    "need": "听外语课程和口述笔记时，想及时看懂听到的内容或检查自己讲的话。",
+    "expected": ["live-translate", "dictate-live"]
+  },
+  {
+    "role": "student",
+    "months": 6,
+    "task": "research",
+    "free": true,
+    "need": "备考预算有限，想免费把一个考点变成可以反复作答的练习。",
+    "expected": ["chat-flashcards", "search-practice-quizzes"]
+  },
+  {
+    "role": "teacher",
+    "months": 6,
+    "task": "",
+    "free": false,
+    "need": "新学期想直接用手里的讲义备课，让学生能跟着演示或分步练习。",
+    "expected": ["classroom-guided", "notebook-sites", "chat-flashcards", "search-practice-quizzes"]
+  },
+  {
+    "role": "teacher",
+    "months": 3,
+    "task": "slides",
+    "free": false,
+    "need": "准备公开课，想尽快给旧课件补示意图、加演示片段或统一版式。",
+    "expected": ["seedream-transparent-assets", "slides-bulk-restyle", "vids-free-hd"]
+  },
+  {
+    "role": "teacher",
+    "months": 12,
+    "task": "",
+    "free": true,
+    "need": "没有学校采购的账号，希望个人能免费做出可以直接给学生用的材料。",
+    "expected": ["chat-flashcards", "gemini-inline-files", "search-practice-quizzes", "vids-free-hd"]
+  },
+  {
+    "role": "creator",
+    "months": 1,
+    "task": "",
+    "free": false,
+    "need": "准备恢复更新，想用手头图片和视频快速做封面、短片或配音效。",
+    "expected": ["gemini-object-edit", "jianying-video-foley", "pomelli-photo-promo", "canva-craft-references"]
+  },
+  {
+    "role": "creator",
+    "months": 6,
+    "task": "video",
+    "free": false,
+    "need": "一个人做短视频，想从构思分镜到局部返工都少花点时间。",
+    "expected": ["jianying-video-foley", "seedance-timed-edits", "firefly-storyboards", "pomelli-photo-promo"]
+  },
+  {
+    "role": "creator",
+    "months": 3,
+    "task": "images",
+    "free": true,
+    "need": "预算为零，想让一张插图动起来，或者只改封面里一个不满意的细节。",
+    "expected": ["gemini-object-edit", "chatgpt-looping-gif"]
+  },
+  {
+    "role": "design",
+    "months": 3,
+    "task": "",
+    "free": false,
+    "need": "客户常拿参考图来改海报，最希望保留原有排版或产品外观，减少返工。",
+    "expected": ["gemini-object-edit", "canva-craft-references", "seedream-transparent-assets"]
+  },
+  {
+    "role": "design",
+    "months": 12,
+    "task": "video",
+    "free": false,
+    "need": "要给品牌做动态提案，希望能先呈现分镜效果，之后按反馈细改画面。",
+    "expected": ["firefly-storyboards", "seedance-timed-edits", "pomelli-photo-promo"]
+  },
+  {
+    "role": "design",
+    "months": 6,
+    "task": "images",
+    "free": true,
+    "need": "用免费账号试一版视觉改稿，希望能对现有图片做局部修改或动态处理。",
+    "expected": ["gemini-object-edit", "chatgpt-looping-gif"]
+  },
+  {
+    "role": "dev",
+    "months": 1,
+    "task": "",
+    "free": false,
+    "need": "最近刚回项目组，想先了解每天写代码、验证改动和整理提交时就能用的新功能。",
+    "expected": ["github-desktop-commit-groups", "codex-cli-live-threads", "github-copilot-browser-preview"]
+  },
+  {
+    "role": "dev",
+    "months": 3,
+    "task": "automation",
+    "free": false,
+    "need": "开发流程里有不少重复验证和整理工作，想交给助手执行后自己检查结果。",
+    "expected": ["github-copilot-browser-preview", "github-copilot-evals", "github-desktop-commit-groups"]
+  },
+  {
+    "role": "dev",
+    "months": 12,
+    "task": "code",
+    "free": true,
+    "need": "想用免费账号给个人仓库做一次实际改动，看看从写代码到提交能省下哪几步。",
+    "expected": ["codex-chatgpt-free", "github-desktop-commit-groups", "gemini-free-managed-agents"]
+  },
+  {
+    "role": "ops",
+    "months": 1,
+    "task": "",
+    "free": false,
+    "need": "最近要上线一场活动，先找能帮忙赶宣传素材和跟进执行进度的更新。",
+    "expected": ["pomelli-photo-promo", "gemini-object-edit", "gemini-productivity-plugin", "sheets-canvas-chinese"]
+  },
+  {
+    "role": "ops",
+    "months": 6,
+    "task": "planning",
+    "free": false,
+    "need": "活动方案反复变，想把最新分工、时间和任务状态集中起来看。",
+    "expected": ["sheets-canvas-chinese", "gemini-productivity-plugin", "feishu-proactive-brief", "notion-solo-notetaker"]
+  },
+  {
+    "role": "ops",
+    "months": 12,
+    "task": "",
+    "free": true,
+    "need": "小团队没有额外预算，想免费试用日常能派上用场的活动筹备或内容宣传工具。",
+    "expected": ["gemini-productivity-plugin", "gemini-object-edit", "pomelli-photo-promo", "chatgpt-looping-gif"]
+  },
+  {
+    "role": "life",
+    "months": 12,
+    "task": "",
+    "free": false,
+    "need": "很久没关注 AI，想用自己的手机先试一项能解决日常沟通、记事或购物麻烦的变化。",
+    "expected": ["live-translate", "dictate-live", "doubao-live", "qwen-shopping"]
+  },
+  {
+    "role": "life",
+    "months": 1,
+    "task": "planning",
+    "free": false,
+    "need": "周末既想看电影又有家务要办，希望把场次、出发时间或待办按顺序排好。",
+    "expected": ["movie-planner", "gemini-errands"]
+  },
+  {
+    "role": "life",
+    "months": 6,
+    "task": "",
+    "free": true,
+    "need": "不想为偶尔一次聚会或出门安排订阅新工具，想试试免费的记录、排程或分摊功能。",
+    "expected": ["dictate-live", "interactive-calculator", "gemini-errands", "movie-planner"]
+  }
+]
