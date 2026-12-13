@@ -1,20 +1,24 @@
 # AI CatchUp · 我错过了什么？
 
-**三个月没刷 AI 新闻，今天花十分钟，哪一件事最值得补？**
+**三个月没追 AI 新闻，明天上班，哪件事值得换个做法？**
 
-[打开网页版](https://wind127.github.io/ai-catchup/) · [下载离线单文件](https://github.com/wind127/ai-catchup/releases/latest/download/AI-CatchUp.html) · [查看评测和未命中案例](docs/EVALUATION.md)
+选职业和离开时长，先看最多三项与你有关的变化。每项都告诉你原来怎么做、现在能省哪一步、什么账号能用。附官方原文和一份十分钟练习，拿模拟材料就能试。
 
-选职业、选离开多久，先读最多三件与你有关的变化。每件都带有官方原文、账号门槛、工作前后的区别和一份可以直接拿来试的模拟材料。
+**[生成我的简报](https://wind127.github.io/ai-catchup/)** · [下载离线版 HTML](https://github.com/wind127/ai-catchup/releases/latest/download/AI-CatchUp.html) · [查看首页](docs/home.png) · [推荐评测与漏选案例](docs/EVALUATION.md)
 
-[![AI CatchUp 首页，选择职业和离开时长](docs/home.png)](https://wind127.github.io/ai-catchup/)
+## 点开一份简报，试试第一件事
 
-## 用自己的场景试一次
+<p align="center">
+  <a href="https://wind127.github.io/ai-catchup/#brief?role=office&amp;months=3"><img width="32%" alt="行政办公简报，三个月内的邮件、会议和试算工具" src="docs/brief-office.png"></a>
+  <a href="https://wind127.github.io/ai-catchup/#brief?role=student&amp;months=6&amp;task=research&amp;free=1"><img width="32%" alt="学生简报，半年内有免费入口的记忆卡和小测" src="docs/brief-student.png"></a>
+  <a href="https://wind127.github.io/ai-catchup/#brief?role=creator&amp;months=6&amp;tool=domestic"><img width="32%" alt="内容创作简报，半年内的国内视频、绘图与口播工具" src="docs/brief-creator.png"></a>
+</p>
 
-- [行政办公，离开三个月](https://wind127.github.io/ai-catchup/#brief?role=office&months=3) · 一串邮件里交稿日期改了两次，让助手提取最终待办，你负责核对最后一次改动。
-- [学生，近半年，只看有免费入口的学习工具](https://wind127.github.io/ai-catchup/#brief?role=student&months=6&task=research&free=1) · 用讲义做一轮记忆卡，检查自己有没有学会。
-- [内容创作，近半年，先看国内工具](https://wind127.github.io/ai-catchup/#brief?role=creator&months=6&tool=domestic) · 看看能不能根据画面给静音视频补音效。
+- [行政办公 · 近三个月](https://wind127.github.io/ai-catchup/#brief?role=office&months=3)　交稿从周三改到周五，发布日还没定。点「十分钟试一试」，把模拟邮件交给助手，看它会不会把旧日期也列成待办。
+- [学生 · 只看有免费入口的学习工具](https://wind127.github.io/ai-catchup/#brief?role=student&months=6&task=research&free=1)　用六张记忆卡分辨比喻、拟人和排比。答错的题打乱再练。
+- [内容创作 · 先看国内工具](https://wind127.github.io/ai-catchup/#brief?role=creator&months=6&tool=domestic)　拍六秒开盒视频，关掉原声。让工具补上纸板的摩擦声，听听合盖那一下对不对得上。
 
-还可选教师、运营、设计、开发和日常生活。支持指定起始日、按任务或工具缩小范围、查看可跳过的变化、收藏、记录练习进度、保存 3:4 图片和导出带来源的 Markdown。
+上图是网页版直接导出的简报。还可以选教师、运营、设计、开发和日常生活，指定起始日，按任务或工具筛选。暂时用不到的更新可以跳过，想留到周末的可以收藏。练完能记进度，也能导出带来源的 Markdown。
 
 ## 能信到什么程度？
 
