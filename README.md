@@ -24,13 +24,15 @@
 
 ## 一键部署
 
-双击下载的 `AI-CatchUp.html` 就能离线生成简报。已有源码可直接打开 `docs/index.html`。无需账号、API Key 或服务器。
-
 **一键部署 Prompt** · 复制给本机 AI 助手
 
 ```text
-在本机下载 https://github.com/wind127/ai-catchup 的 docs/index.html，打开并验证能生成近三个月的行政办公简报。
+按 https://github.com/wind127/ai-catchup 的 README「一键部署」安装离线版，保留已有收藏，给我固定入口和更新方法。
 ```
+
+1. [下载 AI-CatchUp.html](https://github.com/wind127/ai-catchup/releases/latest/download/AI-CatchUp.html)，存放在个人主目录的 `Apps/ai-catchup/` 下。单个文件已含界面与数据，无需账号、API Key 或服务器。已有源码也可复制 `docs/index.html` 并改为上述文件名。
+2. 双击打开，选你自己的职业和时段，点「生成我的简报」。以后用同一个浏览器的普通窗口打开同一文件。收藏与练习进度保存在浏览器，重要简报可导出 Markdown。
+3. **更新与交付**　离线内容不会自动刷新。已有安装沿用原路径，更新前备份旧版，再用新版替换原文件。用独立浏览器配置验证收藏重开后仍在、简报能导出，再给出可直接打开的文件路径。浏览器限制存储时，请在关闭前导出简报。
 
 ## 能信到什么程度？
 
