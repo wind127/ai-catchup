@@ -1,61 +1,61 @@
-# AI CatchUp · 我错过了什么？
+# AI CatchUp · What did I miss?
 
-**三个月没追 AI，明天上班，哪件事值得换个做法？**
+**You've been away from AI news for three months. What's worth doing differently at work tomorrow?**
 
-上班族想从反复改期的邮件里理出最终待办，学生要把讲义做成自测卡，创作者想给无声视频配音。三个人，三份简报。
+[简体中文](README.zh-CN.md) · **[Build my briefing](https://wind127.github.io/ai-catchup/)** · [Download the offline HTML](https://github.com/wind127/ai-catchup/releases/latest/download/AI-CatchUp.html) · [Install offline](#install-offline) · [Preview](docs/home.png)
 
-选职业和离开时长，AI CatchUp 就会生成一份中文简报，**最多推荐三项变化**。每项都写清能省哪一步、什么账号能用，附官方原文和十分钟练习。内容截至 2026 年 12 月 13 日。
+An office worker needs the final action items from a chain of rescheduling emails. A student wants to turn lecture notes into flashcards. A creator wants sound for a silent video. Each gets a different briefing.
 
-**[生成我的简报](https://wind127.github.io/ai-catchup/)** · [下载离线版 HTML](https://github.com/wind127/ai-catchup/releases/latest/download/AI-CatchUp.html) · [一键部署](#一键部署) · [查看首页](docs/home.png)
+Choose your role and how long you've been away. AI CatchUp writes a briefing in Chinese with **up to three updates**. Each explains which step you could skip and what kind of account you need, with a link to the official announcement and a ten-minute exercise. Coverage runs through December 13, 2026.
 
-## 点一张简报，跟着做一次
+## Pick a briefing and try one task
 
 <p align="center">
-  <a href="https://wind127.github.io/ai-catchup/#brief?role=office&amp;months=3"><img width="32%" alt="行政办公简报，三个月内的邮件、会议和试算工具" src="docs/brief-office.png"></a>
-  <a href="https://wind127.github.io/ai-catchup/#brief?role=student&amp;months=6&amp;task=research&amp;free=1"><img width="32%" alt="学生简报，半年内有免费入口的记忆卡和小测" src="docs/brief-student.png"></a>
-  <a href="https://wind127.github.io/ai-catchup/#brief?role=creator&amp;months=6&amp;tool=domestic"><img width="32%" alt="内容创作简报，半年内的国内视频、绘图与口播工具" src="docs/brief-creator.png"></a>
+  <a href="https://wind127.github.io/ai-catchup/#brief?role=office&amp;months=3"><img width="32%" alt="Office briefing with email, meeting and calculation tools from the last three months" src="docs/brief-office.png"></a>
+  <a href="https://wind127.github.io/ai-catchup/#brief?role=student&amp;months=6&amp;task=research&amp;free=1"><img width="32%" alt="Student briefing with free options for flashcards and quizzes from the last six months" src="docs/brief-student.png"></a>
+  <a href="https://wind127.github.io/ai-catchup/#brief?role=creator&amp;months=6&amp;tool=domestic"><img width="32%" alt="Creator briefing with Chinese video, illustration and narration tools from the last six months" src="docs/brief-creator.png"></a>
 </p>
 
-- [行政办公 · 近三个月](https://wind127.github.io/ai-catchup/#brief?role=office&months=3)　交稿从周三改到周五，发布日还没定。点「十分钟试一试」，把模拟邮件交给助手，看它会不会把旧日期也列成待办。
-- [学生 · 只看有免费入口的学习工具](https://wind127.github.io/ai-catchup/#brief?role=student&months=6&task=research&free=1)　用六张记忆卡分辨比喻、拟人和排比。答错的题打乱再练。
-- [内容创作 · 先看国内工具](https://wind127.github.io/ai-catchup/#brief?role=creator&months=6&tool=domestic)　拍六秒开盒视频，关掉原声。让工具补上纸板的摩擦声，听听合盖那一下对不对得上。
+- [Office work · Last three months](https://wind127.github.io/ai-catchup/#brief?role=office&months=3) — The deadline moved from Wednesday to Friday. Publication is still undecided. Select **十分钟试一试** (Try it in ten minutes), give the sample emails to an assistant and see whether it keeps the old date on your to-do list.
+- [Study · Tools with a free option](https://wind127.github.io/ai-catchup/#brief?role=student&months=6&task=research&free=1) — Use six flashcards to tell figurative comparison, personification and parallelism apart. Shuffle the ones you missed and try again.
+- [Creative work · Chinese tools first](https://wind127.github.io/ai-catchup/#brief?role=creator&months=6&tool=domestic) — Film a six-second unboxing and mute it. Have the tool add the sound of cardboard rubbing together. Listen for the moment the lid closes.
 
-上图由网页版直接导出。还可以选教师、运营、设计、开发和日常生活，指定起始日，按任务或工具筛选。暂时用不到的更新可以跳过，想留到周末的可以收藏。练完能记进度，也能导出带来源的 Markdown。
+The web app exported the images above. You can also choose teaching, operations, design, development or everyday tasks. Set a start date, filter by task or tool, skip updates you don't need and bookmark others for the weekend. Track your practice or export the briefing with its sources as Markdown.
 
-## 一键部署
+## Install offline
 
-**一键部署 Prompt** · 复制给本机 AI 助手
+**Paste this prompt into an assistant that can work on your computer.**
 
 ```text
-按 https://github.com/wind127/ai-catchup 的 README「一键部署」安装离线版，保留已有收藏，给我固定入口和更新方法。
+Follow “Install offline” in the README at https://github.com/wind127/ai-catchup. Keep my bookmarks and give me a permanent link to the file and instructions for updating it.
 ```
 
-1. [下载 AI-CatchUp.html](https://github.com/wind127/ai-catchup/releases/latest/download/AI-CatchUp.html)，存放在个人主目录的 `Apps/ai-catchup/` 下。单个文件已含界面与数据，无需账号、API Key 或服务器。已有源码也可复制 `docs/index.html` 并改为上述文件名。
-2. 双击打开，选你自己的职业和时段，点「生成我的简报」。以后用同一个浏览器的普通窗口打开同一文件。收藏与练习进度保存在浏览器，重要简报可导出 Markdown。
-3. **更新与交付**　离线内容不会自动刷新。已有安装沿用原路径，更新前备份旧版，再用新版替换原文件。用独立浏览器配置验证收藏重开后仍在、简报能导出，再给出可直接打开的文件路径。浏览器限制存储时，请在关闭前导出简报。
+1. [Download AI-CatchUp.html](https://github.com/wind127/ai-catchup/releases/latest/download/AI-CatchUp.html) and save it under `Apps/ai-catchup/` in your home directory. The file contains the interface and data. You don't need an account, API key or server. With a source checkout, you can also copy `docs/index.html` and rename the copy to `AI-CatchUp.html`.
+2. Double-click the file, choose your role and time window, then select **生成我的简报** (Build my briefing). Open the same file in a regular window of the same browser each time. The browser stores your bookmarks and progress. Export important briefings as Markdown.
+3. **Updates and verification.** Offline content stays at the downloaded version. Back up the old file and replace it at the same path. Use a separate browser profile to check that bookmarks survive reopening and that export works. Return the file path. If your browser restricts storage, export your briefing before you close it.
 
-## 能信到什么程度？
+## What's covered?
 
-首版收录 **2026 年 1 月 1 日至 12 月 13 日** 期间的 50 项变化，涉及 34 款工具。近一个月等时段按标注的编辑截止日向前计算，含首尾，超出收录范围会提醒。更新档案可直接查阅完整清单。
+The first edition covers 50 updates to 34 tools from **January 1 through December 13, 2026**. Time windows such as “last month” count back from the stated editorial cutoff and include both endpoints. The app flags requests outside this range. The archive lists every update.
 
-| 标记 | 首版数量 | 如何解读 |
+| Label | First edition | Meaning |
 | --- | ---: | --- |
-| 从付费到免费 | 3 | 同时附历史付费依据和新增免费入口的公告，可能限时或限地区 |
-| 含免费入口 | 15 | 公告提及免费层，可能有额度 |
-| 需要付费 | 7 | 明确依赖付费套餐 |
-| 有使用条件 | 25 | 预览、组织权限或免费范围未确认，免费筛选会排除 |
+| Previously paid, now free | 3 | Includes evidence of the old paid requirement and the new free offer. Time or region limits may apply. |
+| Free option | 15 | The announcement mentions a free tier. Quotas may apply. |
+| Paid | 7 | Requires a paid plan. |
+| Conditional access | 25 | Preview access, organization permissions or unclear free availability. Excluded by the free filter. |
 
-这是有截止日期的中文精选库。未逐一登录所有第三方账号实操，十分钟是建议练习时长，开通、排队和生成耗时另计。练习请用示例材料。实际功能、地区及价格以服务方为准。
+This is a curated Chinese collection with a cutoff date. We haven't signed in to every third-party service to test the features. The suggested ten minutes exclude account setup, queues and generation time. Practice with sample material. Check each provider for current features, availability and pricing.
 
-## 隐私与离线
+## Privacy and offline use
 
-网页不调用模型。所有筛选在浏览器内完成，无统计脚本。收藏和练习进度只存在本机当前浏览器。网址井号后含筛选条件，分享前可以检查。外部原文和第三方工具需要联网，访问时遵循相应网站的政策。
+The page filters data in your browser without calling a model or running analytics. Bookmarks and progress stay in the current browser on this device. Review the filters after the `#` in a URL before sharing it. External sources and third-party tools need a connection and follow their own policies.
 
-离线文件保留下载时的版本。浏览器限制本地存储或剪贴板时，当次仍可阅读、暂存和手动复制。
+The offline file keeps the version you downloaded. If the browser restricts storage or clipboard access, you can still read, keep items for the session and copy text manually.
 
-## 本地开发
+## Develop locally
 
-使用 Node.js 22.14+ 和 npm。更新候选与完整测试还需要 Python 3.11+。Windows PowerShell 如果拦截 npm.ps1，可用 npm.cmd。
+Use Node.js 22.14+ and npm. Gathering candidate updates and running the full suite also require Python 3.11+. On Windows, use `npm.cmd` if PowerShell blocks `npm.ps1`.
 
 ```sh
 git clone https://github.com/wind127/ai-catchup.git
@@ -64,29 +64,29 @@ npm ci
 npm start
 ```
 
-访问 [本地预览](http://127.0.0.1:4173/)。`npm run build` 生成独立的 `dist/index.html`。修改源码后需要重新构建。部署到自己的站点时，记得调整源码中的仓库链接和分享图片上的站点地址。
+Open the [local preview](http://127.0.0.1:4173/). Run `npm run build` to generate a standalone `dist/index.html`. Rebuild after source changes. When hosting your own copy, update the repository links in the source and the site address on the sharing image.
 
-## 如何判断推荐好不好？
+## How well do recommendations match?
 
-[查看推荐评测与漏选案例](docs/EVALUATION.md)
+[Evaluation and missed recommendations](docs/EVALUATION.md)
 
-两位 AI 评审先后标注 24 条开发用例和 16 条留出用例，覆盖 8 个角色、27 种不同输入。首项命中率从按日期排序的 70% 提升到 92.5%，前三至少一项命中率从 92.5% 提升到 97.5%。单看留出集，分别命中 13/16 和 15/16。这个小样本衡量与预设需求的吻合度，无法推断用户满意度、传播或复访。
+One AI reviewer labeled 24 development cases. A second labeled 16 held-out cases. Together the cases cover 8 roles and 27 distinct inputs. Compared with sorting by date, the first-result hit rate rose from 70% to 92.5%. The share with at least one match in the top three rose from 92.5% to 97.5%. On held-out cases alone, the new method scored 13/16 and 15/16 respectively. This small sample measures agreement with predefined needs. It tells us little about satisfaction, sharing or return visits.
 
 ```sh
 npx playwright install chromium
 npm run check
 ```
 
-Windows 有系统 Edge 时默认使用它。Linux 新环境可先运行 `npx playwright install --with-deps chromium`。整套检查包括数据与日历边界测试、订阅解析、推荐评测、桌面和移动视口交互、离线、剪贴板、图片与文字导出、键盘及 axe 严重和关键问题扫描。只跑推荐评测用 `npm run eval`。
+On Windows, tests use the system Edge browser when available. On a fresh Linux system, run `npx playwright install --with-deps chromium` first. The suite covers data and calendar boundaries, feed parsing, ranking, desktop and mobile interactions, offline use, clipboard behavior, image and text exports, keyboard access and serious or critical axe findings. Use `npm run eval` for the recommendation evaluation alone.
 
-## 参与更新
+## Contribute updates
 
-[编辑与来源指南](docs/SOURCES.md) · [推荐规则](src/engine.js) · [项目计划](docs/PLAN.md)
+[Editorial and sourcing guide](docs/SOURCES.md) · [Ranking rules](src/engine.js) · [Project plan](docs/PLAN.md)
 
-每天从 5 个官方订阅源收集待核候选。候选不会自动进入公开简报。欢迎提交带有官方公告、发布日、开放条件和可验证练习的新条目，也欢迎给出具体未命中案例。不要提交真实的工作邮件、会议记录或个人资料。
+Five official feeds supply candidates daily. Each needs review before it enters a public briefing. Contributions should include an official announcement, publication date, access conditions and an exercise others can verify. Specific missed recommendations are welcome. Keep real work emails, meeting records and personal information out of submissions.
 
-发布前运行 `npm run eval -- --write` 和 `npm run build:page`。本项目从 main 分支的 docs 目录提供 GitHub Pages，`docs/index.html` 为生成文件，请修改 src 或 data 后重建。
+Before publishing, run `npm run eval -- --write` and `npm run build:page`. GitHub Pages serves this project from `docs` on `main`. To update the generated `docs/index.html`, edit `src` or `data` and rebuild.
 
-## 许可
+## License
 
-[MIT](LICENSE)。外部公告与各产品商标归各自权利人所有。
+[MIT](LICENSE). External announcements and product trademarks belong to their respective owners.
