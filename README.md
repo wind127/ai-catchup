@@ -2,7 +2,9 @@
 
 **You've been away from AI news for three months. What's worth doing differently at work tomorrow?**
 
-[简体中文](README.zh-CN.md) · **[Build my briefing](https://wind127.github.io/ai-catchup/)** · [Download the offline HTML](https://github.com/wind127/ai-catchup/releases/latest/download/AI-CatchUp.html) · [Install offline](#install-offline) · [Preview](docs/home.png)
+**English** · [简体中文](README.zh-CN.md) · **[Build my briefing](https://wind127.github.io/ai-catchup/)** · [Download the offline HTML](https://github.com/wind127/ai-catchup/releases/latest/download/AI-CatchUp.html) · [Install offline](#install-offline) · [Preview](docs/home.png)
+
+![mode](https://img.shields.io/badge/mode-offline--first-007f72?style=flat-square) [![live](https://img.shields.io/badge/live-GitHub%20Pages-2b7a4b?style=flat-square)](https://wind127.github.io/ai-catchup/) [![release](https://img.shields.io/badge/release-v1.0.0-3265bc?style=flat-square)](https://github.com/wind127/ai-catchup/releases/tag/v1.0.0) [![license](https://img.shields.io/badge/license-MIT-536579?style=flat-square)](LICENSE) [![CI](https://github.com/wind127/ai-catchup/actions/workflows/ci.yml/badge.svg)](https://github.com/wind127/ai-catchup/actions/workflows/ci.yml)
 
 An office worker needs the final action items from a chain of rescheduling emails. A student wants to turn lecture notes into flashcards. A creator wants sound for a silent video. Each gets a different briefing.
 

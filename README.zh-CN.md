@@ -2,7 +2,9 @@
 
 **三个月没追 AI，明天上班，哪件事值得换个做法？**
 
-[English](README.md) · **[生成我的简报](https://wind127.github.io/ai-catchup/)** · [下载离线版 HTML](https://github.com/wind127/ai-catchup/releases/latest/download/AI-CatchUp.html) · [一键部署](#一键部署) · [查看首页](docs/home.png)
+[English](README.md) · **简体中文** · **[生成我的简报](https://wind127.github.io/ai-catchup/)** · [下载离线版 HTML](https://github.com/wind127/ai-catchup/releases/latest/download/AI-CatchUp.html) · [一键部署](#一键部署) · [查看首页](docs/home.png)
+
+![mode](https://img.shields.io/badge/mode-offline--first-007f72?style=flat-square) [![live](https://img.shields.io/badge/live-GitHub%20Pages-2b7a4b?style=flat-square)](https://wind127.github.io/ai-catchup/) [![release](https://img.shields.io/badge/release-v1.0.0-3265bc?style=flat-square)](https://github.com/wind127/ai-catchup/releases/tag/v1.0.0) [![license](https://img.shields.io/badge/license-MIT-536579?style=flat-square)](LICENSE) [![CI](https://github.com/wind127/ai-catchup/actions/workflows/ci.yml/badge.svg)](https://github.com/wind127/ai-catchup/actions/workflows/ci.yml)
 
 上班族想从反复改期的邮件里理出最终待办，学生要把讲义做成自测卡，创作者想给无声视频配音。三个人，三份简报。
 
