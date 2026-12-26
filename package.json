@@ -1,6 +1,6 @@
 {
   "name": "ai-catchup",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "description": "A source-backed Chinese AI catch-up briefing tailored to your daily work.",
