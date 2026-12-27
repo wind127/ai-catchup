@@ -1,16 +1,8 @@
 # AI CatchUp · 我错过了什么？
 
-**三个月没追 AI，明天上班，哪件事值得换个做法？**
+[English](README.md) · **简体中文** · **[生成我的简报](https://wind127.github.io/ai-catchup/)** · [离线 HTML](https://github.com/wind127/ai-catchup/releases/latest/download/AI-CatchUp.html) · [快速开始](#快速开始) · [查看首页](docs/home.png)
 
-[English](README.md) · **简体中文** · **[生成我的简报](https://wind127.github.io/ai-catchup/)** · [下载离线版 HTML](https://github.com/wind127/ai-catchup/releases/latest/download/AI-CatchUp.html) · [一键部署](#一键部署) · [查看首页](docs/home.png)
-
-![mode](https://img.shields.io/badge/mode-offline--first-007f72?style=flat-square) [![live](https://img.shields.io/badge/live-GitHub%20Pages-2b7a4b?style=flat-square)](https://wind127.github.io/ai-catchup/) [![release](https://img.shields.io/badge/release-v1.0.0-3265bc?style=flat-square)](https://github.com/wind127/ai-catchup/releases/tag/v1.0.0) [![license](https://img.shields.io/badge/license-MIT-536579?style=flat-square)](LICENSE) [![CI](https://github.com/wind127/ai-catchup/actions/workflows/ci.yml/badge.svg)](https://github.com/wind127/ai-catchup/actions/workflows/ci.yml)
-
-上班族想从反复改期的邮件里理出最终待办，学生要把讲义做成自测卡，创作者想给无声视频配音。三个人，三份简报。
-
-选职业和离开时长，AI CatchUp 就会生成一份中文简报，**最多推荐三项变化**。每项都写清能省哪一步、什么账号能用，附官方原文和十分钟练习。内容截至 2026 年 12 月 13 日。
-
-## 点一张简报，跟着做一次
+**三个月没追 AI，明天哪件事值得换个做法？** 上班族理清邮件里的待办，学生把讲义做成自测卡，创作者给无声视频配音。按职业和时段生成中文简报，每次最多三项变化，附官方原文、使用条件和十分钟练习。本期收录 2026 年 1 月 1 日至 12 月 13 日的更新。
 
 <p align="center">
   <a href="https://wind127.github.io/ai-catchup/#brief?role=office&amp;months=3"><img width="32%" alt="行政办公简报，三个月内的邮件、会议和试算工具" src="docs/brief-office.png"></a>
@@ -18,23 +10,25 @@
   <a href="https://wind127.github.io/ai-catchup/#brief?role=creator&amp;months=6&amp;tool=domestic"><img width="32%" alt="内容创作简报，半年内的国内视频、绘图与口播工具" src="docs/brief-creator.png"></a>
 </p>
 
+## 快速开始
+
+**一键部署 Prompt**　复制给本机 AI 助手。
+
+```text
+在本机离线安装 https://github.com/wind127/ai-catchup，保留收藏，验证能生成行政办公简报后给我 HTML 路径。
+```
+
+点上面任意一张图，就能打开对应简报。也可[自己选职业和时段](https://wind127.github.io/ai-catchup/)，点「生成我的简报」，在推荐项里找「十分钟试一试」。无需账号、密钥或服务器。
+
+**离线用**　[保存 AI-CatchUp.html](https://github.com/wind127/ai-catchup/releases/latest/download/AI-CatchUp.html)，双击打开。已有源码也可直接打开 `docs/index.html`。用同一浏览器打开原文件可保留收藏，重要简报请导出 Markdown。下载的数据不会自动更新，替换文件前请先备份。
+
+## 选一份简报，跟着做一次
+
 - [行政办公 · 近三个月](https://wind127.github.io/ai-catchup/#brief?role=office&months=3)　交稿从周三改到周五，发布日还没定。点「十分钟试一试」，把模拟邮件交给助手，看它会不会把旧日期也列成待办。
 - [学生 · 只看有免费入口的学习工具](https://wind127.github.io/ai-catchup/#brief?role=student&months=6&task=research&free=1)　用六张记忆卡分辨比喻、拟人和排比。答错的题打乱再练。
 - [内容创作 · 先看国内工具](https://wind127.github.io/ai-catchup/#brief?role=creator&months=6&tool=domestic)　拍六秒开盒视频，关掉原声。让工具补上纸板的摩擦声，听听合盖那一下对不对得上。
 
 上图由网页版直接导出。还可以选教师、运营、设计、开发和日常生活，指定起始日，按任务或工具筛选。暂时用不到的更新可以跳过，想留到周末的可以收藏。练完能记进度，也能导出带来源的 Markdown。
-
-## 一键部署
-
-**一键部署 Prompt** · 复制给本机 AI 助手
-
-```text
-按 https://github.com/wind127/ai-catchup 的 README.zh-CN.md「一键部署」安装离线版，保留已有收藏，给我固定入口和更新方法。
-```
-
-1. [下载 AI-CatchUp.html](https://github.com/wind127/ai-catchup/releases/latest/download/AI-CatchUp.html)，存放在个人主目录的 `Apps/ai-catchup/` 下。单个文件已含界面与数据，无需账号、API Key 或服务器。已有源码也可复制 `docs/index.html` 并改为上述文件名。
-2. 双击打开，选你自己的职业和时段，点「生成我的简报」。以后用同一个浏览器的普通窗口打开同一文件。收藏与练习进度保存在浏览器，重要简报可导出 Markdown。
-3. **更新与交付**　离线内容不会自动刷新。已有安装沿用原路径，更新前备份旧版，再用新版替换原文件。用独立浏览器配置验证收藏重开后仍在、简报能导出，再给出可直接打开的文件路径。浏览器限制存储时，请在关闭前导出简报。
 
 ## 能信到什么程度？
 

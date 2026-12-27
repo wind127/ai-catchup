@@ -1,16 +1,8 @@
 # AI CatchUp · What did I miss?
 
-**You've been away from AI news for three months. What's worth doing differently at work tomorrow?**
+**English** · [简体中文](README.zh-CN.md) · **[Build my briefing](https://wind127.github.io/ai-catchup/)** · [Download offline HTML](https://github.com/wind127/ai-catchup/releases/latest/download/AI-CatchUp.html) · [Quick start](#quick-start) · [Preview](docs/home.png)
 
-**English** · [简体中文](README.zh-CN.md) · **[Build my briefing](https://wind127.github.io/ai-catchup/)** · [Download the offline HTML](https://github.com/wind127/ai-catchup/releases/latest/download/AI-CatchUp.html) · [Install offline](#install-offline) · [Preview](docs/home.png)
-
-![mode](https://img.shields.io/badge/mode-offline--first-007f72?style=flat-square) [![live](https://img.shields.io/badge/live-GitHub%20Pages-2b7a4b?style=flat-square)](https://wind127.github.io/ai-catchup/) [![release](https://img.shields.io/badge/release-v1.0.0-3265bc?style=flat-square)](https://github.com/wind127/ai-catchup/releases/tag/v1.0.0) [![license](https://img.shields.io/badge/license-MIT-536579?style=flat-square)](LICENSE) [![CI](https://github.com/wind127/ai-catchup/actions/workflows/ci.yml/badge.svg)](https://github.com/wind127/ai-catchup/actions/workflows/ci.yml)
-
-An office worker needs the final action items from a chain of rescheduling emails. A student wants to turn lecture notes into flashcards. A creator wants sound for a silent video. Each gets a different briefing.
-
-Choose your role and how long you've been away. AI CatchUp writes a briefing in Chinese with **up to three updates**. Each explains which step you could skip and what kind of account you need, with a link to the official announcement and a ten-minute exercise. Coverage runs through December 13, 2026.
-
-## Pick a briefing and try one task
+**Three months behind on AI news? Pick one task to try tomorrow.** Office workers, students and creators each get a Chinese briefing with up to three relevant updates, official sources, access requirements and ten-minute exercises. The collection covers January 1 through December 13, 2026.
 
 <p align="center">
   <a href="https://wind127.github.io/ai-catchup/#brief?role=office&amp;months=3"><img width="32%" alt="Office briefing with email, meeting and calculation tools from the last three months" src="docs/brief-office.png"></a>
@@ -18,23 +10,25 @@ Choose your role and how long you've been away. AI CatchUp writes a briefing in 
   <a href="https://wind127.github.io/ai-catchup/#brief?role=creator&amp;months=6&amp;tool=domestic"><img width="32%" alt="Creator briefing with Chinese video, illustration and narration tools from the last six months" src="docs/brief-creator.png"></a>
 </p>
 
+## Quick start
+
+**One-line setup prompt** for a local AI assistant
+
+```text
+Install https://github.com/wind127/ai-catchup offline, keep my bookmarks, verify the office briefing and return the HTML path.
+```
+
+Click any card above to open that briefing, or [choose a role and time window](https://wind127.github.io/ai-catchup/) and select **生成我的简报** (Build my briefing). Look for **十分钟试一试** on a recommendation. No account, API key or server needed.
+
+**Offline** · [Save AI-CatchUp.html](https://github.com/wind127/ai-catchup/releases/latest/download/AI-CatchUp.html) and double-click it. The same app ships as `docs/index.html` in the source tree. Keep using the same path and browser profile for bookmarks. Export important briefings as Markdown and back up the file before replacing it. The downloaded data stays at that edition.
+
+## Pick a briefing and try one task
+
 - [Office work · Last three months](https://wind127.github.io/ai-catchup/#brief?role=office&months=3) — The deadline moved from Wednesday to Friday. Publication is still undecided. Select **十分钟试一试** (Try it in ten minutes), give the sample emails to an assistant and see whether it keeps the old date on your to-do list.
 - [Study · Tools with a free option](https://wind127.github.io/ai-catchup/#brief?role=student&months=6&task=research&free=1) — Use six flashcards to tell figurative comparison, personification and parallelism apart. Shuffle the ones you missed and try again.
 - [Creative work · Chinese tools first](https://wind127.github.io/ai-catchup/#brief?role=creator&months=6&tool=domestic) — Film a six-second unboxing and mute it. Have the tool add the sound of cardboard rubbing together. Listen for the moment the lid closes.
 
 The web app exported the images above. You can also choose teaching, operations, design, development or everyday tasks. Set a start date, filter by task or tool, skip updates you don't need and bookmark others for the weekend. Track your practice or export the briefing with its sources as Markdown.
-
-## Install offline
-
-**Paste this prompt into an assistant that can work on your computer.**
-
-```text
-Follow “Install offline” in the README at https://github.com/wind127/ai-catchup. Keep my bookmarks and give me a permanent link to the file and instructions for updating it.
-```
-
-1. [Download AI-CatchUp.html](https://github.com/wind127/ai-catchup/releases/latest/download/AI-CatchUp.html) and save it under `Apps/ai-catchup/` in your home directory. The file contains the interface and data. You don't need an account, API key or server. With a source checkout, you can also copy `docs/index.html` and rename the copy to `AI-CatchUp.html`.
-2. Double-click the file, choose your role and time window, then select **生成我的简报** (Build my briefing). Open the same file in a regular window of the same browser each time. The browser stores your bookmarks and progress. Export important briefings as Markdown.
-3. **Updates and verification.** Offline content stays at the downloaded version. Back up the old file and replace it at the same path. Use a separate browser profile to check that bookmarks survive reopening and that export works. Return the file path. If your browser restricts storage, export your briefing before you close it.
 
 ## What's covered?
 
