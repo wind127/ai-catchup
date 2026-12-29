@@ -12,15 +12,21 @@
 
 ## Quick start
 
-**One-line setup prompt** for a local AI assistant
+**First download.** Give this prompt to a local AI assistant.
 
 ```text
-Install https://github.com/wind127/ai-catchup offline, keep my bookmarks, verify the office briefing and return the HTML path.
+Save the offline HTML from https://github.com/wind127/ai-catchup in a new folder without replacing existing files, open it in a separate browser profile, verify the three-month office briefing has a 十分钟试一试 exercise and return the HTML path.
 ```
 
 Click any card above to open that briefing, or [choose a role and time window](https://wind127.github.io/ai-catchup/) and select **生成我的简报** (Build my briefing). Look for **十分钟试一试** on a recommendation. No account, API key or server needed.
 
-**Offline** · [Save AI-CatchUp.html](https://github.com/wind127/ai-catchup/releases/latest/download/AI-CatchUp.html) and double-click it. The same app ships as `docs/index.html` in the source tree. Keep using the same path and browser profile for bookmarks. Export important briefings as Markdown and back up the file before replacing it. The downloaded data stays at that edition.
+**Offline** · [Save AI-CatchUp.html](https://github.com/wind127/ai-catchup/releases/latest/download/AI-CatchUp.html) in a new folder and double-click it. With a source checkout, open `docs/index.html`. Select **行政办公** (Office) and **3 个月** (3 months), then **生成我的简报**. Check the three recommendations for **十分钟试一试**. The data stays at the downloaded edition.
+
+**Updating an existing copy?** Bookmarks and practice progress depend on browser storage, the profile and the HTML path. Before replacing anything, reopen the original file in your usual profile, check **我的收藏** (My bookmarks) and keep a private list of the titles. Back up the HTML and use **导出简报** to save important briefings as Markdown. Neither file restores bookmarks automatically.
+
+```text
+Update my offline copy from https://github.com/wind127/ai-catchup only after confirming the original HTML path, browser profile and backups of the file and bookmark list, then reopen it at the same path in that profile, compare 我的收藏 with the list and report any differences.
+```
 
 ## Pick a briefing and try one task
 

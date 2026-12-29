@@ -12,15 +12,21 @@
 
 ## 快速开始
 
-**一键部署 Prompt**　复制给本机 AI 助手。
+**首次下载。** 把这句话复制给本机 AI 助手。
 
 ```text
-在本机离线安装 https://github.com/wind127/ai-catchup，保留收藏，验证能生成行政办公简报后给我 HTML 路径。
+请将 https://github.com/wind127/ai-catchup 的离线 HTML 保存到新目录，不覆盖已有文件，用独立浏览器配置打开，确认行政办公近三个月的简报包含「十分钟试一试」，返回 HTML 路径。
 ```
 
 点上面任意一张图，就能打开对应简报。也可[自己选职业和时段](https://wind127.github.io/ai-catchup/)，点「生成我的简报」，在推荐项里找「十分钟试一试」。无需账号、密钥或服务器。
 
-**离线用**　[保存 AI-CatchUp.html](https://github.com/wind127/ai-catchup/releases/latest/download/AI-CatchUp.html)，双击打开。已有源码也可直接打开 `docs/index.html`。用同一浏览器打开原文件可保留收藏，重要简报请导出 Markdown。下载的数据不会自动更新，替换文件前请先备份。
+**离线用**　把 [AI-CatchUp.html](https://github.com/wind127/ai-catchup/releases/latest/download/AI-CatchUp.html) 保存到新目录，双击打开。已有源码也可打开 `docs/index.html`。选「行政办公」和「3 个月」，点「生成我的简报」，在三条推荐中找到「十分钟试一试」。下载的数据不会自动更新。
+
+**原地更新。** 收藏和练习进度依赖浏览器存储、浏览器配置和 HTML 路径。替换前，用平时的浏览器配置打开原文件，核对「我的收藏」，自行保存一份标题清单。另存旧版 HTML，再点「导出简报」将重要内容保存为 Markdown。这两个文件都不会自动恢复收藏。
+
+```text
+请先核对原 HTML 路径、浏览器配置、旧文件和收藏清单备份，确认齐全后再从 https://github.com/wind127/ai-catchup 原地更新离线版，用同一配置打开原路径，按清单核对「我的收藏」并报告差异。
+```
 
 ## 选一份简报，跟着做一次
 
