@@ -97,6 +97,23 @@ test('动态日期边界、空结果、异常链接都给出可操作的反馈',
   await expect(page.locator('#since')).toBeDisabled();
 });
 
+test('两个标签页轮流收藏和清空，不覆盖另一页的选择',async({page,context})=>{
+  const other=await context.newPage();
+  for(const tab of [page,other]) {
+    await tab.goto('/');
+    await tab.locator('nav [data-action=archive]').click();
+  }
+  await page.locator('#results .save').first().click();
+  await expect(other.locator('#results .save').first()).toHaveAttribute('aria-pressed','true');
+  await other.locator('#results .save').nth(1).click();
+  await expect(page.locator('#count')).toHaveText('2');
+  await page.keyboard.press('Escape');
+  await page.locator('nav [data-action=saved]').click();
+  await expect(page.locator('#results .row')).toHaveCount(2);
+  await other.evaluate(()=>localStorage.clear());
+  await expect(page.locator('#results .empty')).toBeVisible();
+});
+
 test('更新档案查询、条件切换、嵌套弹窗、收藏与完成可回访',async({page})=>{
   await page.goto('/');
   await page.locator('nav [data-action=archive]').click();

@@ -23,6 +23,18 @@ function read(key) {
 }
 const saved=read('saved'), done=read('done');
 let p, freeOnly, report, shelf, noticeTimer, tool;
+window.addEventListener('storage',event=>{
+  if(event.storageArea!==localStorage) return;
+  const changed=key=>event.key===null||event.key===storeKey+key;
+  if(!changed('saved')&&!changed('done')) return;
+  for(const [key,set] of [['saved',saved],['done',done]]) {
+    if(!changed(key)) continue;
+    set.clear();
+    for(const id of read(key)) set.add(id);
+  }
+  if(changed('saved')&&$('#library').open&&shelf==='saved') updateLibrary();
+  else syncButtons();
+});
 
 function notice(message) {
   const box=$('#notice');
