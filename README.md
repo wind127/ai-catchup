@@ -24,6 +24,8 @@ Click any card above to open that briefing, or [choose a role and time window](h
 
 **Updating an existing copy?** Bookmarks and practice progress depend on browser storage, the profile and the HTML path. Before replacing anything, reopen the original file in your usual profile, check **我的收藏** (My bookmarks) and keep a private list of the titles. Back up the HTML and use **导出简报** to save important briefings as Markdown. Neither file restores bookmarks automatically.
 
+The current page reads earlier bookmark and practice lists and stores changes separately for each item. Earlier HTML copies cannot display these new changes. If both formats contain an entry, the current page uses the individual record.
+
 ```text
 Update my offline copy from https://github.com/wind127/ai-catchup only after confirming the original HTML path, browser profile and backups of the file and bookmark list, then reopen it at the same path in that profile, compare 我的收藏 with the list and report any differences.
 ```

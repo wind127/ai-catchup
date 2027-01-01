@@ -1,6 +1,7 @@
 import { ROLES,TAGS,ACCESS,FREE,DOMESTIC,PERIODS,brief,makeProfile,isoDay } from './engine.js';
 import { icon } from './icons.js';
 import { poster } from './poster.js';
+import { marks } from './marks.js';
 
 const items = __CATALOG__;
 const edition = __EDITION__;
@@ -13,28 +14,21 @@ const roleName = p => ROLES[p.role][0];
 const external = (url,label)=>`<a href="${escapeHTML(url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(label)}${icon('link')}</a>`;
 const action = (op,body,id='',cls='')=>`<button class="${cls}" data-action="${op}" data-id="${id}">${body}</button>`;
 const options = (obj,render)=>Object.entries(obj).map(([k,v])=>`<option value="${k}">${render(v)}</option>`).join('');
-const storeKey = 'ai-catchup.v1.';
-function read(key) {
-  try {
-    const data=JSON.parse(localStorage.getItem(storeKey+key));
-    if(Array.isArray(data)) return new Set(data.filter(id=>byId.has(id)));
-  } catch { /* Storage may be disabled on file URLs. */ }
-  return new Set();
-}
-const saved=read('saved'), done=read('done');
+const saved=marks('saved',byId), done=marks('done',byId);
 let p, freeOnly, report, shelf, noticeTimer, tool;
-window.addEventListener('storage',event=>{
-  if(event.storageArea!==localStorage) return;
-  const changed=key=>event.key===null||event.key===storeKey+key;
-  if(!changed('saved')&&!changed('done')) return;
-  for(const [key,set] of [['saved',saved],['done',done]]) {
-    if(!changed(key)) continue;
-    set.clear();
-    for(const id of read(key)) set.add(id);
-  }
-  if(changed('saved')&&$('#library').open&&shelf==='saved') updateLibrary();
+function reloadMarks(key) {
+  if(saved.matches(key)) saved.refresh();
+  if(done.matches(key)) done.refresh();
+  if(saved.matches(key)&&$('#library').open&&shelf==='saved') updateLibrary();
   else syncButtons();
+}
+window.addEventListener('storage',event=>{
+  if(!saved.matches(event.key)&&!done.matches(event.key)) return;
+  try { if(event.storageArea!==localStorage) return; }
+  catch { return; }
+  reloadMarks(event.key);
 });
+window.addEventListener('pageshow',event=>{if(event.persisted) reloadMarks(null);});
 
 function notice(message) {
   const box=$('#notice');
@@ -45,11 +39,9 @@ function notice(message) {
   noticeTimer=setTimeout(()=>{ box.textContent=''; },2400);
 }
 function toggle(set,id) {
-  set.has(id)?set.delete(id):set.add(id);
-  try {
-    localStorage.setItem(storeKey+(set===saved?'saved':'done'),JSON.stringify([...set]));
+  if(set.toggle(id)) {
     notice(set===saved?(set.has(id)?'已收藏到本机':'已取消收藏'):(set.has(id)?'已记录这次练习':'已撤销完成标记'));
-  } catch { notice('本机未开启存储，本次记录仅在当前页面有效'); }
+  } else notice('本机记录暂时无法更新，本次修改仅在当前页面有效');
   syncButtons();
 }
 function syncButtons() {
